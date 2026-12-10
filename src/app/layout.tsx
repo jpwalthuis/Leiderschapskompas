@@ -1,13 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import { RICHTING, STANDAARDTAAL, vertaal } from "@/i18n";
+import { headers } from "next/headers";
+import { DIRECTION, detectLanguage, t } from "@/i18n";
+import { LanguageProvider } from "@/i18n/context";
 import "@fontsource/cardo/400.css";
 import "@fontsource/cardo/700.css";
 import "./globals.css";
 
-export const metadata: Metadata = {
-  title: vertaal("app.naam"),
-  description: vertaal("app.omschrijving"),
-};
+/** The page language follows the browser: Dutch if the browser prefers Dutch, otherwise English (hard rule 19). */
+async function requestLanguage() {
+  return detectLanguage((await headers()).get("accept-language"));
+}
+
+export async function generateMetadata(): Promise<Metadata> {
+  const language = await requestLanguage();
+  return { title: t("app.name", {}, language), description: t("app.description", {}, language) };
+}
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -19,10 +26,13 @@ export const viewport: Viewport = {
   ],
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  const language = await requestLanguage();
   return (
-    <html lang={STANDAARDTAAL} dir={RICHTING[STANDAARDTAAL]}>
-      <body>{children}</body>
+    <html lang={language} dir={DIRECTION[language]}>
+      <body>
+        <LanguageProvider language={language}>{children}</LanguageProvider>
+      </body>
     </html>
   );
 }

@@ -1,15 +1,19 @@
 import type { Metadata } from "next";
-import register from "../../../content/itemregister.json";
-import type { Itemregister } from "@/content/itemregister";
-import { Afname } from "@/components/afname/Afname";
-import { vertaal } from "@/i18n";
+import { headers } from "next/headers";
+import register from "../../../content/item-register.json";
+import type { ItemRegister } from "@/content/itemRegister";
+import { Session } from "@/components/session/Session";
+import { detectLanguage, t } from "@/i18n";
 
-export const metadata: Metadata = { title: `${vertaal("app.naam")} · demo-afname` };
+export async function generateMetadata(): Promise<Metadata> {
+  const language = detectLanguage((await headers()).get("accept-language"));
+  return { title: `${t("app.name", {}, language)} · ${t("start.demoTitle", {}, language)}` };
+}
 
-export default function TestPagina() {
+export default function TestPage() {
   return (
     <main className="wrap">
-      <Afname register={register as unknown as Itemregister} />
+      <Session register={register as unknown as ItemRegister} />
     </main>
   );
 }

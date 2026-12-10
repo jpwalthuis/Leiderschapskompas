@@ -1,6 +1,6 @@
 import { defineConfig, devices } from "@playwright/test";
 
-const POORT = 3100;
+const PORT = 3100;
 
 export default defineConfig({
   testDir: "e2e",
@@ -8,18 +8,18 @@ export default defineConfig({
   fullyParallel: false,
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? [["list"], ["html", { open: "never" }]] : "list",
-  use: { baseURL: `http://localhost:${POORT}`, trace: "retain-on-failure" },
+  use: { baseURL: `http://localhost:${PORT}`, trace: "retain-on-failure" },
   projects: [
-    { name: "telefoon", use: { ...devices["Pixel 7"] } },
+    { name: "phone", use: { ...devices["Pixel 7"] } },
     {
-      // Benadering van een opengevouwen vouwtelefoon: bijna vierkant scherm met aanraakbediening.
-      name: "vouwtelefoon-open",
+      // Approximation of an unfolded foldable phone: nearly square screen with touch input.
+      name: "foldable-open",
       use: { ...devices["Pixel 7"], viewport: { width: 900, height: 1000 } },
     },
   ],
   webServer: {
-    command: `npm run start -- -p ${POORT}`,
-    url: `http://localhost:${POORT}`,
+    command: `npm run start -- -p ${PORT}`,
+    url: `http://localhost:${PORT}`,
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
   },

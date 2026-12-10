@@ -17,20 +17,20 @@ jobs:
       - run: npm ci
       - name: Lint
         run: npm run lint
-      - name: Typen
+      - name: Types
         run: npm run typecheck
-      - name: Unit tests (itemregister, testmotor, opslag)
+      - name: Unit tests (item register, engine, scoring, report, storage)
         run: npm test
       - name: Build
         run: npm run build
-      - name: Browser voor end-to-end tests
+      - name: Browser for end-to-end tests
         run: npx playwright install --with-deps chromium
-      - name: End-to-end (volledige afname op telefoon en opengevouwen vouwtelefoon)
+      - name: End-to-end (full session in English and Dutch, on a phone and an unfolded foldable)
         run: npm run e2e
-      - name: Rapport bij falen
+      - name: Report on failure
         if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: playwright-rapport
+          name: playwright-report
           path: playwright-report/
           retention-days: 7

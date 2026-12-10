@@ -1,0 +1,708 @@
+{
+  "app": {
+    "name": "Leadership Compass",
+    "description": "A test that shows how you lead, what gives you energy and what happens when the pressure rises.",
+    "owner": "Ekana",
+    "publisher": "A test by {owner}"
+  },
+  "start": {
+    "status": "In development",
+    "note": "Try the test session. Your answers stay in this browser; nothing is sent.",
+    "itemsLoaded": "{count} questions in the item register, all with a rationale.",
+    "toTest": "Start the demo session",
+    "demoTitle": "demo session"
+  },
+  "session": {
+    "progress": "{percent}%",
+    "continue": "Continue",
+    "welcome": {
+      "title": "Leadership Compass",
+      "text": "You will complete four phases, about 12 to 15 minutes in total. There are no right or wrong answers.",
+      "phase1": "Reflex: six words, each with two images. Choose within {seconds} seconds.",
+      "phase2": "Self-image: statements and dilemmas about how you work, how you think and what drives you.",
+      "phase3": "Under pressure: four conflicts. The time gets shorter and the options fewer, but you always have enough time to read.",
+      "privacy": "This is a demo. Your answers stay in this browser and are not sent anywhere.",
+      "start": "Start",
+      "phase1NoTime": "Reflex: six words, each with two images. Choose what strikes you first.",
+      "phase3NoTime": "Under pressure: four conflicts, with fewer and fewer options.",
+      "noTime": "Without time limits",
+      "noTimeNote": "For those who need more time. In the real test, the coach turns this on. The reflex and pressure measurements then do not count in the report.",
+      "phase4": "Reflection: eight cards. Choose which ones appeal to you and which do not, with no time limit.",
+      "sample": "View a sample report"
+    },
+    "intro": {
+      "1": {
+        "label": "Phase 1 · Reflex",
+        "title": "Choose what strikes you first",
+        "text": "You will see a word and two abstract images. Within {seconds} seconds, tap the image that best fits the word. There is no right or wrong. Being too late is also an answer.",
+        "extra": "On a keyboard, you can use the left and right arrow keys. First, a practice round.",
+        "button": "Practice round",
+        "textNoTime": "You will see a word and two abstract images. Tap the image that best fits the word. There is no right or wrong. Choose what strikes you first."
+      },
+      "2": {
+        "label": "Phase 2 · Self-image",
+        "title": "How do you see yourself?",
+        "text": "First, statements about how you work and think: say how well they fit you. With the statements, you can go back to the previous one. Then dilemmas: choose what matters more. You have enough time to read each dilemma calmly.",
+        "extra": "",
+        "button": "Continue",
+        "textNoTime": "First, statements about how you work: say how well they fit you. With the statements, you can go back to the previous one. Then dilemmas: choose what matters more."
+      },
+      "3": {
+        "label": "Phase 3 · Under pressure",
+        "title": "What do you do when things get tense?",
+        "text": "Four situations. First choose what you would really do in the first moment, not what sounds best. With each situation the time gets shorter and options drop away, but you always have enough time to read. Then, without time pressure, you choose what you would be least likely to do.",
+        "extra": "",
+        "button": "Start phase 3",
+        "textNoTime": "Four situations. First choose what you would really do in the first moment, not what sounds best. With each situation, options drop away. Then you choose what you would be least likely to do."
+      },
+      "4": {
+        "label": "Phase 4 · Reflection",
+        "title": "Which images appeal to you?",
+        "text": "You will see eight cards, each with an image and two qualities: one inward and one outward. Choose the card that appeals to you most, then the second. Then choose the card that appeals to you least, and the second. Take your time: there is no time limit.",
+        "extra": "This is not a measurement. Your choices are not scored, but give you something to talk about with your coach.",
+        "button": "Go to the cards",
+        "textNoTime": "You will see eight cards, each with an image and two qualities: one inward and one outward. Choose the card that appeals to you most, then the second. Then choose the card that appeals to you least, and the second."
+      }
+    },
+    "practice": {
+      "label": "Practice round",
+      "word": "Shape"
+    },
+    "imageChoice": {
+      "label": "Phase 1 · {number} of {total}",
+      "left": "Left image",
+      "right": "Right image"
+    },
+    "statement": {
+      "label": "Phase 2 · Statement {number} of {total}",
+      "scale": "Response scale",
+      "low": "Does not fit me",
+      "high": "Fits me completely",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "dilemma": {
+      "label": "Phase 2 · Dilemma {number} of {total}"
+    },
+    "vignette": {
+      "label": "Phase 3 · Pressure {level} of {total}",
+      "meta": "{seconds} seconds · {options} options",
+      "metaNoTime": "{options} options",
+      "mostQuestion": "What would you do first?",
+      "leastLabel": "Without time limit",
+      "leastQuestion": "And what would you be least likely to do?"
+    },
+    "end": {
+      "title": "Done",
+      "text": "Your answers have been saved in this browser. You can now view your report.",
+      "answers": "Answers saved",
+      "timeouts": "Not in time",
+      "interrupted": "Interrupted",
+      "itemset": "Itemset",
+      "showData": "View the saved data",
+      "again": "New session",
+      "delete": "Delete this session",
+      "revised": "Statements revised",
+      "noTime": "This session was done without time limits. The reflex and pressure measurements do not count in the report.",
+      "report": "View your report"
+    },
+    "time": "Time remaining",
+    "cards": {
+      "label": "Cards",
+      "step": {
+        "0": "Which card appeals to you most?",
+        "1": "And which appeals to you most after that?",
+        "2": "Which card appeals to you least?",
+        "3": "And which appeals to you least after that?",
+        "done": "Take another look at your choice. Is this right?"
+      },
+      "progress": "Choice {number} of 4",
+      "inner": "Inward",
+      "outer": "Outward",
+      "badge": {
+        "prefer1": "Most",
+        "prefer2": "Next most",
+        "reject1": "Least",
+        "reject2": "Next least"
+      },
+      "undo": "Undo last choice",
+      "confirm": "Confirm",
+      "notMeasured": "Interpretation, not measurement"
+    }
+  },
+  "report": {
+    "and": "and",
+    "yes": "yes",
+    "no": "no",
+    "interpretation": "Interpretation, not measurement",
+    "scaleNote": "Scores from 0 to 100: your position on the response scale, not a comparison with others.",
+    "ui": {
+      "title": "Your leadership profile",
+      "label": "Report",
+      "tabs": {
+        "participant": "Participant",
+        "coach": "Coach"
+      },
+      "tabsNote": "In this demo you see both reports. In the real app, the coach only sees the coach report if you give your consent.",
+      "sample": "Sample report with made-up answers",
+      "back": "Back",
+      "series": {
+        "selfImage": "self-image",
+        "reflex": "reflex indication (experimental)",
+        "satisfied": "satisfied",
+        "frustrated": "frustrated"
+      },
+      "noValue": "no data",
+      "place": "#{place}",
+      "cards": {
+        "prefer": "Appeals to you",
+        "reject": "Does not appeal to you",
+        "inner": "inward",
+        "outer": "outward"
+      },
+      "evidence": {
+        "component": "Component",
+        "construct": "Construct",
+        "method": "Method",
+        "item": "Items",
+        "count": "Number",
+        "use": "Use"
+      },
+      "level": {
+        "strong": "strong",
+        "moderate": "moderate",
+        "experimental": "experimental",
+        "new": "new"
+      },
+      "use": {
+        "measurement": "measurement",
+        "indication": "indication",
+        "interpretation": "interpretation"
+      },
+      "print": "Print or save as PDF",
+      "meaning": "What this could mean",
+      "question": "Something to think about",
+      "explanation": "What does this component mean?",
+      "position": {
+        "x": "Communion",
+        "y": "Agency",
+        "balance": "band of balance",
+        "you": "you",
+        "low": "0",
+        "high": "100",
+        "note": "Position in the plane: higher means more agency, further to the right means more communion."
+      },
+      "compass": {
+        "note": "Circle in four parts; the larger the area, the higher the score.",
+        "judging": "deciding (ratio, feeling)",
+        "perceiving": "perceiving (intuition, realism)",
+        "rings": "rings: 25, 50, 75, 100"
+      },
+      "valueCircle": {
+        "note": "Values circle: values that often clash sit opposite each other. The number is the place in your own ranking.",
+        "place": "#{place}"
+      },
+      "pressureCourse": {
+        "most": "first reaction",
+        "least": "least likely",
+        "gone": "no longer an option",
+        "note": "Choice per pressure level"
+      },
+      "balance": {
+        "frustrated": "frustrated",
+        "satisfied": "satisfied"
+      }
+    },
+    "label": {
+      "agency": "Agency",
+      "communion": "Communion",
+      "reflex": "Reflex: agency",
+      "extraversion": "Extraversion",
+      "autonomy": {
+        "satisfied": "Autonomy: satisfied",
+        "frustrated": "Autonomy: frustrated"
+      },
+      "competence": {
+        "satisfied": "Competence: satisfied",
+        "frustrated": "Competence: frustrated"
+      },
+      "relatedness": {
+        "satisfied": "Relatedness: satisfied",
+        "frustrated": "Relatedness: frustrated"
+      },
+      "style": {
+        "forc": "Forcing",
+        "prob": "Problem-solving",
+        "comp": "Compromising",
+        "yield": "Yielding",
+        "avoid": "Avoiding"
+      },
+      "ratio": "Ratio",
+      "feeling": "Feeling",
+      "intuition": "Intuition",
+      "realism": "Realism"
+    },
+    "style": {
+      "forc": "forcing",
+      "prob": "problem-solving",
+      "comp": "compromising",
+      "yield": "yielding",
+      "avoid": "avoiding"
+    },
+    "need": {
+      "autonomy": {
+        "name": "Autonomy",
+        "inSentence": "autonomy"
+      },
+      "competence": {
+        "name": "Competence",
+        "inSentence": "competence"
+      },
+      "relatedness": {
+        "name": "Relatedness",
+        "inSentence": "relatedness"
+      }
+    },
+    "group": {
+      "agentic": "agency",
+      "communal": "communion",
+      "integrated": "in balance"
+    },
+    "summary": {
+      "title": "In brief",
+      "balance": {
+        "agentic": "You lead mainly from agency: setting goals, persevering, delivering results.",
+        "communal": "You lead mainly from communion: seeing what people need and making sure the team stays together.",
+        "integrated": "Agency and communion are roughly in balance for you: you can switch from one to the other."
+      },
+      "energy": {
+        "high": "You get your energy mainly from contact and interaction.",
+        "middle": "You get your energy from both contact and quiet.",
+        "low": "You recharge mainly in quiet and time for yourself."
+      },
+      "value": "In your choices, this carries the most weight: {value}.",
+      "compass": {
+        "balanced": "You use ratio, feeling, intuition and realism about equally.",
+        "strongest": "In how you look at things and decide, {parts} comes through most strongly."
+      },
+      "conflict": "In a disagreement, when things are calm, you prefer {style}.",
+      "readingGuide": "Below, for each component, you can read what we see and what that could mean. It is a starting point for the conversation with your coach, not a final verdict."
+    },
+    "orientation": {
+      "label": "Orientation",
+      "title": "Agency and communion",
+      "note": "Psychologists call this agency and communion. It used to be called masculine and feminine strength, but it has nothing to do with your gender. Everyone has both."
+    },
+    "reflex": {
+      "inLine": "Your quick image choices are in line with how you describe yourself.",
+      "moreAgency": "In your quick image choices, you chose agency more often than your self-image shows. That could be something to discuss with your coach.",
+      "moreCommunion": "In your quick image choices, you chose communion more often than your self-image shows. That could be something to discuss with your coach.",
+      "insufficient": "You chose too few images within the time for a reflex indication.",
+      "notAvailable": "You took the test without time limits. That is why there is no reflex indication."
+    },
+    "energy": {
+      "label": "Energy",
+      "title": "What gives you energy and where you lose it",
+      "extraversion": {
+        "high": "Contact and interaction give you energy.",
+        "middle": "You are in the middle: you are fine with both contact and quiet, as long as they are in balance.",
+        "low": "Quiet and time for yourself recharge you; a lot of meetings cost you energy."
+      },
+      "needsTitle": "Your three basic needs at work",
+      "sources": "Your energy currently comes mainly from {needs}.",
+      "noSource": "None of the three needs is clearly a source of energy right now.",
+      "leaks": "Energy leaks away at {needs}: there you feel held back in your work.",
+      "noLeak": "There is no clear energy leak visible.",
+      "research": "Research shows that satisfied needs go together with vitality, and frustrated needs with exhaustion.",
+      "needsNote": "For each need you see two sides: how satisfied it is (to the right) and how frustrated (to the left). These are two separate measurements: you can experience both at the same time."
+    },
+    "thinking": {
+      "label": "Your compass",
+      "title": "Ratio, feeling, intuition and realism",
+      "note": "How do you look at the world, and how do you reach a decision? Ratio and feeling are about deciding, intuition and realism about perceiving. They are four separate scales, not opposites: you can score high or low on all four. The larger the area in the circle, the higher the score."
+    },
+    "drivers": {
+      "label": "Drivers",
+      "title": "What matters more to you",
+      "none": "You did not make any of the choices about values within the time.",
+      "ipsative": "This is your own ranking: it says what you chose more often, not how strong these values are in you compared with someone else.",
+      "care": {
+        "agentic": "When something goes wrong, what weighs most for you is that the goal is not reached.",
+        "communal": "When something goes wrong, what weighs most for you is what it does to the people.",
+        "both": "When something goes wrong, the goal weighs about as much for you as what it does to the people."
+      }
+    },
+    "value": {
+      "ST": {
+        "name": "Contributing to others",
+        "note": "that your work really helps others and society move forward",
+        "full": "Self-transcendence"
+      },
+      "SE": {
+        "name": "Influence and results",
+        "note": "that you have influence and deliver visible results",
+        "full": "Self-enhancement"
+      },
+      "OC": {
+        "name": "Freedom and renewal",
+        "note": "that you are free to explore new paths",
+        "full": "Openness to change"
+      },
+      "CO": {
+        "name": "Security and structure",
+        "note": "that there is security, structure and reliability",
+        "full": "Conservation"
+      }
+    },
+    "conflict": {
+      "label": "Conflict",
+      "title": "When calm and under pressure",
+      "rest": "When things are calm, {style} suits you best.",
+      "noBest": "No style is better. Each style suits certain situations."
+    },
+    "pressure": {
+      "choice": "When the pressure rose and options dropped away, you chose {style}.",
+      "difference": "That difference is valuable: it shows what you fall back on when things get tense.",
+      "noChoice": "Under the highest pressure, you did not make a choice within the time.",
+      "notAvailable": "You took the test without time limits. That is why there is no result for conflict under pressure.",
+      "courseNote": "For each situation, you see what you would do first (filled) and what you would be least likely to do (open). From left to right, the pressure rose and options dropped away.",
+      "level": "Pressure {level}"
+    },
+    "archetypes": {
+      "title": "Archetypal images",
+      "note": "Archetypes are images in which people recognise themselves. They are not measured or scored here.",
+      "cards": "This is what you chose yourself in the cards:",
+      "balance": {
+        "agentic": "Your measured balance, with more agency than communion, fits the cards {cards}.",
+        "communal": "Your measured balance, with more communion than agency, fits the cards {cards}.",
+        "integrated": "Your measured balance, with agency and communion in equilibrium, fits the cards {cards}."
+      },
+      "question": "Which do you recognise, and which do you not? That is what the conversation with your coach is about."
+    },
+    "doesNotSay": {
+      "title": "What this report does not say",
+      "verdict": "It is not a judgement of how good you are as a leader.",
+      "noNorm": "It does not compare you with others. A score from 0 to 100 shows where you stand on the response scale: 0 is the lowest answer, 100 the highest. Comparison with others is only possible after the pilot, once there are norm groups.",
+      "prototype": "The questions have not yet been tested in a pilot. Treat the results as something to talk about, not as fact.",
+      "reflex": "The reflex indication is experimental. A single measurement says little.",
+      "archetypes": "The archetypal images are interpretation, not measurement.",
+      "noTime": "You took the test without time limits. The reflex indication and conflict under pressure therefore do not count.",
+      "snapshot": "It is a snapshot. How things are going at work right now mainly colours the energy and basic needs; these can change when your situation changes."
+    },
+    "coach": {
+      "keyFigures": {
+        "title": "Key figures",
+        "agency": "Agency (self-image)",
+        "communion": "Communion (self-image)",
+        "reflex": "Reflex agentic, % of {count} valid choices",
+        "responseTime": "Median reflex response time (ms)",
+        "extraversion": "Extraversion",
+        "balance": "Balance for interpretation (margin {margin})",
+        "ratio": "Ratio",
+        "feeling": "Feeling",
+        "intuition": "Intuition",
+        "realism": "Realism"
+      },
+      "quality": {
+        "title": "Session quality"
+      },
+      "debriefQuestions": {
+        "title": "Debrief questions"
+      },
+      "needs": {
+        "title": "Basic needs",
+        "need": "Need",
+        "satisfied": "Satisfied",
+        "frustrated": "Frustrated"
+      },
+      "pressure": {
+        "title": "Conflict at rest and under pressure",
+        "situation": "Situation",
+        "options": "Options",
+        "most": "Most likely",
+        "least": "Least likely",
+        "time": "Time (ms)",
+        "noChoice": "no choice",
+        "note": "The time applies to the most likely reaction. The least likely was chosen without a time limit."
+      },
+      "values": {
+        "title": "Values",
+        "value": "Value",
+        "choices": "Times chosen",
+        "place": "Rank",
+        "note": "{answered} of {total} choices answered. Ipsative: only the ranking within the person can be interpreted."
+      },
+      "cards": {
+        "title": "Card exercise",
+        "note": "The participant's own choice, not scored and not comparable with others. Use it as a way into the conversation."
+      },
+      "evidence": {
+        "title": "Evidence levels",
+        "note": "For each component, the weakest level from the item register. Construct: how well the concept is supported. Method: how well this way of measuring is supported. Items: the questions themselves; new until the pilot."
+      },
+      "rules": {
+        "title": "Interpretation rules"
+      },
+      "provenance": {
+        "title": "Provenance",
+        "what": "Item",
+        "value": "Value",
+        "session": "Session",
+        "scoringVersion": "Scoring version",
+        "itemset": "Itemset",
+        "timeLimits": "With time limits"
+      },
+      "readingGuide": {
+        "title": "Reading guide for the coach",
+        "intro": "This report supports the debrief conversation. It gives no diagnosis and no judgement. It shows how the participant describes themselves, what the participant chose under time pressure, and which images appealed to them.",
+        "structure": "Structure: first the key figures and the session quality (read these before you interpret anything), then the debrief questions, then the details per component. The participant report is also visible; it contains the interpretation in plain language.",
+        "scale": "Scores: 0 to 100 is the position on the response scale, not a comparison with others. 75 means the participant answered 'fits me well' on average, not that the participant scores higher than 75 per cent of people.",
+        "evidence": "Evidence: each component has an evidence level. Rely on the components with strong evidence; use the experimental and interpretive components only as a way into the conversation.",
+        "interpretation": "Interpretation: the archetypes and the cards are not measured. They are material for conversation, linked to what is measured.",
+        "conversation": "Conversation: differences are the most interesting. Between reflex and self-image, between rest and pressure, between top and bottom value, between chosen card and measured balance. Ask for examples from work.",
+        "limits": "Limits: the questions have not yet been tested in a pilot. Do not use the report for selection or appraisal."
+      },
+      "compass": {
+        "title": "Compass: ratio, feeling, intuition and realism",
+        "part": "Part",
+        "score": "Score",
+        "axisColumn": "Axis",
+        "axes": {
+          "judging": "judging (deciding)",
+          "perceiving": "perceiving"
+        }
+      }
+    },
+    "quality": {
+      "noTime": "Session without time limits: reflex indication and conflict under pressure are not available.",
+      "timeOuts": "Number of questions not answered in time: {count}.",
+      "tooFast": "Reflex choices faster than 300 ms, possibly not looked at: {count}.",
+      "straightLining": "All statements received the same answer (straight-lining response pattern).",
+      "interrupted": "Questions during which the participant left the app: {count}.",
+      "reflexInsufficient": "Only {count} valid reflex choices: do not interpret the reflex indication.",
+      "none": "No anomalies in timing or response pattern.",
+      "revised": "Statements revised: {count}."
+    },
+    "question": {
+      "reflex": "Reflex ({reflex}) and self-image agency ({agency}) differ by {difference} points. Question: in which situations do you notice that you react differently from how you expect of yourself?",
+      "pressureShift": "From {rest} at rest to {pressure} under the highest pressure. Question: what happens in you at the moment the time runs out?",
+      "frustration": "Frustration {need} ({value}). Question: where in your work do you notice this most strongly, and what does it cost you?",
+      "careOpposed": "In the two choices about failure, the goal weighed most once and the people once. Question: which situation makes the difference?",
+      "cards": "The participant chose {prefer} as most appealing and {reject} as least appealing. Question: what draws you to the one, and what bothers you about the other?",
+      "cardsBalance": "None of the chosen cards fits the measured balance ({group}). Question: do you recognise yourself more in the image you chose, or in what your answers show?",
+      "consistent": "The profile is internally consistent. Question: which of the archetypal images do you recognise, and which do you not?",
+      "compass": "Strongest part: {strong}; weakest: {weak}. Question: when do you miss {weak} in your work, and who around you brings it in?",
+      "values": "At the top {top}, at the bottom {bottom}: two values that often clash. Question: where in your work do you notice that tension?"
+    },
+    "cards": {
+      "notDone": "The card exercise was not done."
+    },
+    "component": {
+      "agency": "Agency",
+      "communion": "Communion",
+      "extraversion": "Extraversion",
+      "needs": "Basic needs",
+      "conflictAtRest": "Conflict at rest",
+      "values": "Values",
+      "careOnFailure": "Concern on failure",
+      "reflex": "Reflex indication",
+      "underPressure": "Conflict under pressure",
+      "cards": "Card exercise",
+      "ratio": "Ratio",
+      "feeling": "Feeling",
+      "intuition": "Intuition",
+      "realism": "Realism"
+    },
+    "rule": {
+      "scale": "All scores are positions on the response scale (0 to 100), not norm scores. Wording: below {low} low, {low} to {high} inclusive middle, above {high} high.",
+      "reflex": "Report the reflex indication only alongside self-image agency. A difference of more than {margin} points is named. Method: experimental.",
+      "needs": "Satisfaction above {source} counts as an energy source, frustration above {leak} as an energy leak.",
+      "values": "Values are ipsative until Thurstonian IRT after the pilot: only the ranking within the person can be interpreted.",
+      "balance": "The balance for interpretation follows from agency minus communion; within {margin} points is in balance. This is interpretation, not measurement.",
+      "cards": "The card exercise is never scored and never compared between persons or groups.",
+      "compass": "Compass: if the four parts are within {balance} points of each other, the profile is called balanced. With a difference of {difference} points or more between the strongest and weakest part, a debrief question follows."
+    },
+    "compass": {
+      "inSentence": {
+        "ratio": "ratio",
+        "feeling": "feeling",
+        "intuition": "intuition",
+        "realism": "realism"
+      },
+      "means": {
+        "ratio": "Ratio ({value}): deciding by analysing, weighing up and reasoning.",
+        "feeling": "Feeling ({value}): deciding on what feels right, your first hunch and your impression of people.",
+        "intuition": "Intuition ({value}): perceiving in context: the big picture, connections and what is possible.",
+        "realism": "Realism ({value}): perceiving what is concrete: facts, details and what has proven itself."
+      }
+    },
+    "axis": {
+      "rest": "Recharging in quiet",
+      "contact": "Recharging in contact"
+    },
+    "meaning": {
+      "balance": {
+        "agentic": {
+          "see": "You describe yourself clearly more from agency than from communion: your point in the plane lies above the band of balance.",
+          "strength": "That fits someone who gives direction, makes decisions and makes sure results are delivered. Others know where they stand with you.",
+          "pitfall": "Under pressure, attention to the goal can crowd out attention to the people. Others may then experience you as hard or impatient, even if you do not mean it that way.",
+          "question": "When does your agency help the team, and when would a step back, listening or searching together achieve more?"
+        },
+        "communal": {
+          "see": "You describe yourself clearly more from communion than from agency: your point in the plane lies below the band of balance.",
+          "strength": "That fits someone who sees what people need, builds trust and holds a team together. People feel heard by you.",
+          "pitfall": "The risk is that you put off difficult decisions or bring in too little of your own view, so as not to strain the relationship.",
+          "question": "In which situation could you allow yourself to choose your own course sooner, even if not everyone agrees straight away?"
+        },
+        "integrated": {
+          "see": "Agency and communion are close together for you: your point in the plane lies within the band of balance.",
+          "strength": "That can mean you are good at switching: pushing ahead when it is needed, and connecting when that is called for.",
+          "pitfall": "An equal score can also mean that neither stands out strongly. Then it helps to know which side you naturally fall back on under pressure.",
+          "question": "Which side do you fall back on when things get tense: pushing ahead or connecting?"
+        }
+      },
+      "extraversion": {
+        "high": "You recharge in contact. Meetings, working together and being visible cost you little and give you energy. Make sure there is also room for quieter colleagues to contribute.",
+        "middle": "You are fine with both contact and quiet. Your energy depends mainly on the balance: too long alone or too long in meetings both cost you something.",
+        "low": "You recharge in quiet and time for yourself. Long days full of meetings can exhaust you, even if you handle them well. Deliberately scheduling time to think helps you stay sharp."
+      },
+      "source": {
+        "autonomy": "Autonomy is a source: you experience room to make your own choices and to organise your work your own way.",
+        "competence": "Competence is a source: you experience that you are good at what you do and that you are growing.",
+        "relatedness": "Relatedness is a source: you feel connected to the people you work with."
+      },
+      "leak": {
+        "autonomy": "Energy leaks away at autonomy: you may feel controlled or pressured to do things in a way that is not yours. That costs more energy than it seems.",
+        "competence": "Energy leaks away at competence: you may doubt whether you are doing it well, or you get too little chance to show what you can do.",
+        "relatedness": "Energy leaks away at relatedness: you may feel left out or not seen by the people around you."
+      },
+      "energy": {
+        "question": "What in your current work gives you the most energy, and how do you make sure there remains room for it?",
+        "questionLeak": "Where in your work do you notice the energy leak most strongly, and what could one small change be?"
+      },
+      "compass": {
+        "balanced": "The four parts are close together. That could mean that you switch flexibly between ways of looking and deciding. It could also mean that none of the four clearly stands out; then it is interesting to discover what you naturally lean on under pressure.",
+        "strong": {
+          "ratio": "Ratio stands out. You prefer to decide on solid grounds and take the time to weigh things up. That leads to careful decisions; the flip side can be that you keep analysing when a quick choice is needed.",
+          "feeling": "Feeling stands out. You quickly notice what a decision does to people and trust your first hunch. That makes your decisions human; it gets difficult when you have to justify them to others.",
+          "intuition": "Intuition stands out. You quickly see the big picture, connections and possibilities. That helps with vision and renewal; the flip side can be that details or feasibility get too little attention.",
+          "realism": "Realism stands out. You pay attention to facts, details and what works. That makes you reliable and practical; the flip side can be that new, as yet unproven ideas have a hard time with you."
+        },
+        "weak": {
+          "ratio": "Ratio is the part you use least. A second look with figures or arguments can make your decisions stronger.",
+          "feeling": "Feeling is the part you use least. Pausing for a moment on what a decision does to people can build support.",
+          "intuition": "Intuition is the part you use least. Zooming out to the big picture now and then can reveal new opportunities.",
+          "realism": "Realism is the part you use least. A check on facts and feasibility can keep good ideas from running aground."
+        },
+        "bothPerceiving": "Intuition and realism both score high: you can see both the big picture and the details. That is not a given.",
+        "bothJudging": "Ratio and feeling both score high: you weigh both arguments and what a decision does to people.",
+        "question": "In which situation would it help to deliberately use your least-used part, or to bring in someone who is strong in it?"
+      },
+      "value": {
+        "OC": {
+          "top": "At the top is freedom and renewal. You want room to explore new paths; too many rules and routine can hold you back.",
+          "bottom": "Freedom and renewal is at the bottom. You prefer what is familiar and tried and tested over renewal for its own sake."
+        },
+        "SE": {
+          "top": "At the top is influence and results. You want your work to have a visible effect and you to be the one who makes the difference.",
+          "bottom": "Influence and results is at the bottom. Personal success and visibility drive you less than other things."
+        },
+        "CO": {
+          "top": "At the top is security and structure. You value reliability, clear agreements and a stable base.",
+          "bottom": "Security and structure is at the bottom. You cope well with uncertainty and change; fixed structures sometimes feel like a straitjacket."
+        },
+        "ST": {
+          "top": "At the top is contributing to others. You want your work to really help others and society move forward.",
+          "bottom": "Contributing to others is at the bottom. That does not mean you do not care, but that other things more often weighed heavier in your choices."
+        }
+      },
+      "values": {
+        "opposites": "Your top and bottom values sit opposite each other in the values circle. These are values that often clash in practice. Work centred on your bottom value may therefore cost you more than you expect.",
+        "circle": "In the values circle, values that often clash sit opposite each other, and values that go well together sit next to each other.",
+        "question": "Where in your work does your top value come into its own, and where does your work clash with it?"
+      },
+      "style": {
+        "forc": {
+          "strength": "Forcing as a preference means: you stand up for your position and make a decision when needed. That helps in crises and when clarity is needed quickly.",
+          "pitfall": "If you use it often, others may disengage or keep their opinion to themselves."
+        },
+        "prob": {
+          "strength": "Problem-solving as a preference means: you look for the interests behind positions and for an outcome everyone can stand behind. That builds trust and better solutions.",
+          "pitfall": "It takes time and energy; not every disagreement is worth that investment."
+        },
+        "comp": {
+          "strength": "Compromising as a preference means: you look for a workable middle ground and keep things moving. That helps when both sides have a point and time is short.",
+          "pitfall": "The risk is that no one really gets what is needed and the underlying problem remains."
+        },
+        "yield": {
+          "strength": "Yielding as a preference means: you give the other person room and spare the relationship. That works well when it matters more to the other person than to you.",
+          "pitfall": "If you do it often, your own interests and ideas can get snowed under."
+        },
+        "avoid": {
+          "strength": "Avoiding as a preference means: you choose your moments and let something rest if it is not worth it or if tempers first need to cool.",
+          "pitfall": "If important issues are left lying, they can grow bigger."
+        }
+      },
+      "pressure": {
+        "forc": "Under the highest pressure, you fell back on forcing: taking the decision yourself or pushing your position through. Many people become more directive when time runs out; the question is whether that happens consciously for you.",
+        "prob": "Under the highest pressure, you kept looking for a joint solution. That is not a given under time pressure.",
+        "comp": "Under the highest pressure, you chose a compromise: a workable middle ground, quickly.",
+        "yield": "Under the highest pressure, you gave in to the other person. Under pressure, you may choose calm in the relationship over your own position.",
+        "avoid": "Under the highest pressure, you chose to avoid the confrontation. Under pressure, you may withdraw in order to respond later.",
+        "same": "Under the highest pressure, you stayed with the style you also prefer when things are calm. In this respect, your behaviour is stable."
+      },
+      "conflict": {
+        "question": "Do you recognise the style you fall back on under pressure? What helps you to choose consciously at such a moment?"
+      },
+      "card": {
+        "warrior": {
+          "prefer": "You feel drawn to the Warrior: persevering, discipline and taking up the fight for what matters.",
+          "reject": "You feel little for the Warrior. Perhaps you see fighting mainly as something that costs too much, or you prefer a path other than confrontation."
+        },
+        "ruler": {
+          "prefer": "You feel drawn to the Ruler: keeping overview, taking responsibility and creating order.",
+          "reject": "You feel little for the Ruler. Perhaps power or control provokes resistance in you, or you prefer to leave control to others."
+        },
+        "explorer": {
+          "prefer": "You feel drawn to the Explorer: freedom, new horizons and going your own way.",
+          "reject": "You feel little for the Explorer. Perhaps you find stability and belonging more important than always something new."
+        },
+        "creator": {
+          "prefer": "You feel drawn to the Creator: making something new, turning imagination into something tangible.",
+          "reject": "You feel little for the Creator. Perhaps you prefer what works over what is new."
+        },
+        "caregiver": {
+          "prefer": "You feel drawn to the Caregiver: being there for someone else, offering support, helping someone up.",
+          "reject": "You feel little for the Caregiver. Perhaps caring for others has become too much of a given for you, or perhaps it costs you too much."
+        },
+        "rebel": {
+          "prefer": "You feel drawn to the Rebel: independent-minded, not accepting how things have always been done, renewing the rules.",
+          "reject": "You feel little for the Rebel. Perhaps you value what works and believe change should happen within the existing frameworks."
+        },
+        "sage": {
+          "prefer": "You feel drawn to the Sage: understanding, reflecting and sharing knowledge.",
+          "reject": "You feel little for the Sage. Perhaps you prefer doing to thinking, or you find contemplation too detached."
+        },
+        "jester": {
+          "prefer": "You feel drawn to the Jester: lightness, humour and the ability to put things in perspective.",
+          "reject": "You feel little for the Jester. Perhaps you feel that serious matters deserve seriousness, or you find humour at work uncomfortable."
+        },
+        "shadow": "In the tradition of Jung, an image you reject sometimes says as much as an image you choose: what strongly repels us often touches something we would rather not see in ourselves, or have not yet developed. That is an invitation to talk, not a conclusion.",
+        "question": "What draws you to the card you chose first? And what does it tell you that you rejected the other?"
+      }
+    },
+    "explanation": {
+      "keyFigures": "What it is: the main scale scores in one place.\n\nAgency and communion are the two basic dimensions from social psychology (Bakan; Abele and Wojciszke): getting things done and connecting with others. They are the evidence-based form of what is sometimes called masculine and feminine strength, and are independent of gender. They are independent of each other: someone can score high on both.\n\nReflex agentic is the percentage of quick image choices for the agentic image. Experimental: read it only alongside the self-image score for agency. Extraversion comes from the Big Five. Ratio, feeling, intuition and realism make up the compass.\n\nHow to read it: look first at striking differences, not at individual numbers.",
+      "quality": "What it is: signals that the answers are harder to interpret.\n\nTime-outs mean that no choice was made on a timed question. Reactions under 300 ms were probably not looked at. A straight-lining pattern (the same answer everywhere) indicates low engagement. Interrupted means the participant left the app while a question was open.\n\nHow to read it: with several signals, first discuss how the session went, and be cautious with conclusions about the components concerned.",
+      "debriefQuestions": "What it is: questions the report suggests based on differences and striking scores.\n\nThe questions follow fixed rules (see Interpretation rules). They are meant as an opening, not a script. Start with what the participant recognises.\n\nHow to use it: choose two or three that fit the question the participant comes to you with.",
+      "needs": "What it is: the three basic psychological needs from self-determination theory (Deci and Ryan): autonomy, competence and relatedness.\n\nSatisfaction and frustration are measured separately (Chen et al., 2015). They are not opposites: someone can experience a lot of autonomy and at the same time feel controlled somewhere. Satisfaction goes together with vitality and motivation; frustration predicts exhaustion and disengagement better than low satisfaction does.\n\nHow to read it: high frustration is the most important signal. Ask about concrete situations in the current job. This component depends strongly on the situation.",
+      "compass": "What it is: four ways of looking and deciding, inspired by Jung's four functions, measured as four separate scales.\n\nRatio and feeling are about deciding. They come from the Rational-Experiential Inventory (Pacini and Epstein), validated in the Netherlands by Witteman et al.: two independent thinking styles. Intuition and realism are about perceiving. Intuition is holistic perception, seeing the big picture and connections (Pretz et al., 2014). Realism is concrete and factual perception.\n\nUnlike in typologies, no one is a type: these are four scales. Realism as a separate scale is less well supported (evidence level moderate); the pilot tests whether intuition and realism hold up as two scales.\n\nHow to read it: look at the strongest and weakest part and ask for examples.",
+      "pressure": "What it is: four conflict situations with rising time pressure and fewer and fewer options. Based on the dual-concern model of conflict management: concern for one's own interests and concern for those of the other (Blake and Mouton; De Dreu et al.).\n\nThe first choice is timed: what does someone really do in the first moment? The least likely choice was made without time pressure. The difference from the preference at rest shows what someone falls back on.\n\nHow to read it: one choice per situation is little; see it as an illustration, not as a score. Without time limits, this component is dropped.",
+      "values": "What it is: the four higher-order values from Schwartz's theory of values: openness to change, self-enhancement, conservation and self-transcendence.\n\nThe participant chose each time between two values (forced choice). As a result, only the ranking within the person can be interpreted (ipsative), not the strength and not the comparison with others. That changes only with Thurstonian IRT after the pilot.\n\nHow to read it: values that sit opposite each other in the circle often clash. Tension between the top value and the work is a fruitful topic of conversation.",
+      "cards": "What it is: a reflection exercise. From eight cards with archetypal images, the participant chose two that appeal and two that repel.\n\nArchetypes come from Jung. Their empirical basis is contested; that is why this is not scored and not compared. In the Jungian tradition, rejection sometimes says as much as preference.\n\nHow to use it: ask what the participant sees in the image and why. Compare with the measured balance between agency and communion, and ask about recognition, not confirmation.",
+      "evidence": "What it is: for each component, how well it is supported, at three levels.\n\nConstruct: has the concept itself been well researched? Method: is this way of measuring supported (self-report is; quick image choice is not yet)? Items: the questions themselves; these are all new until the pilot tests them.\n\nUse: measurement is scored; indication is scored but with an experimental method; interpretation is never scored.",
+      "rules": "What it is: the fixed rules by which the report links words to scores and chooses debrief questions.\n\nThe thresholds are deliberately simple and the same for everyone. They are not norms. After the pilot they will be revised on the basis of real data.",
+      "provenance": "What it is: the technical data with which this report can be recalculated later.\n\nThe scoring version says which calculation rules were used to compute the scores; the itemset, which version of the questions. With a new scoring version, an old session can be recalculated.\n\nHow to use it: quote these data if you have a question about a result."
+    }
+  }
+}
