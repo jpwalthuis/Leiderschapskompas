@@ -17,7 +17,7 @@
     "continue": "Continue",
     "welcome": {
       "title": "Leadership Compass",
-      "text": "You will complete four phases, about 12 to 15 minutes in total. There are no right or wrong answers.",
+      "text": "You will complete five phases, about 20 minutes in total. Most questions have no right or wrong answer.",
       "phase1": "Reflex: six words, each with two images. Choose within {seconds} seconds.",
       "phase2": "Self-image: statements and dilemmas about how you work, how you think and what drives you.",
       "phase3": "Under pressure: four conflicts. The time gets shorter and the options fewer, but you always have enough time to read.",
@@ -27,8 +27,9 @@
       "phase3NoTime": "Under pressure: four conflicts, with fewer and fewer options.",
       "noTime": "Without time limits",
       "noTimeNote": "For those who need more time. In the real test, the coach turns this on. The reflex and pressure measurements then do not count in the report.",
-      "phase4": "Reflection: eight cards. Choose which ones appeal to you and which do not, with no time limit.",
-      "sample": "View a sample report"
+      "phase4": "Judgment: seven short tasks, some about a summary written by an AI tool. After each one you say how sure you are. No time limit.",
+      "sample": "View a sample report",
+      "phase5": "Reflection: eight cards. Choose which ones appeal to you and which do not, with no time limit."
     },
     "intro": {
       "1": {
@@ -56,7 +57,15 @@
         "textNoTime": "Four situations. First choose what you would really do in the first moment, not what sounds best. With each situation, options drop away. Then you choose what you would be least likely to do."
       },
       "4": {
-        "label": "Phase 4 · Reflection",
+        "label": "Phase 4 · Judgment",
+        "title": "How do you weigh what you are given?",
+        "text": "Seven short tasks. Three are problems to think through. In four you compare a summary written by an AI tool with its source. After each answer you say how sure you are of it. Take your time: there is no time limit.",
+        "textNoTime": "Seven short tasks. Three are problems to think through. In four you compare a summary written by an AI tool with its source. After each answer you say how sure you are of it.",
+        "extra": "These tasks do have a right answer. Your report shows how many you got right, not which ones.",
+        "button": "Start phase 4"
+      },
+      "5": {
+        "label": "Phase 5 · Reflection",
         "title": "Which images appeal to you?",
         "text": "You will see eight cards, each with an image and two qualities: one inward and one outward. Choose the card that appeals to you most, then the second. Then choose the card that appeals to you least, and the second. Take your time: there is no time limit.",
         "extra": "This is not a measurement. Your choices are not scored, but give you something to talk about with your coach.",
@@ -128,6 +137,20 @@
       "undo": "Undo last choice",
       "confirm": "Confirm",
       "notMeasured": "Interpretation, not measurement"
+    },
+    "judgment": {
+      "label": "Phase 4 · Task {number} of {total}",
+      "source": "Source",
+      "summary": "AI summary",
+      "saved": "Your answer",
+      "confidenceQuestion": "How sure are you that this answer is right?",
+      "confidenceScale": "Confidence",
+      "confidence": {
+        "25": "25% · a guess",
+        "50": "50%",
+        "75": "75%",
+        "100": "100% · certain"
+      }
     }
   },
   "report": {
@@ -240,7 +263,10 @@
       "ratio": "Ratio",
       "feeling": "Feeling",
       "intuition": "Intuition",
-      "realism": "Realism"
+      "realism": "Realism",
+      "trustInAutomation": "Trust in AI tools",
+      "learningOrientation": "Learning orientation",
+      "empowering": "Delegating and involving"
     },
     "style": {
       "forc": "forcing",
@@ -387,7 +413,8 @@
       "reflex": "The reflex indication is experimental. A single measurement says little.",
       "archetypes": "The archetypal images are interpretation, not measurement.",
       "noTime": "You took the test without time limits. The reflex indication and conflict under pressure therefore do not count.",
-      "snapshot": "It is a snapshot. How things are going at work right now mainly colours the energy and basic needs; these can change when your situation changes."
+      "snapshot": "It is a snapshot. How things are going at work right now mainly colours the energy and basic needs; these can change when your situation changes.",
+      "judgment": "The judgment tasks are new and few. They say nothing about your intelligence or about how you handle AI tools in your own work."
     },
     "coach": {
       "keyFigures": {
@@ -471,6 +498,36 @@
           "judging": "judging (deciding)",
           "perceiving": "perceiving"
         }
+      },
+      "judgment": {
+        "title": "Judgment: AI output, confidence and delegation",
+        "task": "Task",
+        "kindColumn": "Kind",
+        "outcome": "Outcome",
+        "confidence": "Confidence (%)",
+        "time": "Time (ms)",
+        "kind": {
+          "reflection": "Problem to think through",
+          "ai_check": "Checking an AI summary"
+        },
+        "right": "right",
+        "wrong": "wrong",
+        "notAnswered": "not answered",
+        "figures": {
+          "reflection": "Problems right, of {count}",
+          "aiCheck": "AI summaries right, of {count}",
+          "accepted": "Flawed summaries accepted, of {flawed}",
+          "accuracy": "Share right (%)",
+          "confidence": "Mean confidence (%)",
+          "difference": "Confidence minus share right (points)"
+        },
+        "note": "Counts, not scale scores: the number of tasks is too small for more. The tasks are new and have not been tested in a pilot.",
+        "dilemmasTitle": "Three dilemmas for the conversation. They are not measured.",
+        "dilemma": {
+          "outcomes": "Effort or outcome: when a tool does much of the production, hours and visible effort say little. How do you judge someone's work now, and what would change if you looked only at what was delivered and whether it is right?",
+          "priorities": "Saying no: when a draft or an analysis costs minutes, almost everything looks feasible. What did your team start in the past month that nobody had time to check or use, and who could have said no?",
+          "deal": "The freed time: if tools save your team time, who keeps it? More output, time to learn, or reward? Is that agreed out loud, or does everyone guess?"
+        }
       }
     },
     "quality": {
@@ -492,7 +549,11 @@
       "cardsBalance": "None of the chosen cards fits the measured balance ({group}). Question: do you recognise yourself more in the image you chose, or in what your answers show?",
       "consistent": "The profile is internally consistent. Question: which of the archetypal images do you recognise, and which do you not?",
       "compass": "Strongest part: {strong}; weakest: {weak}. Question: when do you miss {weak} in your work, and who around you brings it in?",
-      "values": "At the top {top}, at the bottom {bottom}: two values that often clash. Question: where in your work do you notice that tension?"
+      "values": "At the top {top}, at the bottom {bottom}: two values that often clash. Question: where in your work do you notice that tension?",
+      "overconfident": "In the judgment tasks the participant was {confidence}% sure on average, with {accuracy}% right. Where in the work does the participant sign off things without checking, and what would be a reason to check?",
+      "underconfident": "In the judgment tasks the participant was {confidence}% sure on average, with {accuracy}% right. Where does the participant hold back or check again when their own judgment was already good enough?",
+      "acceptedFlawed": "The participant accepted {accepted} of {flawed} flawed AI summaries as correct, and scores {trust} on trust in AI tools. How does the participant decide which AI output to check against the source?",
+      "approval": "The participant scores {value} on delegating and involving. Which decisions or approvals does the participant keep that could sit with the people who do the work?"
     },
     "cards": {
       "notDone": "The card exercise was not done."
@@ -511,7 +572,12 @@
       "ratio": "Ratio",
       "feeling": "Feeling",
       "intuition": "Intuition",
-      "realism": "Realism"
+      "realism": "Realism",
+      "trustInAutomation": "Trust in AI tools",
+      "learningOrientation": "Learning orientation",
+      "empowering": "Delegating and involving",
+      "reflection": "Problems to think through",
+      "aiCheck": "Checking AI summaries"
     },
     "rule": {
       "scale": "All scores are positions on the response scale (0 to 100), not norm scores. Wording: below {low} low, {low} to {high} inclusive middle, above {high} high.",
@@ -520,7 +586,8 @@
       "values": "Values are ipsative until Thurstonian IRT after the pilot: only the ranking within the person can be interpreted.",
       "balance": "The balance for interpretation follows from agency minus communion; within {margin} points is in balance. This is interpretation, not measurement.",
       "cards": "The card exercise is never scored and never compared between persons or groups.",
-      "compass": "Compass: if the four parts are within {balance} points of each other, the profile is called balanced. With a difference of {difference} points or more between the strongest and weakest part, a debrief question follows."
+      "compass": "Compass: if the four parts are within {balance} points of each other, the profile is called balanced. With a difference of {difference} points or more between the strongest and weakest part, a debrief question follows.",
+      "judgment": "Judgment tasks: an outcome is shown from {minimum} answered tasks. If mean confidence differs more than {margin} points from the share right, the report speaks of overestimation or underestimation and a debrief question follows."
     },
     "compass": {
       "inSentence": {
@@ -689,6 +756,30 @@
         },
         "shadow": "In the tradition of Jung, an image you reject sometimes says as much as an image you choose: what strongly repels us often touches something we would rather not see in ourselves, or have not yet developed. That is an invitation to talk, not a conclusion.",
         "question": "What draws you to the card you chose first? And what does it tell you that you rejected the other?"
+      },
+      "judgment": {
+        "trust": {
+          "high": "You readily rely on what an AI tool gives you. That makes you fast. The risk is that an error slips through because the text reads well.",
+          "middle": "You neither accept AI output at once nor distrust it by default. It could mean that you decide per case how much checking is needed.",
+          "low": "You are careful with what an AI tool gives you. That protects against errors. It could also mean that you leave time-saving on the table."
+        },
+        "learning": {
+          "high": "You look for work you can learn from, also when it is hard at first. When tools take over routine work, that habit keeps your own judgment in shape.",
+          "middle": "You learn when the work asks for it, without seeking it out all the time. It is worth asking where you still practise the skills a tool now does for you.",
+          "low": "You prefer work you already master. That gives reliable results. The risk is that your judgment ages when tools change the work."
+        },
+        "empowering": {
+          "high": "You leave decisions with the people who do the work and involve them in yours. That fits a team in which much is produced quickly and you cannot check everything yourself.",
+          "middle": "You delegate some decisions and keep others. It could help to make explicit which decisions are whose.",
+          "low": "You like to keep decisions and approval with yourself. That gives you grip on quality. When your team produces more and faster, you could become the bottleneck."
+        },
+        "calibration": {
+          "overconfident": "In the tasks you were more sure than your answers justified. That is common, and it matters most where you sign off work of others or of a tool.",
+          "underconfident": "In the tasks you were less sure than your answers justified. It could mean that you check more than is needed, or hesitate to speak up when you are right.",
+          "calibrated": "In the tasks your confidence matched your answers. Knowing when you might be wrong helps you decide what to check."
+        },
+        "accepted": "You accepted at least one summary with an error in it as correct. A fluent text is easy to believe; the source is what counts.",
+        "question": "Which work do you sign off without checking the source, and would you still do that if your name were on it?"
       }
     },
     "explanation": {
@@ -702,7 +793,24 @@
       "cards": "What it is: a reflection exercise. From eight cards with archetypal images, the participant chose two that appeal and two that repel.\n\nArchetypes come from Jung. Their empirical basis is contested; that is why this is not scored and not compared. In the Jungian tradition, rejection sometimes says as much as preference.\n\nHow to use it: ask what the participant sees in the image and why. Compare with the measured balance between agency and communion, and ask about recognition, not confirmation.",
       "evidence": "What it is: for each component, how well it is supported, at three levels.\n\nConstruct: has the concept itself been well researched? Method: is this way of measuring supported (self-report is; quick image choice is not yet)? Items: the questions themselves; these are all new until the pilot tests them.\n\nUse: measurement is scored; indication is scored but with an experimental method; interpretation is never scored.",
       "rules": "What it is: the fixed rules by which the report links words to scores and chooses debrief questions.\n\nThe thresholds are deliberately simple and the same for everyone. They are not norms. After the pilot they will be revised on the basis of real data.",
-      "provenance": "What it is: the technical data with which this report can be recalculated later.\n\nThe scoring version says which calculation rules were used to compute the scores; the itemset, which version of the questions. With a new scoring version, an old session can be recalculated.\n\nHow to use it: quote these data if you have a question about a result."
+      "provenance": "What it is: the technical data with which this report can be recalculated later.\n\nThe scoring version says which calculation rules were used to compute the scores; the itemset, which version of the questions. With a new scoring version, an old session can be recalculated.\n\nHow to use it: quote these data if you have a question about a result.",
+      "judgment": "What it is: how someone weighs information that is handed to them, including the output of AI tools. Three scales from statements and seven tasks with a right answer.\n\nThe scales. Trust in AI tools is the readiness to rely on automated output (Merritt et al., 2013). Learning orientation is seeking out work to learn from (VandeWalle, 1997). Delegating and involving comes from empowering leadership (Arnold et al., 2000); that is normally rated by team members, so a self-rating says less.\n\nThe tasks. Three problems have an answer that comes to mind at once but is wrong (cognitive reflection; Frederick, 2005). In four tasks the participant compares an AI summary with its source; three contain an error, one does not. Accepting a flawed summary as correct is what the literature calls automation bias (Parasuraman and Manzey, 2010). After each answer the participant rated their confidence; mean confidence minus the share right shows overestimation or underestimation (Moore and Healy, 2008).\n\nHow to read it: the tasks are new, few and not tested in a pilot. Treat the outcome as a way into the conversation, never as a verdict on ability. The combination is the most interesting: high trust in AI tools together with accepted errors, or high confidence together with few right answers."
+    },
+    "judgment": {
+      "label": "Judgment",
+      "title": "Weighing information and AI output",
+      "note": "This part is new and experimental. The three scales rest on your own statements. The tasks are few: read their outcome as an indication, not as a score.",
+      "tasksTitle": "The tasks",
+      "reflection": "Problems to think through: {correct} of {count} right.",
+      "aiCheck": "Checking AI summaries: {correct} of {count} right.",
+      "accepted": "{flawed} of the summaries you answered contained an error. For {accepted} of them you answered that everything matched the source.",
+      "acceptedNone": "{flawed} of the summaries you answered contained an error. You accepted none of them as correct.",
+      "calibration": {
+        "overconfident": "On average you were {confidence}% sure, and {accuracy}% of your answers were right. You were more sure than your answers justified.",
+        "underconfident": "On average you were {confidence}% sure, and {accuracy}% of your answers were right. You were less sure than your answers justified.",
+        "calibrated": "On average you were {confidence}% sure, and {accuracy}% of your answers were right. Your confidence matched your answers well."
+      },
+      "insufficient": "You answered too few tasks to say anything about them."
     }
   }
 }

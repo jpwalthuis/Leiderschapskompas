@@ -17,7 +17,7 @@ for (const { locale, language } of LOCALES) {
       test("participant report shows all components", async ({ page }) => {
         await openSample(page);
         await expect(page.getByText(m("report.ui.sample"))).toBeVisible();
-        for (const id of ["summary", "orientation", "energy", "thinking", "drivers", "conflict", "archetypes", "doesNotSay"]) {
+        for (const id of ["summary", "orientation", "energy", "thinking", "drivers", "conflict", "judgment", "archetypes", "doesNotSay"]) {
           await expect(page.getByRole("heading", { name: m(`report.${id}.title`), exact: true })).toBeVisible();
         }
         // Rule 5: the reflex sits next to agency, marked experimental.
@@ -46,16 +46,20 @@ for (const { locale, language } of LOCALES) {
         const coach = page.getByRole("tab", { name: m("report.ui.tabs.coach") });
         await coach.click();
         await expect(coach).toHaveAttribute("aria-selected", "true");
-        for (const id of ["readingGuide", "compass", "keyFigures", "quality", "debriefQuestions", "evidence", "rules", "provenance"]) {
+        for (const id of ["readingGuide", "compass", "keyFigures", "quality", "debriefQuestions", "judgment", "evidence", "rules", "provenance"]) {
           await expect(page.getByRole("heading", { name: m(`report.coach.${id}.title`), exact: true })).toBeVisible();
         }
         // The same charts as the participant sees, above the tables.
         for (const [section, chart] of [["keyFigures", ".chart-position"], ["compass", ".chart-compass"], ["needs", ".chart-balance"], ["pressure", ".pressure-course"], ["values", ".value-circle"]]) {
           await expect(page.locator(`[data-section="${section}"] ${chart}`), section).toBeVisible();
         }
+        // Judgment module: three scales as bars, the task outcome as counts.
+        const judgment = page.locator('[data-section="judgment"]');
+        await expect(judgment.getByRole("meter", { name: m("report.label.trustInAutomation"), exact: true })).toHaveAttribute("aria-valuenow", "75");
+        await expect(judgment.getByText(m("report.coach.judgment.dilemmasTitle"))).toBeVisible();
         const evidence = page.locator('[data-section="evidence"]');
         await expect(evidence.locator('tr[data-use="interpretation"]')).toContainText(m("report.component.cards"));
-        await expect(evidence.locator('tr[data-use="indication"]')).toContainText(m("report.component.reflex"));
+        await expect(evidence.locator('tr[data-use="indication"]').first()).toContainText(m("report.component.reflex"));
         // An explanation per component, collapsible.
         const term = language === "nl" ? "zelfdeterminatietheorie" : "self-determination theory";
         const explanation = page.locator('[data-section="needs"] details.explanation');

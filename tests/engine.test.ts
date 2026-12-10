@@ -86,7 +86,7 @@ describe("steps", () => {
 
   it("puts an intro before every phase", () => {
     const intros = steps.filter((s) => s.kind === "intro").map((s) => (s.kind === "intro" ? s.phase : 0));
-    expect(intros).toEqual([1, 2, 3, 4]);
+    expect(intros).toEqual([1, 2, 3, 4, 5]);
   });
 });
 
@@ -331,14 +331,14 @@ describe("vignettes: most and least", () => {
   });
 });
 
-describe("card exercise (phase 4, reflection)", () => {
+describe("card exercise (phase 5, reflection)", () => {
   const k = () => item("K1");
   const order = () => optionOrder(k(), 42);
   const sort = { prefer: ["sage", "creator"], reject: ["ruler", "jester"] };
 
   it("is the last phase before the end, with its own intro", () => {
     const st = buildSteps(reg, 42);
-    expect(st.at(-3)).toEqual({ kind: "intro", phase: 4 });
+    expect(st.at(-3)).toEqual({ kind: "intro", phase: 5 });
     expect(st.at(-2)).toMatchObject({ kind: "item", item: { id: "K1" } });
   });
 

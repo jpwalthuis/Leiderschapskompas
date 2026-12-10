@@ -9,7 +9,7 @@
  * - rule 7: forced choices only give a rank order (ipsative);
  * - rule 10: the same raw data and scoring version always give the same profile.
  */
-import { isMeasurable, type Card, type Item, type ItemRegister, type Pool } from "@/content/itemRegister";
+import { isMeasurable, NO_ERROR, type Card, type Item, type ItemRegister, type Pool, type Task } from "@/content/itemRegister";
 import { validAnswers, type Answer, type Session } from "@/engine";
 import { SCORING_VERSION } from "./version";
 
@@ -21,6 +21,10 @@ export const TOO_FAST_MS = 300;
 export const MIN_REFLEX_CHOICES = 4;
 /** Difference agency − communion within which the balance counts as integrated (interpretation). */
 export const BALANCE_MARGIN = 12;
+/** Minimum number of answered judgment tasks for an indication. */
+export const MIN_JUDGMENT_TASKS = 5;
+/** Difference between mean confidence and share correct (in points) within which someone counts as calibrated. */
+export const CALIBRATION_MARGIN = 15;
 /** Minimum number of statements for the straight-lining check. */
 const MIN_STRAIGHT_LINING = 8;
 
@@ -63,7 +67,13 @@ export interface ScoreProfile {
       ranking: { value: string; choices: number; place: number }[];
     };
     careOnFailure: { agentic: number; communal: number; answered: number };
+    /** Judgment module: readiness to rely on AI output, learning orientation, and delegating and involving. */
+    trustInAutomation: ScaleScore;
+    learningOrientation: ScaleScore;
+    empowering: ScaleScore;
   };
+  /** Judgment tasks: counts of correct answers and confidence against accuracy. Few items and new tasks: an indication. */
+  judgment: Judgment;
   reflex: {
     status: Status;
     method: "experimental";
@@ -99,6 +109,61 @@ export interface ScoreProfile {
     difference: number | null;
     /** Card exercise: the participant's own choices, passed through unchanged. Never scored or compared. */
     cards: CardChoice | null;
+  };
+}
+
+export type Verdict = "overconfident" | "underconfident" | "calibrated";
+
+export interface Judgment {
+  status: Status;
+  method: "experimental";
+  reflection: { count: number; answered: number; correct: number };
+  /** `flawed`: answered tasks in which an error was planted; `acceptedFlawed`: of those, answered with "everything matches". */
+  aiCheck: { count: number; answered: number; correct: number; flawed: number; acceptedFlawed: number };
+  /** Share correct and mean confidence in percent; difference = confidence − accuracy (overestimation, Moore & Healy). */
+  calibration: { answered: number; accuracy: number | null; confidence: number | null; difference: number | null; verdict: Verdict | null };
+  tasks: { itemId: string; task: Task; correct: boolean | null; confidence: number | null; responseTimeMs: number | null }[];
+}
+
+function judgment(items: Item[], perItem: Map<string, Answer>): Judgment {
+  const tasks = items.filter((i) => i.format === "judgment");
+  const rows = tasks.map((i) => {
+    const a = perItem.get(i.id);
+    const answered = !!a && a.value !== null;
+    return {
+      item: i,
+      itemId: i.id,
+      task: i.task!,
+      correct: answered ? a.value === i.correct : null,
+      confidence: answered ? (a.confidence ?? null) : null,
+      responseTimeMs: answered ? a.response_time_ms : null,
+      value: answered ? a.value : null,
+    };
+  });
+  const answered = rows.filter((r) => r.correct !== null);
+  const of = (task: Task) => {
+    const mine = rows.filter((r) => r.task === task);
+    return { count: mine.length, answered: mine.filter((r) => r.correct !== null).length, correct: mine.filter((r) => r.correct).length };
+  };
+  const flawed = answered.filter((r) => r.task === "ai_check" && r.item.correct !== NO_ERROR);
+  const enough = answered.length >= MIN_JUDGMENT_TASKS;
+  const rated = answered.filter((r) => r.confidence !== null);
+  const accuracy = enough ? Math.round((answered.filter((r) => r.correct).length / answered.length) * 100) : null;
+  const confidence = enough && rated.length === answered.length ? Math.round(rated.reduce((s, r) => s + r.confidence!, 0) / rated.length) : null;
+  const difference = accuracy !== null && confidence !== null ? confidence - accuracy : null;
+  return {
+    status: enough ? "available" : "insufficient_data",
+    method: "experimental",
+    reflection: of("reflection"),
+    aiCheck: { ...of("ai_check"), flawed: flawed.length, acceptedFlawed: flawed.filter((r) => r.value === NO_ERROR).length },
+    calibration: {
+      answered: answered.length,
+      accuracy,
+      confidence,
+      difference,
+      verdict: difference === null ? null : difference > CALIBRATION_MARGIN ? "overconfident" : difference < -CALIBRATION_MARGIN ? "underconfident" : "calibrated",
+    },
+    tasks: rows.map(({ itemId, task, correct, confidence: c, responseTimeMs }) => ({ itemId, task, correct, confidence: c, responseTimeMs })),
   };
 }
 
@@ -286,7 +351,11 @@ export function score(session: Session, register: ItemRegister): ScoreProfile {
       perceiving: { intuition: scale("intuition", items, perItem), realism: scale("realism", items, perItem) },
       values: { ipsative: true, dilemmaCount: valueDilemmas.length, answered: valuesAnswered, ranking },
       careOnFailure: care,
+      trustInAutomation: scale("trust_automation", items, perItem),
+      learningOrientation: scale("learning", items, perItem),
+      empowering: scale("empowering", items, perItem),
     },
+    judgment: judgment(items, perItem),
     reflex,
     underPressure,
     quality,

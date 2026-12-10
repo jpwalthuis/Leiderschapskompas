@@ -13,8 +13,19 @@ import { LANGUAGES, type Language } from "@/i18n";
 export const EVIDENCE_LEVELS = ["strong", "moderate", "experimental", "new"] as const;
 export type EvidenceLevel = (typeof EVIDENCE_LEVELS)[number];
 
-export const FORMATS = ["image_choice", "likert", "dilemma", "vignette", "card_sort"] as const;
+export const FORMATS = ["image_choice", "likert", "dilemma", "vignette", "judgment", "card_sort"] as const;
 export type Format = (typeof FORMATS)[number];
+
+/** Judgment tasks: a reflection problem, or checking an AI summary against its source. */
+export const TASKS = ["reflection", "ai_check"] as const;
+export type Task = (typeof TASKS)[number];
+
+/** Every judgment task has this many options, so that guessing gives the same chance of being right everywhere. */
+export const JUDGMENT_OPTIONS = 4;
+/** Confidence levels offered after a judgment task, in percent. The lowest equals the chance of guessing right. */
+export const CONFIDENCE_LEVELS = [25, 50, 75, 100] as const;
+/** Option key for "everything matches the source" in a checking task. */
+export const NO_ERROR = "none";
 
 export const POOLS = ["agentic", "communal", "integrated"] as const;
 export type Pool = (typeof POOLS)[number];
@@ -58,7 +69,7 @@ export const CARD_STEPS = ["prefer", "prefer", "reject", "reject"] as const;
 export interface Item {
   id: string;
   version: number;
-  phase: 1 | 2 | 3 | 4;
+  phase: 1 | 2 | 3 | 4 | 5;
   format: Format;
   construct: string;
   framework: string;
@@ -85,8 +96,14 @@ export interface Item {
   time_limit_s?: number;
   /** Time limit derived from reading time: words / reading speed × reading factor + decision time. */
   timing?: { reading_factor: number; decision_s: number };
-  /** Vignettes: first the most likely response (timed), then the least likely. */
-  response?: "most_least";
+  /** Vignettes: first the most likely response (timed), then the least likely. Judgment tasks: the answer, then a confidence rating. */
+  response?: "most_least" | "confidence";
+  // judgment
+  task?: Task;
+  /** Checking tasks: the source the AI summary (in `text`) is compared with. */
+  source?: Localized;
+  /** Key of the correct option. Never shown to the participant. */
+  correct?: string;
   // card_sort
   cards?: Card[];
   steps?: string[];
@@ -128,6 +145,7 @@ export function localizedFields(item: Item): [string, Localized | undefined][] {
   const fields: [string, Localized | undefined][] = [
     ["word", item.word],
     ["text", item.text],
+    ["source", item.source],
     ["question", item.question],
     ["option_a", item.option_a?.text],
     ["option_b", item.option_b?.text],
@@ -184,7 +202,7 @@ export function validateItemRegister(register: ItemRegister): ValidationError[] 
     seen.add(key);
 
     // Format and phase
-    if (![1, 2, 3, 4].includes(item.phase)) error(id, "format", "Phase must be 1, 2, 3 or 4.");
+    if (![1, 2, 3, 4, 5].includes(item.phase)) error(id, "format", "Phase must be 1 to 5.");
 
     // Rules 2 and 3: archetypes are never measured
     if (item.format === "card_sort" && isMeasurable(item)) {
@@ -243,6 +261,19 @@ function formatErrors(item: Item): string[] {
       if (!Number.isInteger(item.pressure_level) || item.pressure_level! < 1) m.push("Pressure level must be a whole number ≥ 1.");
       timeLimit();
       break;
+    case "judgment": {
+      const keys = Object.keys(item.options ?? {});
+      if (!(TASKS as readonly string[]).includes(item.task ?? "")) m.push("Task must be reflection or ai_check.");
+      if (!item.text) m.push("Problem text is missing.");
+      if (!item.question) m.push("Question is missing.");
+      if (keys.length !== JUDGMENT_OPTIONS) m.push(`A judgment task has exactly ${JUDGMENT_OPTIONS} options.`);
+      if (!item.correct || !keys.includes(item.correct)) m.push("The correct option is missing or is not one of the options.");
+      if (item.response !== "confidence") m.push("A judgment task is followed by a confidence rating.");
+      if (item.task === "ai_check" && !item.source) m.push("A checking task needs a source.");
+      if (item.task === "ai_check" && !keys.includes(NO_ERROR)) m.push(`A checking task needs the option "${NO_ERROR}".`);
+      if (item.time_limit_s !== undefined || item.timing !== undefined) m.push("A judgment task has no time limit.");
+      break;
+    }
     case "card_sort": {
       const cards = item.cards ?? [];
       if (!item.question) m.push("Question is missing.");

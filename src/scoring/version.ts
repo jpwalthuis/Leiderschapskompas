@@ -8,5 +8,7 @@
  * 1.2.0: card exercise (phase 4) passed through as interpretation; measurements unchanged.
  * 1.3.0: item bank v3: four parts Ratio, Feeling, Intuition and Realism; the openness scale is split into intuition and realism.
  * 2.0.0: English field names and values in the profile and in stored answers (schema 3). Same rules: every score is identical to 1.3.0.
+ * 2.1.0: judgment module: three statement scales (trust in AI tools, learning orientation, empowering leadership) and judgment
+ *        tasks (counts correct, confidence against accuracy). Earlier scores unchanged.
  */
-export const SCORING_VERSION = "2.0.0";
+export const SCORING_VERSION = "2.1.0";

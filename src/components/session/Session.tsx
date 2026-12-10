@@ -19,7 +19,7 @@ import {
 } from "@/engine";
 import { sampleSession } from "@/sample";
 import { Report } from "@/components/report/Report";
-import { CardSort, Dilemma, ImageChoice, Statement, Vignette, type Choice } from "./Questions";
+import { CardSort, Dilemma, ImageChoice, Judgment, Statement, Vignette, type Choice } from "./Questions";
 
 function makeStore(): SessionStore {
   try {
@@ -97,6 +97,8 @@ export function Session({ register }: { register: ItemRegister }) {
         least: choice.least,
         least_response_time_ms: choice.least_response_time_ms,
         sort: choice.sort,
+        confidence: choice.confidence,
+        confidence_response_time_ms: choice.confidence_response_time_ms,
       });
       let updated = record(session, a);
       // After the last item comes the end screen: the session is completed straight away.
@@ -146,6 +148,7 @@ export function Session({ register }: { register: ItemRegister }) {
             <li>{t("session.welcome.phase2")}</li>
             <li>{t(withoutTime ? "session.welcome.phase3NoTime" : "session.welcome.phase3")}</li>
             <li>{t("session.welcome.phase4")}</li>
+            <li>{t("session.welcome.phase5")}</li>
           </ol>
         </section>
         <label className="switch" htmlFor="noTime">
@@ -239,6 +242,8 @@ export function Session({ register }: { register: ItemRegister }) {
         );
       if (item.format === "dilemma")
         return <div className="stack">{header(t("session.dilemma.label", { number, total: sameFormat.length }))}<Dilemma {...props} key={key} item={item} /></div>;
+      if (item.format === "judgment")
+        return <div className="stack">{header(t("session.judgment.label", { number, total: sameFormat.length }))}<Judgment key={key} item={item} order={order} onChoice={answer} /></div>;
       if (item.format === "card_sort")
         return <div className="stack">{header(t("session.cards.label"))}<CardSort key={key} item={item} order={order} onChoice={answer} /></div>;
       return (

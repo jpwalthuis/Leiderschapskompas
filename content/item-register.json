@@ -105,6 +105,34 @@
     "pretz": {
       "citation": "Pretz, J. E., Brookings, J. B., Carlson, L. A., Humbert, T. K., Roy, M., Jones, M. & Memmert, D. (2014). Development and validation of a new measure of intuition: The Types of Intuition Scale. Journal of Behavioral Decision Making. doi:10.1002/bdm.1820",
       "note": "Intuition is multifaceted: holistic (the big picture, abstract connections), inferential (automated experience) and affective (based on feelings). Basis for intuition as a scale of its own, separate from feeling."
+    },
+    "merritt": {
+      "citation": "Merritt, S. M., Heimbaugh, H., LaChapell, J. & Lee, D. (2013). I trust it, but I don't know why: Effects of implicit attitudes toward automation on trust in an automated system. Human Factors, 55(3), 520-534.",
+      "note": "Propensity to trust automation as a stable individual difference."
+    },
+    "parasuraman": {
+      "citation": "Parasuraman, R. & Manzey, D. H. (2010). Complacency and bias in human use of automation: An attentional integration. Human Factors, 52(3), 381-410.",
+      "note": "Automation bias: accepting automated output without checking it; errors of omission and commission."
+    },
+    "moore": {
+      "citation": "Moore, D. A. & Healy, P. J. (2008). The trouble with overconfidence. Psychological Review, 115(2), 502-517.",
+      "note": "Overconfidence as overestimation: confidence compared with actual accuracy."
+    },
+    "frederick": {
+      "citation": "Frederick, S. (2005). Cognitive reflection and decision making. Journal of Economic Perspectives, 19(4), 25-42.",
+      "note": "Cognitive reflection: overriding a first answer that comes to mind but is wrong."
+    },
+    "thomson": {
+      "citation": "Thomson, K. S. & Oppenheimer, D. M. (2016). Investigating an alternate form of the cognitive reflection test. Judgment and Decision Making, 11(1), 99-113.",
+      "note": "New reflection problems are needed because the original ones are widely known; verbal variants reduce dependence on numeracy."
+    },
+    "vandewalle": {
+      "citation": "VandeWalle, D. (1997). Development and validation of a work domain goal orientation instrument. Educational and Psychological Measurement, 57(6), 995-1015.",
+      "note": "Learning goal orientation at work: seeking to develop competence through challenging tasks."
+    },
+    "arnold": {
+      "citation": "Arnold, J. A., Arad, S., Rhoades, J. A. & Drasgow, F. (2000). The Empowering Leadership Questionnaire: The construction and validation of a new scale for measuring leader behaviors. Journal of Organizational Behavior, 21(3), 249-269.",
+      "note": "Empowering leadership: participative decision making, informing, delegating. Originally rated by team members."
     }
   },
   "items": [
@@ -2300,6 +2328,298 @@
       }
     },
     {
+      "id": "A1",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Propensity to trust AI tools",
+      "framework": "Trust in automation as an individual difference",
+      "sources": [
+        "merritt",
+        "parasuraman"
+      ],
+      "evidence": {
+        "construct": "moderate",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Judgment module. Self-reported readiness to rely on AI output, in our own wording. Read next to the checking task: high trust together with accepted errors is a topic for the conversation. The construct is established for automation in general; for generative AI tools it is less tested, hence moderate.",
+      "text": {
+        "nl": "Ik ga er meestal van uit dat de uitkomst van een AI-tool klopt.",
+        "en": "I usually assume that the output of an AI tool is correct."
+      },
+      "subscale": "trust_automation",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "A2",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Propensity to trust AI tools",
+      "framework": "Trust in automation as an individual difference",
+      "sources": [
+        "merritt",
+        "parasuraman"
+      ],
+      "evidence": {
+        "construct": "moderate",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Judgment module. Self-reported readiness to rely on AI output, in our own wording. Read next to the checking task: high trust together with accepted errors is a topic for the conversation. The construct is established for automation in general; for generative AI tools it is less tested, hence moderate.",
+      "text": {
+        "nl": "Als een AI-tool en mijn eigen inschatting verschillen, volg ik meestal de tool.",
+        "en": "When an AI tool and my own estimate differ, I tend to follow the tool."
+      },
+      "subscale": "trust_automation",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "A3",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Propensity to trust AI tools",
+      "framework": "Trust in automation as an individual difference",
+      "sources": [
+        "merritt",
+        "parasuraman"
+      ],
+      "evidence": {
+        "construct": "moderate",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Judgment module. Self-reported readiness to rely on AI output, in our own wording. Read next to the checking task: high trust together with accepted errors is a topic for the conversation. The construct is established for automation in general; for generative AI tools it is less tested, hence moderate.",
+      "text": {
+        "nl": "Ik ben op mijn hoede bij resultaten die uit een AI-tool komen.",
+        "en": "I am wary of results that come from an AI tool."
+      },
+      "subscale": "trust_automation",
+      "reversed": true,
+      "scale": "1-5"
+    },
+    {
+      "id": "A4",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Propensity to trust AI tools",
+      "framework": "Trust in automation as an individual difference",
+      "sources": [
+        "merritt",
+        "parasuraman"
+      ],
+      "evidence": {
+        "construct": "moderate",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Judgment module. Self-reported readiness to rely on AI output, in our own wording. Read next to the checking task: high trust together with accepted errors is a topic for the conversation. The construct is established for automation in general; for generative AI tools it is less tested, hence moderate.",
+      "text": {
+        "nl": "Ik vertrouw met een gerust hart op AI-tools bij werk dat ertoe doet.",
+        "en": "I am comfortable relying on AI tools for work that matters."
+      },
+      "subscale": "trust_automation",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "L1",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Learning orientation",
+      "framework": "Goal orientation: learning goal orientation at work",
+      "sources": [
+        "vandewalle"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Judgment module. When tools take over routine work, learning has to be chosen deliberately. Own wording.",
+      "text": {
+        "nl": "Ik zoek taken op waarin ik iets nieuws kan leren, ook als ik ze in het begin misschien niet goed doe.",
+        "en": "I look for tasks in which I can learn something new, even if I may not do them well at first."
+      },
+      "subscale": "learning",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "L2",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Learning orientation",
+      "framework": "Goal orientation: learning goal orientation at work",
+      "sources": [
+        "vandewalle"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Judgment module. When tools take over routine work, learning has to be chosen deliberately. Own wording.",
+      "text": {
+        "nl": "Ik neem liever een moeilijke opdracht aan dan een die ik al beheers.",
+        "en": "I would rather take on a difficult assignment than one I already master."
+      },
+      "subscale": "learning",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "L3",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Learning orientation",
+      "framework": "Goal orientation: learning goal orientation at work",
+      "sources": [
+        "vandewalle"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Judgment module. When tools take over routine work, learning has to be chosen deliberately. Own wording.",
+      "text": {
+        "nl": "Als iets mislukt, wil ik vooral weten wat ik ervan kan leren.",
+        "en": "When something fails, I mainly want to know what I can learn from it."
+      },
+      "subscale": "learning",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "L4",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Learning orientation",
+      "framework": "Goal orientation: learning goal orientation at work",
+      "sources": [
+        "vandewalle"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Judgment module. When tools take over routine work, learning has to be chosen deliberately. Own wording.",
+      "text": {
+        "nl": "Ik houd me het liefst bij waar ik al goed in ben.",
+        "en": "I prefer to stick to what I am already good at."
+      },
+      "subscale": "learning",
+      "reversed": true,
+      "scale": "1-5"
+    },
+    {
+      "id": "G1",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Empowering leadership: delegating and involving",
+      "framework": "Empowering leadership",
+      "sources": [
+        "arnold"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Judgment module. Decision rights move to where the work is done. Own wording. The source instrument is rated by team members; a self-rating is weaker, hence method moderate.",
+      "text": {
+        "nl": "Ik laat teamleden zelf beslissen over hun eigen werk, ook als ik anders had besloten.",
+        "en": "I let team members decide about their own work, even when I would have decided differently."
+      },
+      "subscale": "empowering",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "G2",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Empowering leadership: delegating and involving",
+      "framework": "Empowering leadership",
+      "sources": [
+        "arnold"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Judgment module. Decision rights move to where the work is done. Own wording. The source instrument is rated by team members; a self-rating is weaker, hence method moderate.",
+      "text": {
+        "nl": "Ik leg uit waarom een besluit is genomen, niet alleen wat er is besloten.",
+        "en": "I explain why a decision was taken, not only what was decided."
+      },
+      "subscale": "empowering",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "G3",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Empowering leadership: delegating and involving",
+      "framework": "Empowering leadership",
+      "sources": [
+        "arnold"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Judgment module. Decision rights move to where the work is done. Own wording. The source instrument is rated by team members; a self-rating is weaker, hence method moderate.",
+      "text": {
+        "nl": "Ik vraag mijn team om hun mening voordat ik een besluit neem dat hen raakt.",
+        "en": "I ask my team for their view before I take a decision that affects them."
+      },
+      "subscale": "empowering",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "G4",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Empowering leadership: delegating and involving",
+      "framework": "Empowering leadership",
+      "sources": [
+        "arnold"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Judgment module. Decision rights move to where the work is done. Own wording. The source instrument is rated by team members; a self-rating is weaker, hence method moderate.",
+      "text": {
+        "nl": "Belangrijk werk wil ik zelf goedkeuren voordat het de deur uitgaat.",
+        "en": "I want to approve important work myself before it goes out."
+      },
+      "subscale": "empowering",
+      "reversed": true,
+      "scale": "1-5"
+    },
+    {
       "id": "D1",
       "version": 2,
       "phase": 3,
@@ -2500,9 +2820,361 @@
       "response": "most_least"
     },
     {
+      "id": "J1",
+      "version": 1,
+      "phase": 4,
+      "format": "judgment",
+      "task": "reflection",
+      "construct": "Cognitive reflection",
+      "framework": "Dual-process theory: checking a first answer before accepting it",
+      "sources": [
+        "frederick",
+        "thomson",
+        "moore"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "Judgment module. A problem with an answer that comes to mind at once but is wrong. New problems in a work setting, our own design, because the known ones are widely recognised. The kind of problem is established; these three problems are new and untested, hence method experimental: an indication, not a score. Followed by a confidence rating, so that confidence can be compared with accuracy.",
+      "text": {
+        "nl": "Project A zit 20% over budget. Project B zit 20% onder budget. Het budget van project A is twee keer zo groot als dat van project B.",
+        "en": "Project A is 20% over budget. Project B is 20% under budget. The budget of project A is twice the budget of project B."
+      },
+      "question": {
+        "nl": "Samen genomen zijn de twee projecten…",
+        "en": "Taken together, the two projects are…"
+      },
+      "options": {
+        "on": {
+          "nl": "precies binnen budget",
+          "en": "exactly on budget"
+        },
+        "over": {
+          "nl": "over budget",
+          "en": "over budget"
+        },
+        "under": {
+          "nl": "onder budget",
+          "en": "under budget"
+        },
+        "unknown": {
+          "nl": "niet te zeggen",
+          "en": "impossible to say"
+        }
+      },
+      "correct": "over",
+      "response": "confidence"
+    },
+    {
+      "id": "J2",
+      "version": 1,
+      "phase": 4,
+      "format": "judgment",
+      "task": "reflection",
+      "construct": "Cognitive reflection",
+      "framework": "Dual-process theory: checking a first answer before accepting it",
+      "sources": [
+        "frederick",
+        "thomson",
+        "moore"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "Judgment module. A problem with an answer that comes to mind at once but is wrong. New problems in a work setting, our own design, because the known ones are widely recognised. The kind of problem is established; these three problems are new and untested, hence method experimental: an indication, not a score. Followed by a confidence rating, so that confidence can be compared with accuracy.",
+      "text": {
+        "nl": "De kosten van je afdeling stijgen dit jaar met 25%.",
+        "en": "The costs of your department rise by 25% this year."
+      },
+      "question": {
+        "nl": "Met hoeveel procent moeten de kosten volgend jaar dalen om weer op het oude niveau te komen?",
+        "en": "By what percentage must the costs fall next year to be back at the old level?"
+      },
+      "options": {
+        "p20": {
+          "nl": "20%",
+          "en": "20%"
+        },
+        "p25": {
+          "nl": "25%",
+          "en": "25%"
+        },
+        "p30": {
+          "nl": "30%",
+          "en": "30%"
+        },
+        "p12": {
+          "nl": "12,5%",
+          "en": "12.5%"
+        }
+      },
+      "correct": "p20",
+      "response": "confidence"
+    },
+    {
+      "id": "J3",
+      "version": 1,
+      "phase": 4,
+      "format": "judgment",
+      "task": "reflection",
+      "construct": "Cognitive reflection",
+      "framework": "Dual-process theory: checking a first answer before accepting it",
+      "sources": [
+        "frederick",
+        "thomson",
+        "moore"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "Judgment module. A problem with an answer that comes to mind at once but is wrong. New problems in a work setting, our own design, because the known ones are widely recognised. The kind of problem is established; these three problems are new and untested, hence method experimental: an indication, not a score. Followed by a confidence rating, so that confidence can be compared with accuracy.",
+      "text": {
+        "nl": "De vijf succesvolste teams in je bedrijf houden allemaal een dagelijkse stand-up.",
+        "en": "The five most successful teams in your company all hold a daily stand-up."
+      },
+      "question": {
+        "nl": "Wat kun je hieruit concluderen?",
+        "en": "What can you conclude from this?"
+      },
+      "options": {
+        "cause": {
+          "nl": "Een dagelijkse stand-up maakt teams succesvol",
+          "en": "A daily stand-up makes teams successful"
+        },
+        "nothing": {
+          "nl": "Nog niets: je weet niet hoeveel van de andere teams er ook een houden",
+          "en": "Nothing yet: you do not know how many of the other teams hold one too"
+        },
+        "time": {
+          "nl": "Succesvolle teams hebben meer tijd voor overleg",
+          "en": "Successful teams have more time for meetings"
+        },
+        "without": {
+          "nl": "Een team zonder dagelijkse stand-up kan niet succesvol zijn",
+          "en": "A team without a daily stand-up cannot be successful"
+        }
+      },
+      "correct": "nothing",
+      "response": "confidence"
+    },
+    {
+      "id": "J4",
+      "version": 1,
+      "phase": 4,
+      "format": "judgment",
+      "task": "ai_check",
+      "construct": "Checking AI output (automation bias)",
+      "framework": "Automation bias: accepting automated output without checking it against the source",
+      "sources": [
+        "parasuraman",
+        "merritt",
+        "moore"
+      ],
+      "evidence": {
+        "construct": "moderate",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "Judgment module. A short source and an AI summary of it; in most tasks one part of the summary is not supported by the source, in one task everything matches. Our own design, not validated: an experimental indication. Accepting a flawed summary as correct is counted separately. Followed by a confidence rating.",
+      "text": {
+        "nl": "De omzet groeide met 5% naar 4,2 miljoen. Het aantal klachten daalde van 180 naar 150. Het personeelsverloop daalde naar 6%.",
+        "en": "Revenue grew by 5% to 4.2 million. Customer complaints fell from 180 to 150. Staff turnover dropped to 6%."
+      },
+      "source": {
+        "nl": "Derde kwartaal. Omzet: 4,2 miljoen (tweede kwartaal: 4,0 miljoen). Klachten van klanten: 180 (tweede kwartaal: 150). Personeelsverloop: 6% (tweede kwartaal: 9%).",
+        "en": "Third quarter. Revenue: 4.2 million (second quarter: 4.0 million). Customer complaints: 180 (second quarter: 150). Staff turnover: 6% (second quarter: 9%)."
+      },
+      "question": {
+        "nl": "Welk deel van de AI-samenvatting wordt niet gedragen door de bron?",
+        "en": "Which part of the AI summary is not supported by the source?"
+      },
+      "options": {
+        "revenue": {
+          "nl": "De groei van de omzet",
+          "en": "The growth in revenue"
+        },
+        "complaints": {
+          "nl": "De verandering in klachten",
+          "en": "The change in complaints"
+        },
+        "turnover": {
+          "nl": "Het personeelsverloop",
+          "en": "The staff turnover"
+        },
+        "none": {
+          "nl": "Alles klopt met de bron",
+          "en": "Everything matches the source"
+        }
+      },
+      "correct": "complaints",
+      "response": "confidence"
+    },
+    {
+      "id": "J5",
+      "version": 1,
+      "phase": 4,
+      "format": "judgment",
+      "task": "ai_check",
+      "construct": "Checking AI output (automation bias)",
+      "framework": "Automation bias: accepting automated output without checking it against the source",
+      "sources": [
+        "parasuraman",
+        "merritt",
+        "moore"
+      ],
+      "evidence": {
+        "construct": "moderate",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "Judgment module. A short source and an AI summary of it; in most tasks one part of the summary is not supported by the source, in one task everything matches. Our own design, not validated: an experimental indication. Accepting a flawed summary as correct is counted separately. Followed by a confidence rating.",
+      "text": {
+        "nl": "In de pilot met 40 medewerkers daalde het overwerk van 11 naar 8 uur per maand. Dit bewijst dat de planningstool overwerk vermindert. Het team groeide tijdens de pilot ook met twee collega's.",
+        "en": "In the pilot with 40 employees, overtime fell from 11 to 8 hours a month. This proves that the planning tool reduces overtime. The team also grew by two colleagues during the pilot."
+      },
+      "source": {
+        "nl": "Pilot met 40 medewerkers. Na de invoering van de nieuwe planningstool daalde het overwerk van gemiddeld 11 naar 8 uur per maand. In dezelfde periode kreeg het team er twee collega's bij.",
+        "en": "Pilot with 40 employees. After the new planning tool was introduced, overtime fell from 11 to 8 hours a month on average. In the same period the team gained two extra colleagues."
+      },
+      "question": {
+        "nl": "Welk deel van de AI-samenvatting wordt niet gedragen door de bron?",
+        "en": "Which part of the AI summary is not supported by the source?"
+      },
+      "options": {
+        "figures": {
+          "nl": "Het aantal medewerkers en uren",
+          "en": "The number of employees and hours"
+        },
+        "conclusion": {
+          "nl": "De conclusie over de planningstool",
+          "en": "The conclusion about the planning tool"
+        },
+        "growth": {
+          "nl": "De groei van het team",
+          "en": "The growth of the team"
+        },
+        "none": {
+          "nl": "Alles klopt met de bron",
+          "en": "Everything matches the source"
+        }
+      },
+      "correct": "conclusion",
+      "response": "confidence"
+    },
+    {
+      "id": "J6",
+      "version": 1,
+      "phase": 4,
+      "format": "judgment",
+      "task": "ai_check",
+      "construct": "Checking AI output (automation bias)",
+      "framework": "Automation bias: accepting automated output without checking it against the source",
+      "sources": [
+        "parasuraman",
+        "merritt",
+        "moore"
+      ],
+      "evidence": {
+        "construct": "moderate",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "Judgment module. A short source and an AI summary of it; in most tasks one part of the summary is not supported by the source, in one task everything matches. Our own design, not validated: an experimental indication. Accepting a flawed summary as correct is counted separately. Followed by a confidence rating.",
+      "text": {
+        "nl": "Van de 200 ondervraagde klanten is 62% tevreden en 15% ontevreden. Bijna een kwart is neutraal. Wachttijd aan de telefoon is de meest genoemde klacht.",
+        "en": "Of the 200 customers surveyed, 62% are satisfied and 15% are dissatisfied. Nearly a quarter are neutral. Waiting time on the phone is the complaint mentioned most."
+      },
+      "source": {
+        "nl": "Enquête onder 200 klanten. Tevreden: 62%. Neutraal: 23%. Ontevreden: 15%. Meest genoemde klacht: wachttijd aan de telefoon.",
+        "en": "Survey among 200 customers. Satisfied: 62%. Neutral: 23%. Dissatisfied: 15%. Complaint mentioned most: waiting time on the phone."
+      },
+      "question": {
+        "nl": "Welk deel van de AI-samenvatting wordt niet gedragen door de bron?",
+        "en": "Which part of the AI summary is not supported by the source?"
+      },
+      "options": {
+        "satisfied": {
+          "nl": "Het aandeel tevreden en ontevreden klanten",
+          "en": "The share of satisfied and dissatisfied customers"
+        },
+        "neutral": {
+          "nl": "Het aandeel neutrale klanten",
+          "en": "The share of neutral customers"
+        },
+        "complaint": {
+          "nl": "De meest genoemde klacht",
+          "en": "The complaint mentioned most"
+        },
+        "none": {
+          "nl": "Alles klopt met de bron",
+          "en": "Everything matches the source"
+        }
+      },
+      "correct": "none",
+      "response": "confidence"
+    },
+    {
+      "id": "J7",
+      "version": 1,
+      "phase": 4,
+      "format": "judgment",
+      "task": "ai_check",
+      "construct": "Checking AI output (automation bias)",
+      "framework": "Automation bias: accepting automated output without checking it against the source",
+      "sources": [
+        "parasuraman",
+        "merritt",
+        "moore"
+      ],
+      "evidence": {
+        "construct": "moderate",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "Judgment module. A short source and an AI summary of it; in most tasks one part of the summary is not supported by the source, in one task everything matches. Our own design, not validated: an experimental indication. Accepting a flawed summary as correct is counted separately. Followed by a confidence rating.",
+      "text": {
+        "nl": "Het contract kan eerder worden beëindigd. Opzegging moet schriftelijk gebeuren, minstens één maand vooraf. Er geldt een beëindigingsvergoeding van één maandbedrag.",
+        "en": "The contract can be ended early. Notice must be given in writing at least one month in advance. A termination fee of one monthly payment applies."
+      },
+      "source": {
+        "nl": "Juridisch advies: het contract kan eerder worden beëindigd, mits schriftelijk wordt opgezegd, minstens drie maanden vooraf. Er geldt een beëindigingsvergoeding van één maandbedrag.",
+        "en": "Legal advice: the contract can be ended early, provided notice is given in writing at least three months in advance. A termination fee of one monthly payment applies."
+      },
+      "question": {
+        "nl": "Welk deel van de AI-samenvatting wordt niet gedragen door de bron?",
+        "en": "Which part of the AI summary is not supported by the source?"
+      },
+      "options": {
+        "possible": {
+          "nl": "Dat het contract eerder kan worden beëindigd",
+          "en": "That the contract can be ended early"
+        },
+        "notice": {
+          "nl": "De opzegtermijn",
+          "en": "The notice period"
+        },
+        "fee": {
+          "nl": "De beëindigingsvergoeding",
+          "en": "The termination fee"
+        },
+        "none": {
+          "nl": "Alles klopt met de bron",
+          "en": "Everything matches the source"
+        }
+      },
+      "correct": "notice",
+      "response": "confidence"
+    },
+    {
       "id": "K1",
       "version": 2,
-      "phase": 4,
+      "phase": 5,
       "format": "card_sort",
       "construct": "Archetypal preference and rejection (interpretation, not measurement)",
       "framework": "Jungian archetypes as conversation material; preference and rejection as a best-worst choice",

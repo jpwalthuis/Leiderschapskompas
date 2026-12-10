@@ -18,8 +18,8 @@ describe("item register in content/", () => {
     expect(validateItemRegister(real)).toEqual([]);
   });
 
-  it("has items in all four phases", () => {
-    expect(new Set(real.items.map((i) => i.phase))).toEqual(new Set([1, 2, 3, 4]));
+  it("has items in all five phases", () => {
+    expect(new Set(real.items.map((i) => i.phase))).toEqual(new Set([1, 2, 3, 4, 5]));
   });
 
   it("gives the image choice 5 seconds (owner's choice)", () => {
