@@ -1,6 +1,6 @@
 # Leadership Compass
 
-Digital test that maps personality, leadership and drivers, with a report for the participant, an extended report and dashboard for the coach, and an anonymised benchmark. The product name is Leadership Compass, in every language. The owner of the test is Ekana (ekana.nl); the app follows Ekana's house style. Coaches use the test under a licence from Ekana. There is no direct access for commissioning organisations or employers. The test is offered in Saudi Arabia only.
+Digital test that maps personality, leadership and drivers, with a report for the participant, an extended report and dashboard for the coach, and an anonymised benchmark. The product name is Leadership Compass, in every language. The owner of the test is xlrAID (xlraid.org; always written xlrAID); the app follows the xlrAID house style. Coaches use the test under a licence from xlrAID. There is no direct access for commissioning organisations or employers. The test is offered in Saudi Arabia only.
 
 Read before you start:
 - `docs/build-plan.md`: phases, order and definition of done per phase.
@@ -36,7 +36,7 @@ These rules apply to every change. A change that breaks one of them is not merge
 17. No real participant data in this repository, in tests or in development environments. Use synthetic data (see the generator in the prototype).
 
 ### Technology
-18. Mobile first. The app must work well on a phone and on an unfolded foldable phone. Colours come from the tokens in `src/app/globals.css` (Ekana house style) and meet WCAG contrast: 4.5:1 for text, 3:1 for controls and graphical elements. The brand orange itself is too light for text and is decorative only.
+18. Mobile first. The app must work well on a phone and on an unfolded foldable phone. Colours come from the tokens in `src/app/globals.css` (xlrAID house style, taken from the xlrAID web brand kit; no colour outside the kit) and meet WCAG contrast: 4.5:1 for text, 3:1 for controls and graphical elements. Orange is punctuation only, the gradient carries the primary button only, and the wordmark is the supplied bitmap, never set in a typeface. Jade and orange are too light for text or controls on light surfaces.
 19. English is the reference language: the default in the UI and the version the scores are pooled to. Dutch is shown when the browser's preferred language is Dutch. Arabic comes later and needs a right-to-left layout and a reviewed translation. All UI text lives in translation files (`src/i18n/messages/en.json` and `src/i18n/messages/nl.json`), and every key must exist in every language. Participant-facing item texts are stored per language in the item register. Every session records the language it was taken in.
 20. Scoring is a pure, tested module with no database or UI dependencies.
 21. Every phase in the build plan ends with working tests. For scoring and privacy rules, write the test first.

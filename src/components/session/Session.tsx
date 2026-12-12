@@ -19,6 +19,7 @@ import {
 } from "@/engine";
 import { sampleSession } from "@/sample";
 import { Report } from "@/components/report/Report";
+import { Wordmark } from "@/components/Wordmark";
 import { CardSort, Dilemma, ImageChoice, Judgment, Statement, Vignette, type Choice } from "./Questions";
 
 function makeStore(): SessionStore {
@@ -140,7 +141,7 @@ export function Session({ register }: { register: ItemRegister }) {
     return (
       <div className="stack">
         <h1>{t("session.welcome.title")}</h1>
-        <p className="publisher">{t("app.publisher", { owner: "" })}<b>{t("app.owner")}</b></p>
+        <p className="publisher">{t("app.publisher", { owner: "" })}<Wordmark /></p>
         <p className="muted">{t("session.welcome.text")}</p>
         <section className="panel">
           <ol className="phases">

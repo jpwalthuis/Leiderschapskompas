@@ -2,7 +2,7 @@
  * Builds dist/demo.html: one standalone HTML file with the real session (React, engine, item register, house style).
  * Usage: npm run demo
  *
- * The Cardo font (from @fontsource/cardo) and the card photos (from public/cards) are embedded,
+ * The Inter font, the xlrAID wordmark and the card photos (all from public/) are embedded,
  * so the demo loads no external resources.
  */
 import { build } from "esbuild";
@@ -27,13 +27,13 @@ const js = await build({
   write: false,
 });
 
-async function font(weight) {
-  const path = resolve(root, `node_modules/@fontsource/cardo/files/cardo-latin-${weight}-normal.woff2`);
-  const data = (await readFile(path)).toString("base64");
-  return `@font-face{font-family:"Cardo";font-style:normal;font-weight:${weight};font-display:swap;src:url(data:font/woff2;base64,${data}) format("woff2")}`;
-}
-
-const css = (await readFile(resolve(root, "src/app/globals.css"), "utf8")) + (await font(400)) + (await font(700));
+// Embed the Inter font from public/fonts: the demo has no server that serves public/.
+const inter = (await readFile(resolve(root, "public/fonts/InterVariable.woff2"))).toString("base64");
+const css = (await readFile(resolve(root, "src/app/globals.css"), "utf8")).replace(
+  'url("/fonts/InterVariable.woff2")',
+  `url(data:font/woff2;base64,${inter})`,
+);
+if (css.includes('"/fonts/')) throw new Error("The font was not embedded.");
 // Embed the card photos from public/cards: the demo has no server that serves public/.
 let script = js.outputFiles[0].text;
 for (const name of await readdir(resolve(root, "public/cards"))) {
@@ -41,6 +41,11 @@ for (const name of await readdir(resolve(root, "public/cards"))) {
   script = script.split(`"/cards/${name}"`).join(`"data:image/jpeg;base64,${data}"`);
 }
 if (script.includes('"/cards/')) throw new Error("Not all card photos were embedded.");
+for (const name of await readdir(resolve(root, "public/brand"))) {
+  const data = (await readFile(resolve(root, "public/brand", name))).toString("base64");
+  script = script.split(`"/brand/${name}"`).join(`"data:image/webp;base64,${data}"`);
+}
+if (script.includes('"/brand/')) throw new Error("The wordmark was not embedded.");
 script = script.replace(/<\/script/gi, "<\\/script");
 
 const html = `<title>Leadership Compass demo</title>

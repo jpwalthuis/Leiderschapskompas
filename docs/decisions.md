@@ -83,4 +83,9 @@
 | 2026-12-12 | English is the reference language; scores from other languages are pooled to it. Arabic follows later; Dutch stays available | Owner's decision. Equivalence between languages has not been tested; every session records its language so that it can be tested once there are data |
 | 2026-12-12 | English wording review: 15 released items reworded (version raised, earlier text kept in `history`), three unreleased items adjusted | Plain wording for readers who use English as a second language; gender removed from two scenarios; one checking task made unambiguous |
 | 2026-12-12 | Card names Rebel, Ruler and Jester are kept for now | They may read differently in Saudi Arabia and in Arabic; to be tested with local readers before the Arabic version, not changed on a guess |
+| 2026-12-12 | The owner and licensor of the test is xlrAID; the app follows the xlrAID house style. This replaces the Ekana rows of 2026-10-25 above | Owner's decision |
+| 2026-12-12 | Colours, type and rules are taken from the xlrAID web brand kit (the `BRAND.md` and `tokens.css` of the xlrAID website repository): ivory and white surfaces with navy text, Deep Emerald accents, the lime-to-jade gradient on the primary button only, Inter self-hosted, the wordmark as the supplied bitmap | One brand across xlrAID products; no colour outside the kit |
+| 2026-12-12 | Signature Orange is used once: the mark on a notice that needs attention | Kit rule: orange is punctuation, at most two instances in view |
+| 2026-12-12 | Chart series are Deep Emerald and Deep Navy (dark: Jade and Sky) | The only kit pairs that separate for colour-blind readers and reach 3:1. They miss the validator's lightness and chroma bands, so charts keep a legend, direct labels and a table |
+| 2026-12-12 | Dark mode uses the kit's navy surfaces with white text and jade accents | Kit rule: surfaces decide text colour |
 

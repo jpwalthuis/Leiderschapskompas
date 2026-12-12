@@ -18,7 +18,7 @@ const placeholders = (s: string) => [...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1
 describe("translation layer", () => {
   it("English is the default language", () => {
     expect(DEFAULT_LANGUAGE).toBe("en");
-    expect(t("app.owner")).toBe("Ekana");
+    expect(t("app.owner")).toBe("xlrAID");
   });
 
   it("returns the text in the requested language", () => {

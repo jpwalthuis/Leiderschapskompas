@@ -2,8 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { headers } from "next/headers";
 import { DIRECTION, detectLanguage, t } from "@/i18n";
 import { LanguageProvider } from "@/i18n/context";
-import "@fontsource/cardo/400.css";
-import "@fontsource/cardo/700.css";
 import "./globals.css";
 
 /** The page language follows the browser: Dutch if the browser prefers Dutch, otherwise English (hard rule 19). */
@@ -21,8 +19,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#F2F2F2" },
-    { media: "(prefers-color-scheme: dark)", color: "#1B1917" },
+    { media: "(prefers-color-scheme: light)", color: "#F7F5EF" },
+    { media: "(prefers-color-scheme: dark)", color: "#06172B" },
   ],
 };
 
