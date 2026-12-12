@@ -17,7 +17,7 @@ for (const { locale, language } of LOCALES) {
       test("participant report shows all components", async ({ page }) => {
         await openSample(page);
         await expect(page.getByText(m("report.ui.sample"))).toBeVisible();
-        for (const id of ["summary", "orientation", "energy", "thinking", "drivers", "conflict", "archetypes", "doesNotSay"]) {
+        for (const id of ["summary", "orientation", "energy", "thinking", "drivers", "conflict", "judgment", "archetypes", "doesNotSay"]) {
           await expect(page.getByRole("heading", { name: m(`report.${id}.title`), exact: true })).toBeVisible();
         }
         // Rule 5: the reflex sits next to agency, marked experimental.
@@ -28,8 +28,8 @@ for (const { locale, language } of LOCALES) {
         const archetypes = page.locator('[data-section="archetypes"]');
         await expect(archetypes.getByText(m("report.interpretation")).first()).toBeVisible();
         await expect(archetypes.locator("[data-card]")).toHaveCount(4);
-        // Card photos really load.
-        const loaded = await archetypes.locator("img").evaluateAll((imgs) => imgs.map((i) => (i as HTMLImageElement).complete && (i as HTMLImageElement).naturalWidth > 0));
+        // Card illustrations really load, each with a description for screen readers.
+        const loaded = await archetypes.locator("img").evaluateAll((imgs) => imgs.map((i) => (i as HTMLImageElement).complete && (i as HTMLImageElement).naturalWidth > 0 && !!(i as HTMLImageElement).alt));
         expect(loaded).toEqual([true, true, true, true]);
         // Charts.
         const compass = ["ratio", "intuition", "feeling", "realism"].map((p, i) => `${m(`report.label.${p}`)} ${[75, 75, 50, 25][i]}`).join(", ");
@@ -46,22 +46,27 @@ for (const { locale, language } of LOCALES) {
         const coach = page.getByRole("tab", { name: m("report.ui.tabs.coach") });
         await coach.click();
         await expect(coach).toHaveAttribute("aria-selected", "true");
-        for (const id of ["readingGuide", "compass", "keyFigures", "quality", "debriefQuestions", "evidence", "rules", "provenance"]) {
+        for (const id of ["readingGuide", "compass", "keyFigures", "quality", "debriefQuestions", "judgment", "evidence", "rules", "provenance"]) {
           await expect(page.getByRole("heading", { name: m(`report.coach.${id}.title`), exact: true })).toBeVisible();
         }
         // The same charts as the participant sees, above the tables.
         for (const [section, chart] of [["keyFigures", ".chart-position"], ["compass", ".chart-compass"], ["needs", ".chart-balance"], ["pressure", ".pressure-course"], ["values", ".value-circle"]]) {
           await expect(page.locator(`[data-section="${section}"] ${chart}`), section).toBeVisible();
         }
+        // Judgment module: three scales as bars, the task outcome as counts.
+        const judgment = page.locator('[data-section="judgment"]');
+        await expect(judgment.getByRole("meter", { name: m("report.label.trustInAutomation"), exact: true })).toHaveAttribute("aria-valuenow", "75");
+        await expect(judgment.getByText(m("report.coach.judgment.dilemmasTitle"))).toBeVisible();
         const evidence = page.locator('[data-section="evidence"]');
         await expect(evidence.locator('tr[data-use="interpretation"]')).toContainText(m("report.component.cards"));
-        await expect(evidence.locator('tr[data-use="indication"]')).toContainText(m("report.component.reflex"));
+        await expect(evidence.locator('tr[data-use="indication"]').first()).toContainText(m("report.component.reflex"));
         // An explanation per component, collapsible.
-        const term = language === "nl" ? "zelfdeterminatietheorie" : "self-determination theory";
+        // The first words of the explanation, taken from the message file so that the test holds in every language.
+        const term = m("report.explanation.needs").split("\n")[0].split(" ").slice(0, 6).join(" ");
         const explanation = page.locator('[data-section="needs"] details.explanation');
         await expect(explanation.getByText(term)).toBeHidden();
         await explanation.getByText(m("report.ui.explanation")).click();
-        await expect(explanation.getByText(new RegExp(term))).toBeVisible();
+        await expect(explanation.getByText(term)).toBeVisible();
         await noHorizontalScroll(page);
       });
     });

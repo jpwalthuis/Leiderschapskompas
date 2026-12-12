@@ -54,13 +54,13 @@ describe("structure", () => {
 
   it("contains the agreed participant sections, in a fixed order", () => {
     expect(r.participant.map((s) => s.id)).toEqual([
-      "summary", "orientation", "energy", "thinking", "drivers", "conflict", "archetypes", "doesNotSay",
+      "summary", "orientation", "energy", "thinking", "drivers", "conflict", "judgment", "archetypes", "doesNotSay",
     ]);
   });
 
   it("contains for the coach key figures, quality, debrief questions and evidence levels as well", () => {
     expect(r.coach.map((s) => s.id)).toEqual([
-      "readingGuide", "keyFigures", "quality", "debriefQuestions", "needs", "compass", "pressure", "values", "cards", "evidence", "rules", "provenance",
+      "readingGuide", "keyFigures", "quality", "debriefQuestions", "needs", "compass", "pressure", "values", "judgment", "cards", "evidence", "rules", "provenance",
     ]);
   });
 
@@ -198,16 +198,16 @@ describe("rule 3: archetypes as interpretation, not measurement", () => {
 
   it("shows the participant's card choices in their own order", () => {
     const c = blocks(section(report(), "participant", "archetypes"), "cards")[0];
-    expect(c.prefer.map((x) => x.id)).toEqual(["sage", "explorer"]);
-    expect(c.reject.map((x) => x.id)).toEqual(["caregiver", "jester"]);
+    expect(c.prefer.map((x) => x.id)).toEqual(["elder", "guide"]);
+    expect(c.reject.map((x) => x.id)).toEqual(["host", "poet"]);
   });
 
   it("names the cards of that pool for the measured balance, in the reader's language", () => {
     const s = section(report(), "participant", "archetypes");
     const t = texts([s]).find((x) => x.key.startsWith("report.archetypes.balance."))!;
     expect(t.key).toBe("report.archetypes.balance.agentic");
-    expect(en(t)).toContain("Warrior, Ruler, Explorer, Creator and Rebel");
-    expect(nl(t)).toContain("Strijder, Heerser, Ontdekker, Schepper en Rebel");
+    expect(en(t)).toContain("Falconer, Caravan leader, Desert guide and Pearl diver");
+    expect(nl(t)).toContain("Valkenier, Karavaanleider, Woestijngids en Parelduiker");
   });
 
   it("without the card exercise: only the balance, and the notice that the exercise was not done", () => {
@@ -227,7 +227,8 @@ describe("evidence levels in the coach report", () => {
 
   it("has one row per component", () => {
     expect(rows().map((r) => r.component.key.split(".").at(-1))).toEqual([
-      "agency", "communion", "extraversion", "needs", "conflictAtRest", "ratio", "feeling", "intuition", "realism", "values", "careOnFailure", "reflex", "underPressure", "cards",
+      "agency", "communion", "extraversion", "needs", "conflictAtRest", "ratio", "feeling", "intuition", "realism", "values", "careOnFailure",
+      "trustInAutomation", "learningOrientation", "empowering", "reflex", "underPressure", "reflection", "aiCheck", "cards",
     ]);
   });
 
@@ -294,8 +295,8 @@ describe("debrief questions for the coach", () => {
 
   it("names the chosen cards in the reader's language", () => {
     const q = texts([section(report(), "coach", "debriefQuestions")]).find((x) => x.key === "report.question.cards")!;
-    expect(en(q)).toContain("Sage");
-    expect(nl(q)).toContain("Wijze");
+    expect(en(q)).toContain("Elder");
+    expect(nl(q)).toContain("Oudste");
   });
 
   it("asks about a large difference between reflex and self-image", () => {
@@ -436,8 +437,8 @@ describe("what this could mean", () => {
   it("the cards get an interpretation per chosen card", () => {
     const b = blocks(section(report(), "participant", "archetypes"), "meaning")[0];
     expect(b.paragraphs.map((x) => x.key)).toEqual([
-      "report.meaning.card.sage.prefer", "report.meaning.card.explorer.prefer",
-      "report.meaning.card.caregiver.reject", "report.meaning.card.jester.reject", "report.meaning.card.shadow",
+      "report.meaning.card.elder.prefer", "report.meaning.card.guide.prefer",
+      "report.meaning.card.host.reject", "report.meaning.card.poet.reject", "report.meaning.card.shadow",
     ]);
   });
 
@@ -472,7 +473,7 @@ describe("charts in the coach report as well", () => {
   const charts = ["position", "axis", "balance", "compass", "valueCircle", "pressureCourse", "bars"];
 
   it("every component with scores starts with a chart, the table sits below it", () => {
-    for (const id of ["keyFigures", "needs", "compass", "pressure", "values"]) {
+    for (const id of ["keyFigures", "needs", "compass", "pressure", "values", "judgment"]) {
       const s = section(report(), "coach", id);
       const first = s.blocks.findIndex((b) => charts.includes(b.kind));
       expect(first, id).toBeGreaterThanOrEqual(0);
@@ -491,5 +492,104 @@ describe("charts in the coach report as well", () => {
     const s = section(report({ timeLimits: false }), "coach", "pressure");
     expect(blocks(s, "bars")).toHaveLength(1);
     expect(blocks(s, "pressureCourse")).toHaveLength(0);
+  });
+});
+
+describe("judgment module in the reports", () => {
+  const participant = (opts: Opts = {}) => section(report(opts), "participant", "judgment");
+  const coach = (opts: Opts = {}) => section(report(opts), "coach", "judgment");
+  const tasks = reg.items.filter((i) => i.format === "judgment");
+  const skipAll = { skip: tasks.map((i) => i.id) };
+
+  it("shows the three scales as bars, with the note that 0 to 100 is the position on the response scale (rule 6)", () => {
+    const b = blocks(participant(), "bars")[0];
+    expect(b.bars.map((x) => [x.label.key, x.value])).toEqual([
+      ["report.label.trustInAutomation", 75], ["report.label.learningOrientation", 75], ["report.label.empowering", 25],
+    ]);
+    expect(keys([participant()])).toContain("report.scaleNote");
+  });
+
+  it("flags the tasks as experimental and few, and repeats that under what the report does not say", () => {
+    expect(keys([participant()])).toContain("report.judgment.note");
+    expect(keys([section(report(), "participant", "doesNotSay")])).toContain("report.doesNotSay.judgment");
+  });
+
+  it("gives the task outcome as counts, never as a scale score or bar", () => {
+    const list = blocks(participant(), "list")[0].items;
+    expect(list.map((x) => x.key)).toEqual([
+      "report.judgment.reflection", "report.judgment.aiCheck", "report.judgment.accepted", "report.judgment.calibration.overconfident",
+    ]);
+    expect(en(list[0])).toBe("Problems to think through: 2 of 3 right.");
+    expect(nl(list[1])).toBe("AI-samenvattingen controleren: 2 van de 4 goed.");
+    expect(en(list[3])).toMatch(/86% sure.*57% of your answers/);
+    expect(blocks(participant(), "bars").flatMap((b) => b.bars)).toHaveLength(3);
+  });
+
+  it("does not tell the participant which tasks were right", () => {
+    const all = texts([participant()]).map(en).join(" ");
+    for (const i of tasks) expect(all).not.toContain(i.id);
+    expect(blocks(participant(), "table")).toHaveLength(0);
+  });
+
+  it("with too few answered tasks: no outcome and no calibration, but the scales stay", () => {
+    const s = participant(skipAll);
+    expect(keys([s])).toContain("report.judgment.insufficient");
+    expect(keys([s]).some((k) => k.startsWith("report.judgment.calibration."))).toBe(false);
+    expect(blocks(s, "bars")[0].bars).toHaveLength(3);
+    expect(blocks(coach(skipAll), "keyFigures")[0].items.slice(3).map((x) => x.value)).toEqual([null, null, null, null, null, null]);
+  });
+
+  it("names accepted errors only when there were any", () => {
+    const right = Object.fromEntries(tasks.map((i) => [i.id, i.correct!]));
+    const s = participant({ override: right });
+    expect(keys([s])).toContain("report.judgment.acceptedNone");
+    expect(keys([s])).not.toContain("report.meaning.judgment.accepted");
+  });
+
+  it("coach: the chart first, then key figures and a row per task", () => {
+    const s = coach();
+    expect(s.blocks[0].kind).toBe("bars");
+    expect(blocks(s, "keyFigures")[0].items.map((x) => x.value)).toEqual([75, 75, 25, 2, 2, 2, 57, 86, 29]);
+    const table = blocks(s, "table")[0];
+    expect(table.rows.map((r) => r[0])).toEqual(tasks.map((i) => i.id));
+    expect(table.rows.map((r) => (r[2] as Text).key.split(".").at(-1))).toEqual(["right", "wrong", "right", "right", "wrong", "right", "wrong"]);
+  });
+
+  it("coach: three dilemmas for the conversation, marked as not measured", () => {
+    expect(keys([coach()])).toEqual(expect.arrayContaining([
+      "report.coach.judgment.dilemmasTitle", "report.coach.judgment.dilemma.outcomes", "report.coach.judgment.dilemma.priorities", "report.coach.judgment.dilemma.deal",
+    ]));
+    expect(en({ key: "report.coach.judgment.dilemmasTitle" })).toMatch(/not measured/);
+  });
+
+  it("debrief questions: overestimation, accepted errors and keeping approval", () => {
+    const q = (opts: Opts = {}) => blocks(section(report(opts), "coach", "debriefQuestions"), "list")[0].items.map((x) => x.key);
+    expect(q()).toEqual(expect.arrayContaining(["report.question.overconfident", "report.question.acceptedFlawed", "report.question.approval"]));
+    const right = Object.fromEntries(tasks.map((i) => [i.id, i.correct!]));
+    const calm = q({ override: { ...right, G1: "4", G2: "4", G3: "4", G4: "2" }, confidence: Object.fromEntries(tasks.map((i) => [i.id, 100])) });
+    for (const k of ["report.question.overconfident", "report.question.underconfident", "report.question.acceptedFlawed", "report.question.approval"]) expect(calm).not.toContain(k);
+    expect(q({ override: right, confidence: Object.fromEntries(tasks.map((i) => [i.id, 25])) })).toContain("report.question.underconfident");
+  });
+
+  it("evidence: the tasks count as an indication, the scales as a measurement", () => {
+    const rows = blocks(section(report(), "coach", "evidence"), "evidence")[0].rows;
+    const row = (id: string) => rows.find((r) => r.component.key === `report.component.${id}`)!;
+    expect(row("aiCheck")).toMatchObject({ construct: "moderate", method: "experimental", use: "indication", count: 4 });
+    expect(row("reflection")).toMatchObject({ method: "experimental", use: "indication", count: 3 });
+    expect(row("learningOrientation")).toMatchObject({ construct: "strong", use: "measurement", count: 4 });
+    expect(row("empowering")).toMatchObject({ method: "moderate", use: "measurement" });
+  });
+});
+
+describe("lists in the reader's language", () => {
+  const t = texts([section(report(), "participant", "archetypes")]).find((x) => x.key === "report.archetypes.balance.agentic")!;
+
+  it("English and Dutch: commas and a separate last word", () => {
+    expect(en(t)).toContain("Falconer, Caravan leader, Desert guide and Pearl diver");
+    expect(nl(t)).toContain("Valkenier, Karavaanleider, Woestijngids en Parelduiker");
+  });
+
+  it("Arabic: the Arabic comma, and و joined to the last item without a space", () => {
+    expect(translateText(t, "ar")).toContain("الصقّار، قائد القافلة، دليل الصحراء وغوّاص اللؤلؤ");
   });
 });

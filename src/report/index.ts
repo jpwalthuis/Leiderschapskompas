@@ -12,7 +12,7 @@
  */
 import { EVIDENCE_LEVELS, isMeasurable, type EvidenceLevel, type Item, type ItemRegister, type Localized } from "@/content/itemRegister";
 import { t as translate, type Language } from "@/i18n";
-import { BALANCE_MARGIN, STYLES, type CardInfo, type Need, type ScaleScore, type ScoreProfile, type Style } from "@/scoring";
+import { BALANCE_MARGIN, CALIBRATION_MARGIN, MIN_JUDGMENT_TASKS, STYLES, type CardInfo, type Need, type ScaleScore, type ScoreProfile, type Style } from "@/scoring";
 
 /** Bands for the interpretation in words: below 35 low, 35 to 65 inclusive middle, above 65 high. */
 export const BAND_LOW = 35;
@@ -59,7 +59,7 @@ export function translateText(x: Text, language: Language): string {
     Object.entries(x.values ?? {}).map(([k, w]) => {
       if (!Array.isArray(w)) return [k, one(w)];
       const parts = w.map(one);
-      return [k, parts.length <= 1 ? parts.join("") : `${parts.slice(0, -1).join(", ")} ${translate("report.and", {}, language)} ${parts.at(-1)}`];
+      return [k, parts.length <= 1 ? parts.join("") : translate("report.listEnd", { list: parts.slice(0, -1).join(translate("report.listComma", {}, language)), last: parts.at(-1)! }, language)];
     }),
   );
   return translate(x.key, values, language);
@@ -388,6 +388,48 @@ export function makeReport(p: ScoreProfile, register: ItemRegister): Report {
     ],
   };
 
+  // Judgment module: three scales from statements, and counts from the judgment tasks (an experimental indication).
+  const j = p.judgment;
+  const judgmentAvailable = j.status === "available";
+  const verdict = j.calibration.verdict;
+  const judgmentScales = [
+    ["trust", "trustInAutomation", m.trustInAutomation],
+    ["learning", "learningOrientation", m.learningOrientation],
+    ["empowering", "empowering", m.empowering],
+  ] as const;
+  const judgmentMeaning: Text[] = [
+    ...judgmentScales.flatMap(([id, , s]) => (band(s.value) ? [t(`report.meaning.judgment.${id}.${band(s.value)}`)] : [])),
+    ...(verdict ? [t(`report.meaning.judgment.calibration.${verdict}`)] : []),
+    ...(judgmentAvailable && j.aiCheck.acceptedFlawed > 0 ? [t("report.meaning.judgment.accepted")] : []),
+  ];
+  const calibrationValues = { confidence: j.calibration.confidence ?? "–", accuracy: j.calibration.accuracy ?? "–" };
+  const judgmentSection: Section = {
+    id: "judgment",
+    label: t("report.judgment.label"),
+    title: t("report.judgment.title"),
+    kind: "measurement",
+    blocks: [
+      text("report.judgment.note", undefined, "muted"),
+      { kind: "bars", bars: judgmentScales.map(([, label, s]) => bar(label, s)) },
+      text("report.judgment.tasksTitle"),
+      judgmentAvailable
+        ? {
+            kind: "list",
+            items: [
+              t("report.judgment.reflection", { correct: j.reflection.correct, count: j.reflection.count }),
+              t("report.judgment.aiCheck", { correct: j.aiCheck.correct, count: j.aiCheck.count }),
+              ...(j.aiCheck.flawed > 0
+                ? [t(j.aiCheck.acceptedFlawed > 0 ? "report.judgment.accepted" : "report.judgment.acceptedNone", { flawed: j.aiCheck.flawed, accepted: j.aiCheck.acceptedFlawed })]
+                : []),
+              ...(verdict ? [t(`report.judgment.calibration.${verdict}`, calibrationValues)] : []),
+            ],
+          }
+        : text("report.judgment.insufficient"),
+      ...(judgmentMeaning.length ? [{ kind: "meaning" as const, paragraphs: judgmentMeaning, question: t("report.meaning.judgment.question") }] : []),
+      scaleNote(),
+    ],
+  };
+
   const doesNotSay: Section = {
     id: "doesNotSay",
     title: t("report.doesNotSay.title"),
@@ -402,6 +444,7 @@ export function makeReport(p: ScoreProfile, register: ItemRegister): Report {
           t("report.doesNotSay.snapshot"),
           t("report.doesNotSay.reflex"),
           t("report.doesNotSay.archetypes"),
+          t("report.doesNotSay.judgment"),
           ...(p.timeLimits ? [] : [t("report.doesNotSay.noTime")]),
         ],
       },
@@ -488,6 +531,11 @@ export function makeReport(p: ScoreProfile, register: ItemRegister): Report {
   if (topValue && bottomValue && OPPOSITE[topValue] === bottomValue) {
     questions.push(t("report.question.values", { top: t(`report.value.${topValue}.name`), bottom: t(`report.value.${bottomValue}.name`) }));
   }
+  if (verdict && verdict !== "calibrated") questions.push(t(`report.question.${verdict}`, calibrationValues));
+  if (judgmentAvailable && j.aiCheck.acceptedFlawed > 0) {
+    questions.push(t("report.question.acceptedFlawed", { accepted: j.aiCheck.acceptedFlawed, flawed: j.aiCheck.flawed, trust: m.trustInAutomation.value ?? "–" }));
+  }
+  if (band(m.empowering.value) === "low") questions.push(t("report.question.approval", { value: m.empowering.value! }));
   if (cards) {
     questions.push(t("report.question.cards", { prefer: { literal: cards.prefer[0].name }, reject: { literal: cards.reject[0].name } }));
     if (group && group !== "integrated" && cards.prefer.every((c) => c.pool !== group)) {
@@ -579,6 +627,43 @@ export function makeReport(p: ScoreProfile, register: ItemRegister): Report {
     ],
   };
 
+  const judgmentCoach: Section = {
+    id: "judgment",
+    title: t("report.coach.judgment.title"),
+    kind: "measurement",
+    explanation: explanation("judgment"),
+    blocks: [
+      ...take(judgmentSection, "bars"),
+      {
+        kind: "keyFigures",
+        items: [
+          ...judgmentScales.map(([, label, s]) => ({ value: s.value, label: t(`report.label.${label}`) })),
+          { value: judgmentAvailable ? j.reflection.correct : null, label: t("report.coach.judgment.figures.reflection", { count: j.reflection.count }) },
+          { value: judgmentAvailable ? j.aiCheck.correct : null, label: t("report.coach.judgment.figures.aiCheck", { count: j.aiCheck.count }) },
+          { value: judgmentAvailable ? j.aiCheck.acceptedFlawed : null, label: t("report.coach.judgment.figures.accepted", { flawed: j.aiCheck.flawed }) },
+          { value: j.calibration.accuracy, label: t("report.coach.judgment.figures.accuracy") },
+          { value: j.calibration.confidence, label: t("report.coach.judgment.figures.confidence") },
+          { value: j.calibration.difference, label: t("report.coach.judgment.figures.difference") },
+        ],
+      },
+      {
+        kind: "table",
+        head: ["task", "kindColumn", "outcome", "confidence", "time"].map((k) => t(`report.coach.judgment.${k}`)),
+        rows: j.tasks.map((r) => [
+          r.itemId,
+          t(`report.coach.judgment.kind.${r.task}`),
+          t(`report.coach.judgment.${r.correct === null ? "notAnswered" : r.correct ? "right" : "wrong"}`),
+          r.confidence,
+          r.responseTimeMs,
+        ]),
+      },
+      text("report.coach.judgment.note", undefined, "muted"),
+      text("report.coach.judgment.dilemmasTitle"),
+      { kind: "list", items: ["outcomes", "priorities", "deal"].map((k) => t(`report.coach.judgment.dilemma.${k}`)) },
+      scaleNote(),
+    ],
+  };
+
   const cardsCoach: Section = {
     id: "cards",
     label: INTERPRETATION,
@@ -613,6 +698,7 @@ export function makeReport(p: ScoreProfile, register: ItemRegister): Report {
           t("report.rule.values"),
           t("report.rule.balance", { margin: BALANCE_MARGIN }),
           t("report.rule.compass", { balance: COMPASS_BALANCE, difference: COMPASS_DIFFERENCE }),
+          t("report.rule.judgment", { minimum: MIN_JUDGMENT_TASKS, margin: CALIBRATION_MARGIN }),
           t("report.rule.cards"),
         ],
       },
@@ -640,8 +726,8 @@ export function makeReport(p: ScoreProfile, register: ItemRegister): Report {
 
   return {
     meta: { sessionId: p.sessionId, scoringVersion: p.scoringVersion, itemsetVersion: p.itemsetVersion, timeLimits: p.timeLimits },
-    participant: [summary, orientation, energy, thinking, drivers, conflict, archetypes, doesNotSay],
-    coach: [readingGuide, keyFigures, quality, debriefQuestions, needs, compass, pressure, values, cardsCoach, evidence, rules, provenance],
+    participant: [summary, orientation, energy, thinking, drivers, conflict, judgmentSection, archetypes, doesNotSay],
+    coach: [readingGuide, keyFigures, quality, debriefQuestions, needs, compass, pressure, values, judgmentCoach, cardsCoach, evidence, rules, provenance],
   };
 }
 
@@ -657,8 +743,13 @@ const COMPONENTS: [string, (i: Item) => boolean][] = [
   ["realism", (i) => i.subscale === "realism"],
   ["values", (i) => i.format === "dilemma" && !!i.option_a?.value],
   ["careOnFailure", (i) => i.format === "dilemma" && !!i.option_a?.pool],
+  ["trustInAutomation", (i) => i.subscale === "trust_automation"],
+  ["learningOrientation", (i) => i.subscale === "learning"],
+  ["empowering", (i) => i.subscale === "empowering"],
   ["reflex", (i) => i.format === "image_choice"],
   ["underPressure", (i) => i.format === "vignette"],
+  ["reflection", (i) => i.task === "reflection"],
+  ["aiCheck", (i) => i.task === "ai_check"],
   ["cards", (i) => i.format === "card_sort"],
 ];
 

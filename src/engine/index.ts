@@ -4,14 +4,14 @@
  *
  * Enforces hard rules 5 (session without time limits), 9 (item versions) and 10 (complete answer).
  */
-import { localize, type Item, type ItemRegister } from "@/content/itemRegister";
+import { CONFIDENCE_LEVELS, localize, NO_ERROR, type Item, type ItemRegister } from "@/content/itemRegister";
 import { DEFAULT_LANGUAGE, type Language } from "@/i18n";
 import { SCORING_VERSION } from "@/scoring/version";
 
 /** Version of the scoring rules in force when an answer was recorded; stored with every answer (hard rule 10). */
 export { SCORING_VERSION };
 
-export type Phase = 1 | 2 | 3 | 4;
+export type Phase = 1 | 2 | 3 | 4 | 5;
 
 export type Step =
   | { kind: "intro"; phase: Phase }
@@ -39,7 +39,11 @@ export interface Answer {
   /** 1 for the first answer; higher when the participant revises a statement. Earlier attempts are kept. */
   attempt: number;
   /** "most_least" for vignettes: `value` is the most likely response, `least` the least likely. */
-  response_format: "single" | "most_least" | "sort";
+  response_format: "single" | "most_least" | "sort" | "confidence";
+  /** Judgment tasks only: how sure the participant was of the answer, in percent. Absent in sessions from before the judgment module. */
+  confidence?: number | null;
+  /** Time between giving the answer and rating the confidence (no time limit). */
+  confidence_response_time_ms?: number | null;
   least: string | null;
   /** Time between choosing the most likely and the least likely response (no time limit). */
   least_response_time_ms: number | null;
@@ -92,7 +96,7 @@ const LIKERT = ["1", "2", "3", "4", "5"];
  */
 export function buildSteps(register: ItemRegister, seed = 0): Step[] {
   const steps: Step[] = [];
-  for (const phase of [1, 2, 3, 4] as const) {
+  for (const phase of [1, 2, 3, 4, 5] as const) {
     const items = register.items.filter((i) => i.phase === phase);
     if (items.length === 0) continue;
     steps.push({ kind: "intro", phase });
@@ -176,6 +180,7 @@ export function optionKeys(item: Item): string[] {
     case "dilemma":
       return ["a", "b"];
     case "vignette":
+    case "judgment":
       return Object.keys(item.options ?? {});
     case "card_sort":
       return (item.cards ?? []).map((c) => c.id);
@@ -189,7 +194,9 @@ export function optionKeys(item: Item): string[] {
 export function optionOrder(item: Item, seed: number): string[] {
   const keys = optionKeys(item);
   if (item.format === "likert") return keys;
-  return shuffle(keys, mulberry32(fnv1a(`${seed}:${item.id}@${item.version}`)));
+  const mixed = shuffle(keys, mulberry32(fnv1a(`${seed}:${item.id}@${item.version}`)));
+  // "Everything matches" always comes last, as the alternative to the three parts above it.
+  return item.format === "judgment" ? [...mixed.filter((k) => k !== NO_ERROR), ...mixed.filter((k) => k === NO_ERROR)] : mixed;
 }
 
 /** Fingerprint of the item set (id and version). Changes as soon as an item is added, removed or revised. */
@@ -228,6 +235,14 @@ export interface AnswerInput {
   least_response_time_ms?: number | null;
   /** Card exercise only. `value` is then the first preference. */
   sort?: Sort | null;
+  /** Judgment tasks only: confidence in percent, one of CONFIDENCE_LEVELS. */
+  confidence?: number | null;
+  confidence_response_time_ms?: number | null;
+}
+
+/** Is this a confidence level the participant could have chosen? */
+export function isConfidence(v: unknown): v is number {
+  return typeof v === "number" && (CONFIDENCE_LEVELS as readonly number[]).includes(v);
 }
 
 /** Average silent reading speed across studies (Brysbaert, 2019). */
@@ -235,7 +250,7 @@ export const READING_SPEED_WPM = 238;
 
 /** All text shown on screen with an item, in the session's language. */
 function screenText(item: Item, language: Language): string {
-  return [item.word, item.text, item.question, item.option_a?.text, item.option_b?.text, ...Object.values(item.options ?? {})]
+  return [item.word, item.text, item.source, item.question, item.option_a?.text, item.option_b?.text, ...Object.values(item.options ?? {})]
     .map((text) => localize(text, language))
     .filter(Boolean)
     .join(" ");
@@ -263,6 +278,10 @@ export function makeAnswer(session: Session, item: Item, input: AnswerInput): An
   }
   const mostLeast = item.response === "most_least";
   const sorting = item.format === "card_sort";
+  const rated = item.response === "confidence";
+  if (rated && !timedOut && !isConfidence(input.confidence)) {
+    throw new Error(`${item.id} lacks a valid confidence rating.`);
+  }
   if (sorting && (!isValidSort(input.sort, input.order) || input.sort.prefer[0] !== input.value)) {
     throw new Error(`${item.id} lacks a valid sort (two preferences and two rejections).`);
   }
@@ -291,7 +310,14 @@ export function makeAnswer(session: Session, item: Item, input: AnswerInput): An
     chosen_position: timedOut ? null : input.order.indexOf(input.value!),
     interrupted: input.interrupted ?? false,
     attempt: 1,
-    response_format: mostLeast ? "most_least" : sorting ? "sort" : "single",
+    response_format: mostLeast ? "most_least" : sorting ? "sort" : rated ? "confidence" : "single",
+    ...(rated
+      ? {
+          confidence: input.confidence!,
+          confidence_response_time_ms:
+            typeof input.confidence_response_time_ms === "number" ? Math.round(input.confidence_response_time_ms) : null,
+        }
+      : {}),
     least: mostLeast && !timedOut ? input.least! : null,
     least_response_time_ms:
       mostLeast && !timedOut && typeof input.least_response_time_ms === "number" ? Math.round(input.least_response_time_ms) : null,
@@ -315,6 +341,7 @@ export function checkAnswer(a: Answer): string[] {
   if (a.response_format === "sort" && (!isValidSort(a.sort, a.shown_order ?? []) || a.sort.prefer[0] !== a.value)) {
     m.push("sort incomplete");
   }
+  if (a.response_format === "confidence" && !isConfidence(a.confidence)) m.push("confidence rating missing");
   if (a.timed_out) {
     if (a.value !== null || a.response_time_ms !== null) m.push("time-out must not have a value or response time");
   } else {

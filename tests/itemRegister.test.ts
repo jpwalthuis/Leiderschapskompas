@@ -18,8 +18,8 @@ describe("item register in content/", () => {
     expect(validateItemRegister(real)).toEqual([]);
   });
 
-  it("has items in all four phases", () => {
-    expect(new Set(real.items.map((i) => i.phase))).toEqual(new Set([1, 2, 3, 4]));
+  it("has items in all five phases", () => {
+    expect(new Set(real.items.map((i) => i.phase))).toEqual(new Set([1, 2, 3, 4, 5]));
   });
 
   it("gives the image choice 5 seconds (owner's choice)", () => {
@@ -156,5 +156,44 @@ describe("card sort", () => {
     const i = real.items[k()];
     expect(i.time_limit_s).toBeUndefined();
     expect(i.timing).toBeUndefined();
+  });
+});
+
+describe("rule 9: a changed text is a new version and the earlier text is kept", () => {
+  const reg = register as unknown as ItemRegister;
+  const history = reg.history ?? [];
+
+  it("every change points at an existing item, at a version above 1 and not above the current one", () => {
+    expect(history.length).toBeGreaterThan(0);
+    for (const h of history) {
+      const item = reg.items.find((i) => i.id === h.id);
+      expect(item, h.id).toBeTruthy();
+      expect(h.version, h.id).toBeGreaterThan(1);
+      expect(h.version, h.id).toBeLessThanOrEqual(item!.version);
+      expect(h.previous.length, h.id).toBeGreaterThan(0);
+      expect(h.reason.length, h.id).toBeGreaterThan(0);
+    }
+  });
+
+  it("the earlier text is no longer the current text", () => {
+    const current = JSON.stringify(reg.items);
+    for (const h of history) expect(current.includes(JSON.stringify(h.previous)), h.id).toBe(false);
+  });
+});
+
+describe("card exercise: heritage roles for Saudi Arabia", () => {
+  const cards = (register as unknown as ItemRegister).items.find((i) => i.format === "card_sort")!.cards!;
+
+  it("has eight cards, with agentic, communal and integrated roles", () => {
+    expect(cards).toHaveLength(8);
+    const count = (pool: string) => cards.filter((c) => c.pool === pool).length;
+    expect([count("agentic"), count("communal"), count("integrated")]).toEqual([4, 2, 2]);
+  });
+
+  it("rule 13: no card is religious, so a choice cannot be read as a statement of belief", () => {
+    const text = JSON.stringify(cards).toLowerCase();
+    for (const word of ["islam", "muslim", "relig", "faith", "prayer", "mosque", "imam", "sheikh", "quran", "prophet", "geloof", "gebed", "moskee"]) {
+      expect(text, word).not.toContain(word);
+    }
   });
 });

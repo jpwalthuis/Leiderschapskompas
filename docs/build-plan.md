@@ -9,13 +9,13 @@ Approved by the owner on 2026-10-24.
 | Component | Choice | Reason |
 |---|---|---|
 | App | Web app (PWA) in TypeScript, Next.js | One codebase for phone and laptop, no app store needed |
-| Database | PostgreSQL in an EU region | A relational model fits this data model; EU storage for the GDPR |
+| Database | PostgreSQL in a cloud region inside Saudi Arabia | A relational model fits this data model; in-Kingdom storage for the PDPL (see `docs/ksa-compliance.md`, row 13) |
 | Identity store | Separate database or schema with its own key | Hard rule 11 |
 | Scoring | Pure TypeScript module with unit tests | Hard rule 20 |
 | Psychometric analysis | R scripts in `analyse/` (lavaan for CFA and invariance, thurstonianIRT for forced choice) | Common, verifiable packages |
-| Hosting | Proposal: Scalingo, region osc-fr1 (Paris). Awaiting owner approval | French provider, EU storage, ISO 27001, data processing agreement, automatic preview version per pull request |
+| Hosting | Open: a provider with a region inside Saudi Arabia. The earlier proposal (Scalingo, Paris) lapsed with the move to Saudi Arabia | In-Kingdom storage and processing, ISO 27001, written processing contract, preview version per pull request |
 
-Only participants in the EU, with the Netherlands as the main market. All storage and processing in the EU; registration accepts EU member states only.
+Participants in Saudi Arabia only. All storage and processing inside the Kingdom; registration accepts residents of Saudi Arabia aged 18 or older.
 
 ## Phases
 
@@ -56,7 +56,7 @@ Status: built (PR rapporten).
 - Done when: tests prove that a coach sees only their own clients and that nothing is shared without consent.
 
 ### Phase 5: Registration and background characteristics
-- Registration form with fixed lists (hard rule 12): occupation (ISCO-08), sector (NACE Rev. 2.1), leadership level, number of employees, year of birth, country (EU member state) and region (ISO 3166-2), education (ISCED), gender optional.
+- Registration form with fixed lists (hard rule 12): occupation (Saudi Standard Classification of Occupations 2020), sector (Saudi national classification of economic activities), leadership level, number of employees, year of birth with confirmation of age 18 or older, region (ISO 3166-2:SA), education (ISCED), gender optional. No nationality until the owner and counsel decide.
 - Profile snapshot per session.
 - Done when: no free-text field for background characteristics exists.
 
@@ -82,4 +82,5 @@ Status: built (PR rapporten).
 ## Outside the code
 - Psychologist or psychometrician for item revision and pilot design.
 - Design and licensing of the images for phase 1.
-- Legal review: GDPR roles, DPIA, licence terms.
+- Legal review by Saudi-qualified counsel: the open questions in `docs/ksa-compliance.md`, roles under the PDPL, impact assessment, licence terms.
+- Arabic: translation with review, right-to-left layout, Arabic privacy notice and consent texts.

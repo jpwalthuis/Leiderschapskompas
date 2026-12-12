@@ -1,64 +1,102 @@
 /*
- * Ekana house style (owner of the test), derived from ekana.nl:
- * orange #D8894E (headings), orange panel #D78236 / #C96B2A, light grey #F2F2F2, text grey #6D6D6D,
- * grey buttons #737373 with white text, typeface Cardo.
- * Colours were sampled from a screenshot; replace them with the official values once available.
+ * xlrAID house style (owner of the test). Colours, type and rules come from the xlrAID web brand kit
+ * (BRAND.md and public/styles/tokens.css in the xlrAID website repository). Every colour is one of the kit's.
  *
- * Accessibility (WCAG 2.2, contrast): the brand orange #D8894E reaches only 2.5:1 on light grey and is
- * therefore used only decoratively. Text and controls use darker shades of the same orange.
+ * Kit rules that apply here:
+ * - Surfaces decide text colour: ivory and white take navy text; navy takes white text with jade or sky accents.
+ * - Orange is punctuation: at most two small instances in view, never a theme, never text.
+ * - The lime-to-jade gradient carries the primary button and nothing else. The wordmark is the supplied bitmap.
+ * - One family: Inter, self-hosted. Labels are sentence case, with a 3px emerald bar in front.
+ *
+ * Accessibility (WCAG 2.2): text ≥ 4.5:1, controls and graphical elements ≥ 3:1. Jade and orange do not reach
+ * 3:1 on white or ivory, so on light surfaces they are decorative only; Deep Emerald carries the accents there.
  */
+@font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 400; font-display: swap; src: url("/fonts/IBMPlexSansArabic-Regular.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 500; font-display: swap; src: url("/fonts/IBMPlexSansArabic-Medium.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 600; font-display: swap; src: url("/fonts/IBMPlexSansArabic-SemiBold.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 700; font-display: swap; src: url("/fonts/IBMPlexSansArabic-Bold.woff2") format("woff2"); }
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/InterVariable.woff2") format("woff2");
+}
+
 :root {
   /* Surfaces and text */
-  --bg: #f2f2f2;          /* Ekana light grey */
-  --surface: #ffffff;
-  --ink: #3a3a3a;         /* 11.4:1 on white */
-  --muted: #6d6d6d;       /* Ekana text grey; 5.2:1 on white, 4.6:1 on light grey */
-  --line: #dcd7d2;
-  --grey-soft: #e8e4e0;
+  --bg: #f7f5ef;          /* Warm Ivory */
+  --surface: #ffffff;     /* Pure White */
+  --ink: #0b2038;         /* Deep Navy; 16.3:1 on white */
+  --muted: #26384a;       /* kit body text; 12.1:1 on white */
+  --line: rgba(11, 32, 56, 0.16);
+  --grey-soft: rgba(11, 32, 56, 0.08);
 
-  /* Ekana orange */
-  --brand: #d8894e;        /* decorative only: thin band, no text */
-  --accent: #c96b2a;      /* bars, focus ring, chosen border; 3.7:1 on white */
-  --accent-text: #9f5823;/* headings, labels, chosen value; 5.4:1 on white */
-  --accent-soft: #f6e6d9;
+  --brand: #0b2038;       /* band at the top */
+  --orange: #f28a36;      /* Signature Orange: punctuation only */
+  --accent: #117568;      /* Deep Emerald: bars, focus ring, chosen border; 5.7:1 on white */
+  --accent-text: #117568; /* labels, chosen value; 5.7:1 on white, 5.2:1 on ivory */
+  --heading: #0b2038;
+  --accent-soft: rgba(58, 183, 126, 0.14);
 
-  /* Buttons as on ekana.nl: grey pill with white text (4.7:1) */
-  --button: #737373;
-  --button-text: #ffffff;
+  /* Primary button: the kit's button gradient with navy text (navy on lime 10.1:1, on jade 6.4:1). */
+  --button: linear-gradient(90deg, #b7cf45 0%, #3ab77e 100%);
+  --button-text: #0b2038;
+  /* Chosen state of a control: navy with white text. */
+  --chosen: #0b2038;
+  --chosen-text: #ffffff;
 
-  /* Chart series, validated with the dataviz validator (light, on white): lightness, chroma, colour blindness, contrast ≥ 3:1. */
-  --series-1: #c96b2a;
-  --series-2: #3b6fb0;
-  /* Track behind bars: light enough for both series to reach ≥ 3:1 against it. */
-  --track: #f2f2f2;
+  /*
+   * Chart series: Deep Emerald and Deep Navy. Checked with the dataviz validator on white: colour-blind
+   * separation ΔE 27, normal vision ΔE 28, both ≥ 3:1. The kit has no pair that also meets the validator's
+   * lightness and chroma bands, so every chart keeps a legend, direct labels and a table.
+   */
+  --series-1: #117568;
+  --series-2: #0b2038;
+  --track: #eceae4;
 
-  --font-display: "Cardo", Georgia, "Times New Roman", serif;
-  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, Menlo, Consolas, monospace;
   color-scheme: light;
 }
 
+/* A page can ask for the light colours with data-theme="light": the PDF of the report is always light. */
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #1b1917;
-    --surface: #24211f;
-    --ink: #eeeae6;        /* 13.4:1 */
-    --muted: #b5ada6;      /* 7.2:1 */
-    --line: #3a3531;
-    --grey-soft: #2e2a27;
-    --brand: #d8894e;
-    --accent: #e0915a;     /* 6.4:1 */
-    --accent-text: #eda877;
-    --accent-soft: #3a2a1f;
-    --button: #5e5a57;
-    --button-text: #eeeae6; /* 5.7:1 */
-    /* Chart series, dark, validated on #24211f. */
-    --series-1: #c8763a;
-    --series-2: #4f8ad8;
-    --track: #2e2a27;
+  :root:not([data-theme="light"]) {
+    --bg: #06172b;          /* Night Navy */
+    --surface: #0b2038;     /* Deep Navy */
+    --ink: #ffffff;         /* 16.3:1 on navy */
+    --muted: #c5ecff;       /* Sky Highlight; 13.0:1 on navy */
+    --line: #0d3153;        /* Navy Highlight */
+    --grey-soft: #0d3153;
+    --brand: #0d3153;
+    --accent: #3ab77e;      /* Jade; 6.4:1 on navy */
+    --accent-text: #3ab77e;
+    --heading: #ffffff;
+    --accent-soft: rgba(58, 183, 126, 0.16);
+    --chosen: #3ab77e;
+    --chosen-text: #0b2038;
+    /* Chart series, dark: Jade and Sky. Validator on navy: colour-blind ΔE 22, normal ΔE 26, both ≥ 3:1. */
+    --series-1: #3ab77e;
+    --series-2: #c5ecff;
+    --track: #0d3153;
     color-scheme: dark;
   }
 }
+
+/*
+ * Arabic: the kit's Arabic typeface (IBM Plex Sans Arabic, self-hosted), right to left.
+ * Layout uses logical properties (inline-start and inline-end), so it mirrors by itself. Letter-spacing is off:
+ * it breaks the joining of Arabic letters. Charts with a fixed left and right keep their direction, because the
+ * report text refers to "left" and "right": see the direction rules near the charts.
+ */
+:root:lang(ar) {
+  --font-display: "IBM Plex Sans Arabic", "Inter", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans Arabic", "Inter", system-ui, sans-serif;
+}
+:lang(ar) h1, :lang(ar) h2 { letter-spacing: 0; line-height: 1.35; }
+:lang(ar) body { line-height: 1.75; }
 
 * { box-sizing: border-box; }
 
@@ -75,7 +113,7 @@ body {
   padding-block: max(20px, env(safe-area-inset-top, 0px)) max(32px, env(safe-area-inset-bottom, 0px));
 }
 
-/* Thin brand band at the top, a nod to the orange panel on ekana.nl */
+/* Thin navy band at the top */
 body::before {
   content: "";
   position: fixed;
@@ -95,14 +133,15 @@ body::before {
 
 h1, h2 {
   font-family: var(--font-display);
-  font-weight: 400;
-  color: var(--accent-text);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--heading);
   line-height: 1.15;
   margin: 0;
   text-wrap: balance;
 }
-h1 { font-size: 2.2rem; }
-h2 { font-size: 1.55rem; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.45rem; }
 
 p { margin: 0; max-width: 65ch; }
 
@@ -110,15 +149,17 @@ p { margin: 0; max-width: 65ch; }
 
 .eyebrow {
   font-family: var(--font-body);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent-text);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--ink);
+  border-inline-start: 3px solid var(--accent);
+  padding-inline-start: 8px;
+  align-self: flex-start;
 }
 
 .publisher { font-size: 0.85rem; color: var(--muted); }
-.publisher b { font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; color: var(--accent-text); }
+.publisher { display: flex; align-items: center; gap: 8px; }
+.wordmark img { display: block; height: 26px; width: auto; }
 
 /* ---------- Session ---------- */
 .stack { display: flex; flex-direction: column; gap: 14px; }
@@ -139,7 +180,7 @@ p { margin: 0; max-width: 65ch; }
 button, .button {
   font: inherit;
   cursor: pointer;
-  border-radius: 999px;
+  border-radius: 8px;
   border: 1px solid var(--line);
   background: var(--surface);
   color: var(--ink);
@@ -152,21 +193,21 @@ button, .button {
 button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .primary {
   background: var(--button);
-  border-color: var(--button);
+  border-color: transparent;
   color: var(--button-text);
-  font-family: var(--font-display);
-  font-size: 1.08rem;
+  font-weight: 600;
 }
 
-.phases { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+.phases { margin: 0; padding-inline-start: 20px; display: flex; flex-direction: column; gap: 6px; }
 
 .progress { height: 4px; background: var(--grey-soft); border-radius: 4px; overflow: hidden; }
 .progress > i { display: block; height: 100%; background: var(--accent); transition: width 0.2s; }
 .question-head { display: flex; justify-content: space-between; gap: 10px; font-size: 0.78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 
-.word { font-family: var(--font-display); font-size: 2.2rem; color: var(--accent-text); text-align: center; }
+.word { font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--heading); text-align: center; }
 .time-bar { height: 6px; background: var(--grey-soft); border-radius: 6px; overflow: hidden; }
 .time-bar > i { display: block; height: 100%; background: var(--accent); transform-origin: left; transform: scaleX(1); }
+[dir="rtl"] .time-bar > i { transform-origin: right; }
 
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .image {
@@ -183,15 +224,20 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
 .image svg { width: 100%; height: 100%; }
 @media (hover: hover) { .image:hover, .option:hover { border-color: var(--accent); } }
 
-.question-text { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.4; }
+.question-text { font-family: var(--font-display); font-size: 1.2rem; font-weight: 500; line-height: 1.4; }
 .scale { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
 .scale button { border-radius: 10px; padding: 14px 4px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .scale-labels { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); }
 
 .options { display: flex; flex-direction: column; gap: 10px; }
-.option { border-radius: 10px; text-align: left; width: 100%; line-height: 1.4; }
+.option { border-radius: 10px; text-align: start; width: 100%; line-height: 1.4; }
 
-/* Card exercise (phase 4): two columns on a phone, four on an unfolded foldable. */
+/* Judgment tasks (phase 4): the source and the AI summary as two quoted blocks. */
+.quote { border-inline-start: 3px solid var(--line); padding-block: 2px; padding-inline-start: 12px; display: flex; flex-direction: column; gap: 4px; }
+.quote[data-part="summary"] { border-inline-start-color: var(--accent); }
+.quote p { margin: 0; line-height: 1.5; }
+
+/* Card exercise (phase 5): two columns on a phone, four on an unfolded foldable. */
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 @media (min-width: 640px) { .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .card {
@@ -208,7 +254,7 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
 }
 .card-image { width: 100%; aspect-ratio: 4 / 5; color: var(--ink); display: block; border-radius: 6px; overflow: hidden; background: var(--grey-soft); }
 .card-image svg, .card-image img { width: 100%; height: 100%; display: block; object-fit: cover; }
-.card-name { font-family: var(--font-display); font-size: 1.15rem; font-weight: 700; color: var(--accent-text); }
+.card-name { font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; color: var(--heading); }
 .card-quality { font-size: 0.82rem; line-height: 1.3; overflow-wrap: anywhere; }
 .card-quality span { color: var(--muted); display: block; font-size: 0.72rem; }
 /* Choice shown by border and label; the background stays the plain surface, so all text reaches 4.5:1. */
@@ -230,7 +276,7 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
   background: var(--muted);
   color: var(--surface);
 }
-.card[data-choice^="prefer"] .card-badge { background: var(--accent-text); color: var(--surface); }
+.card[data-choice^="prefer"] .card-badge { background: var(--chosen); color: var(--chosen-text); }
 @media (hover: hover) { .card:not([aria-disabled="true"]):hover { border-color: var(--accent); } }
 
 .key-figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 0; }
@@ -255,7 +301,7 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
 }
 
 /* Statements: chosen value and navigation */
-.scale button.chosen { background: var(--accent-text); border-color: var(--accent-text); color: var(--surface); }
+.scale button.chosen { background: var(--chosen); border-color: var(--chosen); color: var(--chosen-text); }
 .navigation { display: flex; justify-content: space-between; gap: 10px; }
 
 /* Setting without time limits */
@@ -296,15 +342,16 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
 
 .ranking { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .ranking li { display: grid; grid-template-columns: 2.6rem 1fr; gap: 8px; align-items: start; }
-.ranking-place { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; color: var(--accent-text); }
+.ranking-place { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; color: var(--heading); }
 
-.list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
-.notice-block { border: 1px solid var(--line); border-left: 4px solid var(--muted); border-radius: 8px; padding: 12px 14px; }
-.notice-block[data-tone="attention"] { border-left-color: var(--accent); }
+.list { margin: 0; padding-inline-start: 20px; display: flex; flex-direction: column; gap: 8px; }
+.notice-block { border: 1px solid var(--line); border-inline-start: 4px solid var(--muted); border-radius: 8px; padding: 12px 14px; }
+/* The one use of Signature Orange: the mark on a notice that needs attention. The text carries the meaning. */
+.notice-block[data-tone="attention"] { border-inline-start-color: var(--orange); }
 
 .table-wrap { overflow-x: auto; max-width: 100%; }
 .table-wrap table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
-.table-wrap th, .table-wrap td { text-align: left; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.table-wrap th, .table-wrap td { text-align: start; padding-block: 8px; padding-inline: 0 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .table-wrap th { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
 .table-wrap td.number { font-variant-numeric: tabular-nums; }
 /* On a phone: each row becomes a block of labelled values, so nothing drops off or scrolls sideways. */
@@ -385,18 +432,18 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
 
 .pressure-course { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
 .pressure-course th, .pressure-course td { padding: 6px 4px; border-bottom: 1px solid var(--line); text-align: center; }
-.pressure-course th[scope="row"] { text-align: left; font-weight: 400; }
+.pressure-course th[scope="row"] { text-align: start; font-weight: 400; }
 .pressure-course thead th { font-size: 0.75rem; color: var(--muted); font-weight: 600; }
 .pressure-dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: middle; }
 .pressure-dot.most { background: var(--series-1); }
 .pressure-dot.least { border: 2px solid var(--ink); }
 .pressure-dot.empty { width: 6px; height: 6px; background: var(--line); }
 .pressure-gone { color: var(--muted); }
-.legend .pressure-dot, .legend .pressure-gone { margin-right: 6px; }
+.legend .pressure-dot, .legend .pressure-gone { margin-inline-end: 6px; }
 
-.meaning { border-left: 4px solid var(--brand); background: var(--bg); border-radius: 0 8px 8px 0; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
-.meaning h3 { font-size: 1.05rem; margin: 0; color: var(--accent-text); }
-.meaning-question { font-family: var(--font-display); font-size: 1.1rem; }
+.meaning { border-inline-start: 4px solid var(--accent); background: var(--bg); border-radius: 8px; border-start-start-radius: 0; border-end-start-radius: 0; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
+.meaning h3 { font-size: 1.05rem; margin: 0; color: var(--heading); }
+.meaning-question { font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; }
 .explanation { border-top: 1px solid var(--line); padding-top: 8px; }
 .explanation summary { cursor: pointer; font-weight: 600; color: var(--accent-text); min-height: 44px; display: flex; align-items: center; }
 .explanation p { margin-top: 8px; }
@@ -408,3 +455,17 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
   .panel { break-inside: avoid; border-color: #999; }
 }
 
+
+/* Language switch on the first screen. */
+.language-switch { display: flex; gap: 6px; flex-wrap: wrap; }
+.language-switch button { padding: 6px 12px; min-height: 36px; font-size: 0.9rem; }
+.language-switch button[aria-pressed="true"] { background: var(--chosen); border-color: var(--chosen); color: var(--chosen-text); }
+
+/*
+ * These keep left and right the same in every language: the two images of the reflex choice ("left image",
+ * arrow keys), the energy axis and the needs balance (the report says "to the left" and "to the right"),
+ * the pressure course (pressure rises "from left to right"), and the values circle (opposite values sit opposite
+ * each other).
+ */
+.pair, .axis-line, .axis-poles, .balance-row, .value-circle, .pressure-course, .chart svg { direction: ltr; }
+[dir="rtl"] .value-cell, [dir="rtl"] .axis-poles > *, [dir="rtl"] .balance-name { unicode-bidi: plaintext; }

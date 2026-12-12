@@ -1,9 +1,10 @@
 import { expect, type Page } from "@playwright/test";
 import { t, type Language } from "../src/i18n";
 
-/** Browser locales the app is tested in: English (default) and Dutch (hard rule 19). */
+/** Browser locales the app is tested in: English (default), Arabic and Dutch (hard rule 19). */
 export const LOCALES: { locale: string; language: Language }[] = [
   { locale: "en-US", language: "en" },
+  { locale: "ar-SA", language: "ar" },
   { locale: "nl-NL", language: "nl" },
 ];
 

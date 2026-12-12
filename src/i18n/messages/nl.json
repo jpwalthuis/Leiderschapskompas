@@ -1,8 +1,8 @@
 {
   "app": {
-    "name": "Leiderschapskompas",
+    "name": "Leadership Compass",
     "description": "Een test die laat zien hoe je leidt, waar je energie van krijgt en wat er gebeurt als de druk oploopt.",
-    "owner": "Ekana",
+    "owner": "xlrAID",
     "publisher": "Een test van {owner}"
   },
   "start": {
@@ -16,8 +16,8 @@
     "progress": "{percent}%",
     "continue": "Verder",
     "welcome": {
-      "title": "Leiderschapskompas",
-      "text": "Je maakt vier fasen, samen ongeveer 12 tot 15 minuten. Er zijn geen goede of foute antwoorden.",
+      "title": "Leadership Compass",
+      "text": "Je doorloopt vijf fasen, samen ongeveer 20 minuten. Bij de meeste vragen is er geen goed of fout antwoord.",
       "phase1": "Reflex: zes woorden, steeds twee beelden. Kies binnen {seconds} seconden.",
       "phase2": "Zelfbeeld: stellingen en dilemma's over hoe je werkt, denkt en wat je drijft.",
       "phase3": "Onder druk: vier conflicten. De tijd wordt korter, de opties minder, maar je hebt altijd genoeg tijd om te lezen.",
@@ -27,8 +27,9 @@
       "phase3NoTime": "Onder druk: vier conflicten, met steeds minder opties.",
       "noTime": "Zonder tijdslimieten",
       "noTimeNote": "Voor wie meer tijd nodig heeft. In de echte test zet de coach dit aan. De reflex- en drukmeting tellen dan niet mee in het rapport.",
-      "phase4": "Reflectie: acht kaarten. Kies welke je aanspreken en welke niet, zonder tijdslimiet.",
-      "sample": "Bekijk een voorbeeldrapport"
+      "phase4": "Oordeel: zeven korte opgaven, deels over een samenvatting die een AI-tool schreef. Na elke opgave zeg je hoe zeker je bent. Zonder tijdslimiet.",
+      "sample": "Bekijk een voorbeeldrapport",
+      "phase5": "Reflectie: acht kaarten. Kies welke je aanspreken en welke niet, zonder tijdslimiet."
     },
     "intro": {
       "1": {
@@ -56,7 +57,15 @@
         "textNoTime": "Vier situaties. Kies eerst wat je in het eerste moment werkelijk zou doen, niet wat het beste klinkt. Bij elke situatie vallen er opties weg. Daarna kies je wat je het minst waarschijnlijk zou doen."
       },
       "4": {
-        "label": "Fase 4 · Reflectie",
+        "label": "Fase 4 · Oordeel",
+        "title": "Hoe weeg je wat je krijgt aangereikt?",
+        "text": "Zeven korte opgaven. Drie zijn vraagstukken om over na te denken. Bij vier vergelijk je een samenvatting van een AI-tool met de bron. Na elk antwoord zeg je hoe zeker je ervan bent. Neem de tijd: er is geen tijdslimiet.",
+        "textNoTime": "Zeven korte opgaven. Drie zijn vraagstukken om over na te denken. Bij vier vergelijk je een samenvatting van een AI-tool met de bron. Na elk antwoord zeg je hoe zeker je ervan bent.",
+        "extra": "Deze opgaven hebben wel een goed antwoord. In je rapport zie je hoeveel je er goed had, niet welke.",
+        "button": "Start fase 4"
+      },
+      "5": {
+        "label": "Fase 5 · Reflectie",
         "title": "Welke beelden spreken je aan?",
         "text": "Je ziet acht kaarten, elk met een beeld en twee kwaliteiten: een naar binnen en een naar buiten. Kies de kaart die je het meest aanspreekt, daarna de tweede. Kies dan de kaart die je het minst aanspreekt, en de tweede. Neem de tijd: er is geen tijdslimiet.",
         "extra": "Dit is geen meting. Je keuzes worden niet gescoord, maar zijn gespreksstof voor het gesprek met je coach.",
@@ -128,10 +137,25 @@
       "undo": "Laatste keuze ongedaan maken",
       "confirm": "Bevestig",
       "notMeasured": "Duiding, geen meting"
+    },
+    "judgment": {
+      "label": "Fase 4 · Opgave {number} van {total}",
+      "source": "Bron",
+      "summary": "AI-samenvatting",
+      "saved": "Je antwoord",
+      "confidenceQuestion": "Hoe zeker ben je dat dit antwoord goed is?",
+      "confidenceScale": "Zekerheid",
+      "confidence": {
+        "25": "25% · een gok",
+        "50": "50%",
+        "75": "75%",
+        "100": "100% · zeker"
+      }
     }
   },
   "report": {
-    "and": "en",
+    "listEnd": "{list} en {last}",
+    "listComma": ", ",
     "yes": "ja",
     "no": "nee",
     "interpretation": "Duiding, geen meting",
@@ -211,7 +235,9 @@
       "balance": {
         "frustrated": "gefrustreerd",
         "satisfied": "vervuld"
-      }
+      },
+      "saving": "PDF wordt gemaakt…",
+      "saveFailed": "De pdf kon niet worden opgeslagen. Probeer het opnieuw, of open de test in een browser op een computer."
     },
     "label": {
       "agency": "Daadkracht",
@@ -240,7 +266,10 @@
       "ratio": "Ratio",
       "feeling": "Gevoel",
       "intuition": "Intuïtie",
-      "realism": "Realisme"
+      "realism": "Realisme",
+      "trustInAutomation": "Vertrouwen in AI-tools",
+      "learningOrientation": "Leergerichtheid",
+      "empowering": "Delegeren en betrekken"
     },
     "style": {
       "forc": "forceren",
@@ -369,8 +398,8 @@
       "level": "Druk {level}"
     },
     "archetypes": {
-      "title": "Archetypische beelden",
-      "note": "Archetypen zijn beelden waarin mensen zich herkennen. Ze worden hier niet gemeten en niet gescoord.",
+      "title": "Rollen uit het erfgoed",
+      "note": "Dit zijn rollen uit het erfgoed van het Arabisch Schiereiland, gebruikt als beelden waarin mensen zich herkennen. Ze worden hier niet gemeten en niet gescoord.",
       "cards": "Dit koos je zelf bij de kaarten:",
       "balance": {
         "agentic": "Bij je gemeten balans, met meer daadkracht dan verbinding, passen de kaarten {cards}.",
@@ -385,9 +414,10 @@
       "noNorm": "Het vergelijkt je niet met anderen. Een score van 0 tot 100 laat zien waar je staat op de antwoordschaal: 0 is het laagste antwoord, 100 het hoogste. Vergelijken met anderen kan pas na de pilot, als er normgroepen zijn.",
       "prototype": "De vragen zijn nog niet getoetst in een pilot. Neem de uitkomsten als gespreksstof, niet als feit.",
       "reflex": "De reflexindicatie is experimenteel. Eén meting zegt weinig.",
-      "archetypes": "De archetypische beelden zijn duiding en geen meting.",
+      "archetypes": "De rollen uit het erfgoed zijn duiding, geen meting.",
       "noTime": "Je hebt de test zonder tijdslimieten gemaakt. De reflexindicatie en conflict onder druk tellen daarom niet mee.",
-      "snapshot": "Het is een momentopname. Hoe je nu in je werk zit, kleurt vooral de energie en de basisbehoeften; die kunnen veranderen als je situatie verandert."
+      "snapshot": "Het is een momentopname. Hoe je nu in je werk zit, kleurt vooral de energie en de basisbehoeften; die kunnen veranderen als je situatie verandert.",
+      "judgment": "De oordeelsopgaven zijn nieuw en het zijn er weinig. Ze zeggen niets over je intelligentie of over hoe je in je eigen werk met AI-tools omgaat."
     },
     "coach": {
       "keyFigures": {
@@ -458,7 +488,7 @@
         "structure": "Opbouw: eerst de kerngetallen en de kwaliteit van de afname (lees die vóór je iets interpreteert), dan de gespreksvragen, daarna per onderdeel de details. Het deelnemerrapport is ook zichtbaar; daarin staat de duiding in gewone taal.",
         "scale": "Scores: 0 tot 100 is de positie op de antwoordschaal, geen vergelijking met anderen. 75 betekent dat de deelnemer gemiddeld 'past goed bij mij' antwoordde, niet dat de deelnemer hoger scoort dan 75 procent van de mensen.",
         "evidence": "Bewijs: elk onderdeel heeft een bewijsniveau. Leun op de onderdelen met sterk bewijs; gebruik de experimentele en de duidende onderdelen alleen als ingang voor het gesprek.",
-        "interpretation": "Duiding: de archetypen en de kaarten worden niet gemeten. Ze zijn gespreksstof, gekoppeld aan wat wel gemeten is.",
+        "interpretation": "Duiding: de rollen uit het erfgoed en de kaarten worden niet gemeten. Ze zijn gespreksmateriaal, gekoppeld aan wat wel is gemeten.",
         "conversation": "Gesprek: verschillen zijn het interessantst. Tussen reflex en zelfbeeld, tussen rust en druk, tussen bovenste en onderste waarde, tussen gekozen kaart en gemeten balans. Vraag naar voorbeelden uit het werk.",
         "limits": "Grenzen: de vragen zijn nog niet getoetst in een pilot. Gebruik het rapport niet voor selectie of beoordeling."
       },
@@ -470,6 +500,36 @@
         "axes": {
           "judging": "oordelen (beslissen)",
           "perceiving": "waarnemen"
+        }
+      },
+      "judgment": {
+        "title": "Oordeel: AI-uitkomsten, zekerheid en delegeren",
+        "task": "Opgave",
+        "kindColumn": "Soort",
+        "outcome": "Uitkomst",
+        "confidence": "Zekerheid (%)",
+        "time": "Tijd (ms)",
+        "kind": {
+          "reflection": "Vraagstuk",
+          "ai_check": "AI-samenvatting controleren"
+        },
+        "right": "goed",
+        "wrong": "fout",
+        "notAnswered": "niet beantwoord",
+        "figures": {
+          "reflection": "Vraagstukken goed, van {count}",
+          "aiCheck": "AI-samenvattingen goed, van {count}",
+          "accepted": "Foute samenvattingen aangenomen, van {flawed}",
+          "accuracy": "Aandeel goed (%)",
+          "confidence": "Gemiddelde zekerheid (%)",
+          "difference": "Zekerheid min aandeel goed (punten)"
+        },
+        "note": "Aantallen, geen schaalscores: daarvoor zijn het te weinig opgaven. De opgaven zijn nieuw en niet in een pilot getest.",
+        "dilemmasTitle": "Drie dilemma's voor het gesprek. Ze worden niet gemeten.",
+        "dilemma": {
+          "outcomes": "Inzet of resultaat: als een tool veel van de productie doet, zeggen uren en zichtbare inzet weinig. Hoe beoordeel je nu iemands werk, en wat verandert er als je alleen kijkt naar wat er is opgeleverd en of het klopt?",
+          "priorities": "Nee zeggen: als een concept of analyse minuten kost, lijkt bijna alles haalbaar. Waar is je team de afgelopen maand aan begonnen dat niemand kon controleren of gebruiken, en wie had nee kunnen zeggen?",
+          "deal": "De vrijgekomen tijd: als tools je team tijd besparen, wie krijgt die dan? Meer output, tijd om te leren, of beloning? Is dat hardop afgesproken, of raadt iedereen ernaar?"
         }
       }
     },
@@ -490,9 +550,13 @@
       "careOpposed": "Bij de twee keuzes over falen woog eenmaal het doel en eenmaal de mensen het zwaarst. Vraag: welke situatie maakt het verschil?",
       "cards": "De deelnemer koos {prefer} als meest aansprekend en {reject} als minst aansprekend. Vraag: wat trekt je in de een, en wat stoort je aan de ander?",
       "cardsBalance": "Geen van de gekozen kaarten past bij de gemeten balans ({group}). Vraag: herken je je meer in het beeld dat je koos, of in wat je antwoorden laten zien?",
-      "consistent": "Het profiel is intern consistent. Vraag: welke van de archetypische beelden herken je, en welke juist niet?",
+      "consistent": "Het profiel is intern consistent. Vraag: welke van de rollen uit het erfgoed herken je, en welke niet?",
       "compass": "Sterkste deel: {strong}; zwakste: {weak}. Vraag: wanneer mis je {weak} in je werk, en wie in je omgeving brengt dat in?",
-      "values": "Bovenaan {top}, onderaan {bottom}: twee waarden die vaak botsen. Vraag: waar in je werk merk je die spanning?"
+      "values": "Bovenaan {top}, onderaan {bottom}: twee waarden die vaak botsen. Vraag: waar in je werk merk je die spanning?",
+      "overconfident": "Bij de oordeelsopgaven was de deelnemer gemiddeld {confidence}% zeker, met {accuracy}% goed. Waar in het werk keurt de deelnemer dingen goed zonder te controleren, en wat zou een reden zijn om wel te controleren?",
+      "underconfident": "Bij de oordeelsopgaven was de deelnemer gemiddeld {confidence}% zeker, met {accuracy}% goed. Waar houdt de deelnemer zich in of controleert die opnieuw, terwijl het eigen oordeel al goed genoeg was?",
+      "acceptedFlawed": "De deelnemer nam {accepted} van de {flawed} foute AI-samenvattingen voor juist aan, en scoort {trust} op vertrouwen in AI-tools. Hoe bepaalt de deelnemer welke AI-uitkomsten tegen de bron worden gecontroleerd?",
+      "approval": "De deelnemer scoort {value} op delegeren en betrekken. Welke besluiten of goedkeuringen houdt de deelnemer bij zich die bij de mensen kunnen liggen die het werk doen?"
     },
     "cards": {
       "notDone": "De kaartenoefening is niet gedaan."
@@ -511,7 +575,12 @@
       "ratio": "Ratio",
       "feeling": "Gevoel",
       "intuition": "Intuïtie",
-      "realism": "Realisme"
+      "realism": "Realisme",
+      "trustInAutomation": "Vertrouwen in AI-tools",
+      "learningOrientation": "Leergerichtheid",
+      "empowering": "Delegeren en betrekken",
+      "reflection": "Vraagstukken",
+      "aiCheck": "AI-samenvattingen controleren"
     },
     "rule": {
       "scale": "Alle scores zijn posities op de antwoordschaal (0 tot 100), geen normscores. Woorden: onder {low} laag, {low} tot en met {high} midden, boven {high} hoog.",
@@ -520,7 +589,8 @@
       "values": "Waarden zijn ipsatief tot Thurstonian IRT na de pilot: alleen de rangorde binnen de persoon is te interpreteren.",
       "balance": "De balans voor de duiding volgt uit agency min communion; binnen {margin} punten is in balans. Dit is duiding, geen meting.",
       "cards": "De kaartenoefening wordt nooit gescoord en nooit tussen personen of groepen vergeleken.",
-      "compass": "Kompas: liggen de vier delen binnen {balance} punten van elkaar, dan heet het profiel evenwichtig. Bij {difference} punten of meer verschil tussen het sterkste en zwakste deel volgt een gespreksvraag."
+      "compass": "Kompas: liggen de vier delen binnen {balance} punten van elkaar, dan heet het profiel evenwichtig. Bij {difference} punten of meer verschil tussen het sterkste en zwakste deel volgt een gespreksvraag.",
+      "judgment": "Oordeelsopgaven: een uitkomst wordt getoond vanaf {minimum} beantwoorde opgaven. Wijkt de gemiddelde zekerheid meer dan {margin} punten af van het aandeel goed, dan spreekt het rapport van overschatting of onderschatting en volgt een gespreksvraag."
     },
     "compass": {
       "inSentence": {
@@ -655,40 +725,64 @@
         "question": "Herken je de stijl waarop je onder druk terugvalt? Wat helpt jou om op zo'n moment bewust te kiezen?"
       },
       "card": {
-        "warrior": {
-          "prefer": "Je voelt je aangetrokken tot de Strijder: doorzetten, discipline en het gevecht aangaan voor wat belangrijk is.",
-          "reject": "Je voelt weinig voor de Strijder. Misschien zie je strijd vooral als iets dat te veel kost, of zoek je liever een andere weg dan de confrontatie."
+        "falconer": {
+          "prefer": "Je voelt je aangetrokken tot de Valkenier: geduld, lange training en precies op het juiste moment toeslaan.",
+          "reject": "Je voelt weinig voor de Valkenier. Misschien stelt lange voorbereiding je geduld op de proef, of handel je liever dan dat je op het juiste moment wacht."
         },
-        "ruler": {
-          "prefer": "Je voelt je aangetrokken tot de Heerser: overzicht houden, verantwoordelijkheid nemen en orde scheppen.",
-          "reject": "Je voelt weinig voor de Heerser. Misschien roept macht of controle bij jou weerstand op, of laat je regie liever aan anderen."
+        "caravan_leader": {
+          "prefer": "Je voelt je aangetrokken tot de Karavaanleider: vooruitzien, verantwoordelijkheid nemen voor de hele groep en iedereen op de bestemming brengen.",
+          "reject": "Je voelt weinig voor de Karavaanleider. Misschien drukt de verantwoordelijkheid voor iedereen op je, of laat je de regie liever aan anderen."
         },
-        "explorer": {
-          "prefer": "Je voelt je aangetrokken tot de Ontdekker: vrijheid, nieuwe horizonnen en je eigen weg gaan.",
-          "reject": "Je voelt weinig voor de Ontdekker. Misschien vind je houvast en verbondenheid belangrijker dan steeds iets nieuws."
+        "guide": {
+          "prefer": "Je voelt je aangetrokken tot de Woestijngids: het land en de sterren lezen, op je eigen oordeel vertrouwen en een weg vinden waar geen weg is.",
+          "reject": "Je voelt weinig voor de Woestijngids. Misschien vind je een bekende weg en goed gezelschap belangrijker dan je eigen weg gaan."
         },
-        "creator": {
-          "prefer": "Je voelt je aangetrokken tot de Schepper: iets nieuws maken, verbeelding omzetten in iets tastbaars.",
-          "reject": "Je voelt weinig voor de Schepper. Misschien geef je de voorkeur aan wat werkt boven wat nieuw is."
+        "diver": {
+          "prefer": "Je voelt je aangetrokken tot de Parelduiker: moed, risico nemen en de diepte in gaan voor iets van waarde.",
+          "reject": "Je voelt weinig voor de Parelduiker. Misschien vind je het risico te groot voor een onzekere beloning, of kies je liever voor gestaag werk dan voor die ene grote vondst."
         },
-        "caregiver": {
-          "prefer": "Je voelt je aangetrokken tot de Zorggever: er zijn voor een ander, steun bieden, iemand omhoog helpen.",
-          "reject": "Je voelt weinig voor de Zorggever. Misschien is zorgen voor anderen voor jou te vanzelfsprekend geworden, of kost het je juist te veel."
+        "host": {
+          "prefer": "Je voelt je aangetrokken tot de Gastheer: vrijgevigheid, mensen zich welkom laten voelen en geven voordat erom wordt gevraagd.",
+          "reject": "Je voelt weinig voor de Gastheer. Misschien kost altijd beschikbaar zijn voor anderen je te veel, of word je liever op je werk beoordeeld dan op je gastvrijheid."
         },
-        "rebel": {
-          "prefer": "Je voelt je aangetrokken tot de Rebel: eigenzinnig, je niet neerleggen bij hoe het altijd ging, regels vernieuwen.",
-          "reject": "Je voelt weinig voor de Rebel. Misschien hecht je aan wat werkt en vind je dat verandering binnen de bestaande kaders moet gebeuren."
+        "elder": {
+          "prefer": "Je voelt je aangetrokken tot de Oudste: eerst luisteren, wegen wat er wordt gezegd en raad geven die mensen bij elkaar brengt.",
+          "reject": "Je voelt weinig voor de Oudste. Misschien voelt lang beraad traag voor je, of beslis je liever dan dat je bemiddelt."
         },
-        "sage": {
-          "prefer": "Je voelt je aangetrokken tot de Wijze: begrijpen, reflecteren en kennis delen.",
-          "reject": "Je voelt weinig voor de Wijze. Misschien kies je liever voor doen dan voor nadenken, of vind je beschouwen te afstandelijk."
+        "builder": {
+          "prefer": "Je voelt je aangetrokken tot de Bouwmeester: je iets voorstellen dat er nog niet is en het zo bouwen dat het blijft voor wie na je komt.",
+          "reject": "Je voelt weinig voor de Bouwmeester. Misschien verbeter je liever wat er is dan dat je iets nieuws begint, of houden lange projecten je op."
         },
-        "jester": {
-          "prefer": "Je voelt je aangetrokken tot de Nar: lichtheid, humor en het vermogen om dingen te relativeren.",
-          "reject": "Je voelt weinig voor de Nar. Misschien vind je dat ernstige zaken ernst verdienen, of ervaar je humor op het werk als ongemakkelijk."
+        "poet": {
+          "prefer": "Je voelt je aangetrokken tot de Dichter: de dingen van een andere kant zien en zeggen wat ertoe doet in woorden die blijven hangen, soms met humor.",
+          "reject": "Je voelt weinig voor de Dichter. Misschien vertrouw je meer op feiten dan op mooie woorden, of vind je welsprekendheid op het werk ongemakkelijk."
         },
-        "shadow": "In de traditie van Jung zegt een beeld dat je afwijst soms net zoveel als een beeld dat je kiest: wat ons sterk tegenstaat, raakt vaak iets wat we bij onszelf niet zo graag zien of nog niet ontwikkeld hebben. Dat is een uitnodiging tot gesprek, geen conclusie.",
+        "shadow": "Een beeld dat je afwijst zegt soms evenveel als een beeld dat je kiest: wat ons tegenstaat raakt vaak iets wat we liever niet in onszelf zien, of nog niet hebben ontwikkeld. Dat is een uitnodiging tot gesprek, geen conclusie.",
         "question": "Wat trekt je in de kaart die je het eerst koos? En wat zegt het je dat je de andere juist afwees?"
+      },
+      "judgment": {
+        "trust": {
+          "high": "Je vertrouwt gemakkelijk op wat een AI-tool je geeft. Dat maakt je snel. Het risico is dat een fout erdoor glipt omdat de tekst goed leest.",
+          "middle": "Je neemt AI-uitkomsten niet meteen aan, maar wantrouwt ze ook niet standaard. Het kan betekenen dat je per geval bepaalt hoeveel controle nodig is.",
+          "low": "Je bent voorzichtig met wat een AI-tool je geeft. Dat beschermt tegen fouten. Het kan ook betekenen dat je tijdwinst laat liggen."
+        },
+        "learning": {
+          "high": "Je zoekt werk op waar je van kunt leren, ook als het eerst moeilijk is. Als tools routinewerk overnemen, houdt die gewoonte je eigen oordeel scherp.",
+          "middle": "Je leert als het werk erom vraagt, zonder het steeds op te zoeken. Het is de vraag waard waar je de vaardigheden nog oefent die een tool nu voor je doet.",
+          "low": "Je kiest het liefst werk dat je al beheerst. Dat geeft betrouwbare resultaten. Het risico is dat je oordeel veroudert als tools het werk veranderen."
+        },
+        "empowering": {
+          "high": "Je laat besluiten bij de mensen die het werk doen en betrekt hen bij die van jou. Dat past bij een team waarin snel veel wordt gemaakt en jij niet alles zelf kunt controleren.",
+          "middle": "Je delegeert sommige besluiten en houdt andere bij je. Het kan helpen om uit te spreken welk besluit van wie is.",
+          "low": "Je houdt besluiten en goedkeuring graag bij jezelf. Dat geeft grip op kwaliteit. Als je team meer en sneller produceert, kun je het knelpunt worden."
+        },
+        "calibration": {
+          "overconfident": "Bij de opgaven was je zekerder dan je antwoorden rechtvaardigden. Dat komt veel voor, en het telt het zwaarst waar je werk van anderen of van een tool goedkeurt.",
+          "underconfident": "Bij de opgaven was je minder zeker dan je antwoorden rechtvaardigden. Het kan betekenen dat je meer controleert dan nodig is, of aarzelt om je uit te spreken als je gelijk hebt.",
+          "calibrated": "Bij de opgaven paste je zekerheid bij je antwoorden. Weten wanneer je het mis kunt hebben, helpt je kiezen wat je controleert."
+        },
+        "accepted": "Je nam minstens één samenvatting met een fout erin voor juist aan. Een vlotte tekst geloof je gemakkelijk; de bron is wat telt.",
+        "question": "Welk werk keur je goed zonder de bron te controleren, en zou je dat ook doen als jouw naam eronder stond?"
       }
     },
     "explanation": {
@@ -699,10 +793,27 @@
       "compass": "Wat het is: vier manieren van kijken en beslissen, geïnspireerd op Jungs vier functies, gemeten als vier aparte schalen.\n\nRatio en gevoel gaan over beslissen. Ze komen uit de Rational-Experiential Inventory (Pacini en Epstein), in Nederland gevalideerd door Witteman e.a.: twee onafhankelijke denkstijlen. Intuïtie en realisme gaan over waarnemen. Intuïtie is holistisch waarnemen, het grote geheel en verbanden zien (Pretz e.a., 2014). Realisme is concreet en feitelijk waarnemen.\n\nAnders dan in typologieën is niemand een type: het zijn vier schalen. Realisme als losse schaal is minder onderbouwd (bewijsniveau matig); de pilot toetst of intuïtie en realisme als twee schalen standhouden.\n\nHoe je het leest: kijk naar het sterkste en zwakste deel en vraag naar voorbeelden.",
       "pressure": "Wat het is: vier conflictsituaties met oplopende tijdsdruk en steeds minder opties. Gebaseerd op het dual-concernmodel van conflicthantering: zorg voor het eigen belang en zorg voor dat van de ander (Blake en Mouton; De Dreu e.a.).\n\nDe eerste keuze is getimed: wat doet iemand werkelijk in het eerste moment? De minst waarschijnlijke keuze kwam zonder tijdsdruk. Het verschil met de voorkeur in rust laat zien waarop iemand terugvalt.\n\nHoe je het leest: één keuze per situatie is weinig; zie het als illustratie, niet als score. Zonder tijdslimieten vervalt dit onderdeel.",
       "values": "Wat het is: de vier hogere-orde waarden uit de waardentheorie van Schwartz: openheid voor verandering, zelfverheffing, behoud en zelfoverstijging.\n\nDe deelnemer koos steeds tussen twee waarden (gedwongen keuze). Daardoor is alleen de rangorde binnen de persoon te interpreteren (ipsatief), niet de sterkte en niet de vergelijking met anderen. Dat verandert pas met Thurstonian IRT na de pilot.\n\nHoe je het leest: waarden die in de cirkel tegenover elkaar staan, botsen vaak. Spanning tussen de bovenste waarde en het werk is een vruchtbaar gespreksonderwerp.",
-      "cards": "Wat het is: een reflectieoefening. De deelnemer koos uit acht kaarten met archetypische beelden twee die aanspreken en twee die afstoten.\n\nArchetypen komen van Jung. Hun empirische basis is omstreden; daarom wordt dit niet gescoord en niet vergeleken. In de Jungiaanse traditie zegt afwijzing soms evenveel als voorkeur.\n\nHoe je het gebruikt: vraag wat de deelnemer in het beeld ziet en waarom. Vergelijk met de gemeten balans tussen daadkracht en verbinding, en vraag naar herkenning, niet naar bevestiging.",
+      "cards": "Wat het is: een reflectieoefening. De deelnemer koos uit acht kaarten twee die aanspreken en twee die niet aanspreken. Elke kaart toont een rol uit het erfgoed van het Arabisch Schiereiland, met een kwaliteit naar binnen en een naar buiten: de valkenier, de karavaanleider, de woestijngids, de parelduiker, de gastheer, de oudste, de bouwmeester en de dichter.\n\nDe kaarten werken als archetypische beelden, een idee dat van Jung komt. De empirische basis daarvan is omstreden; daarom wordt dit niet gescoord en niet vergeleken. Een kaart die wordt afgewezen zegt soms evenveel als een kaart die wordt gekozen. De kaarten zijn rollen, geen deugden, en geen ervan is religieus: een keuze zegt niets over iemands overtuiging of karakter.\n\nHoe je het gebruikt: vraag wat de deelnemer in het beeld ziet en waarom. Een deelnemer die niet in de regio is opgegroeid kan een rol anders lezen; vraag wat die voor hem of haar betekent. Vergelijk met de gemeten balans tussen daadkracht en verbinding, en vraag naar herkenning, niet naar bevestiging.",
       "evidence": "Wat het is: per onderdeel hoe goed het onderbouwd is, op drie niveaus.\n\nConstruct: is het begrip zelf goed onderzocht? Methode: is deze manier van meten onderbouwd (zelfrapportage is dat; snelle beeldkeuze nog niet)? Items: de vragen zelf; die zijn allemaal nieuw tot de pilot ze toetst.\n\nGebruik: meting is gescoord; indicatie is gescoord maar met een experimentele methode; duiding wordt nooit gescoord.",
       "rules": "Wat het is: de vaste regels waarmee het rapport woorden aan scores koppelt en gespreksvragen kiest.\n\nDe drempels zijn bewust eenvoudig en voor iedereen gelijk. Ze zijn geen normen. Na de pilot worden ze herzien op basis van echte gegevens.",
-      "provenance": "Wat het is: de technische gegevens waarmee dit rapport later opnieuw te berekenen is.\n\nDe scoringsversie zegt met welke rekenregels de scores zijn berekend; de itemset met welke versie van de vragen. Bij een nieuwe scoringsversie kan een oude afname opnieuw worden doorgerekend.\n\nHoe je het gebruikt: noem deze gegevens als je een vraag over een uitkomst hebt."
+      "provenance": "Wat het is: de technische gegevens waarmee dit rapport later opnieuw te berekenen is.\n\nDe scoringsversie zegt met welke rekenregels de scores zijn berekend; de itemset met welke versie van de vragen. Bij een nieuwe scoringsversie kan een oude afname opnieuw worden doorgerekend.\n\nHoe je het gebruikt: noem deze gegevens als je een vraag over een uitkomst hebt.",
+      "judgment": "Wat het is: hoe iemand informatie weegt die wordt aangereikt, ook de uitkomsten van AI-tools. Drie schalen uit stellingen en zeven opgaven met een goed antwoord.\n\nDe schalen. Vertrouwen in AI-tools is de bereidheid om op geautomatiseerde uitkomsten te vertrouwen (Merritt e.a., 2013). Leergerichtheid is werk opzoeken om van te leren (VandeWalle, 1997). Delegeren en betrekken komt uit empowering leadership (Arnold e.a., 2000); dat wordt normaal door teamleden beoordeeld, dus een zelfbeoordeling zegt minder.\n\nDe opgaven. Drie vraagstukken hebben een antwoord dat meteen opkomt maar fout is (cognitieve reflectie; Frederick, 2005). Bij vier opgaven vergelijkt de deelnemer een AI-samenvatting met de bron; in drie zit een fout, in één niet. Een foute samenvatting voor juist aannemen heet in de literatuur automation bias (Parasuraman en Manzey, 2010). Na elk antwoord gaf de deelnemer de eigen zekerheid aan; gemiddelde zekerheid min het aandeel goed toont overschatting of onderschatting (Moore en Healy, 2008).\n\nHoe te lezen: de opgaven zijn nieuw, het zijn er weinig en ze zijn niet in een pilot getest. Gebruik de uitkomst als ingang voor het gesprek, nooit als oordeel over iemands kunnen. De combinatie is het interessantst: veel vertrouwen in AI-tools samen met aangenomen fouten, of veel zekerheid samen met weinig goede antwoorden."
+    },
+    "judgment": {
+      "label": "Oordeel",
+      "title": "Informatie en AI-uitkomsten wegen",
+      "note": "Dit onderdeel is nieuw en experimenteel. De drie schalen berusten op je eigen stellingen. Het zijn weinig opgaven: lees de uitkomst als een indicatie, niet als een score.",
+      "tasksTitle": "De opgaven",
+      "reflection": "Vraagstukken: {correct} van de {count} goed.",
+      "aiCheck": "AI-samenvattingen controleren: {correct} van de {count} goed.",
+      "accepted": "In {flawed} van de samenvattingen die je beantwoordde zat een fout. Bij {accepted} daarvan antwoordde je dat alles klopte met de bron.",
+      "acceptedNone": "In {flawed} van de samenvattingen die je beantwoordde zat een fout. Je nam er geen enkele voor juist aan.",
+      "calibration": {
+        "overconfident": "Gemiddeld was je {confidence}% zeker, en {accuracy}% van je antwoorden was goed. Je was zekerder dan je antwoorden rechtvaardigden.",
+        "underconfident": "Gemiddeld was je {confidence}% zeker, en {accuracy}% van je antwoorden was goed. Je was minder zeker dan je antwoorden rechtvaardigden.",
+        "calibrated": "Gemiddeld was je {confidence}% zeker, en {accuracy}% van je antwoorden was goed. Je zekerheid paste goed bij je antwoorden."
+      },
+      "insufficient": "Je hebt te weinig opgaven beantwoord om er iets over te zeggen."
     }
   }
 }

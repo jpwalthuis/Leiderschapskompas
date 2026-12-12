@@ -27,7 +27,7 @@ async function storedSession(page: Page) {
 type Answer = {
   item_id: string; item_version: number; format: string; value: string | null; attempt: number; timed_out: boolean;
   response_time_ms: number | null; time_limit_ms: number | null; shown_order: string[]; chosen_position: number | null;
-  response_format: string; least?: string; sort?: { prefer: string[]; reject: string[] }; scoring_version: string;
+  response_format: string; confidence?: number; least?: string; sort?: { prefer: string[]; reject: string[] }; scoring_version: string;
 };
 
 for (const { locale, language } of LOCALES) {
@@ -38,6 +38,7 @@ for (const { locale, language } of LOCALES) {
     test("full session: all answers stored with response time and versions", async ({ page }) => {
       await page.goto("/");
       await expect(page.locator("html")).toHaveAttribute("lang", language);
+      await expect(page.locator("html")).toHaveAttribute("dir", language === "ar" ? "rtl" : "ltr");
       await noHorizontalScroll(page);
       await page.getByRole("link", { name: m("start.toTest") }).click();
 
@@ -104,25 +105,38 @@ for (const { locale, language } of LOCALES) {
         await afterNextQuestion(page, label);
       }
 
-      // Phase 4: card exercise, without a time limit
-      await expect(page.getByText(m("session.intro.4.extra").split(".")[0] + ".")).toBeVisible();
+      // Phase 4: judgment tasks, without a time limit; after each answer a confidence rating
       await page.getByRole("button", { name: m("session.intro.4.button") }).click();
+      for (let i = 0; i < count("judgment"); i++) {
+        label = await heading(page);
+        expect(label).toContain(prefix("session.judgment.label", { number: i + 1 }));
+        if (i === 0) await noHorizontalScroll(page);
+        await expect(page.getByRole("progressbar")).toHaveCount(0);
+        await page.locator(".option").last().click();
+        await expect(page.getByText(m("session.judgment.confidenceQuestion"))).toBeVisible();
+        await page.locator(`.option[data-confidence="${[25, 50, 75, 100][i % 4]}"]`).click();
+        await afterNextQuestion(page, label);
+      }
+
+      // Phase 5: card exercise, without a time limit
+      await expect(page.getByText(m("session.intro.5.extra").split(".")[0] + ".")).toBeVisible();
+      await page.getByRole("button", { name: m("session.intro.5.button") }).click();
       await noHorizontalScroll(page);
       await expect(page.getByRole("progressbar")).toHaveCount(0);
       const card = (id: string) => page.locator(`.card[data-card="${id}"]`);
       await expect(page.locator(".card")).toHaveCount(8);
-      await card("sage").click();
-      await card("sage").click({ force: true }); // tapping a chosen card again does nothing
-      await expect(card("sage")).toHaveAttribute("data-choice", "prefer1");
-      await card("jester").click();
+      await card("elder").click();
+      await card("elder").click({ force: true }); // tapping a chosen card again does nothing
+      await expect(card("elder")).toHaveAttribute("data-choice", "prefer1");
+      await card("poet").click();
       await page.getByRole("button", { name: m("session.cards.undo") }).click();
-      await expect(card("jester")).toHaveAttribute("aria-pressed", "false");
-      await card("creator").click();
-      await card("ruler").click();
-      await card("warrior").click();
-      await expect(card("warrior")).toHaveAttribute("data-choice", "reject2");
-      await card("caregiver").click({ force: true }); // after four choices no more can be chosen
-      await expect(card("caregiver")).toHaveAttribute("aria-pressed", "false");
+      await expect(card("poet")).toHaveAttribute("aria-pressed", "false");
+      await card("builder").click();
+      await card("caravan_leader").click();
+      await card("falconer").click();
+      await expect(card("falconer")).toHaveAttribute("data-choice", "reject2");
+      await card("host").click({ force: true }); // after four choices no more can be chosen
+      await expect(card("host")).toHaveAttribute("aria-pressed", "false");
       await noHorizontalScroll(page);
       await page.getByRole("button", { name: m("session.cards.confirm") }).click();
 
@@ -136,7 +150,8 @@ for (const { locale, language } of LOCALES) {
       await page.getByRole("button", { name: m("session.end.report") }).click();
       await expect(page.getByRole("heading", { name: m("report.ui.title") })).toBeVisible();
       await expect(page.getByText(m("report.ui.sample"))).toHaveCount(0);
-      await expect(page.locator('[data-section="archetypes"] [data-card="sage"]')).toBeVisible();
+      await expect(page.locator('[data-section="archetypes"] [data-card="elder"]')).toBeVisible();
+      await expect(page.getByRole("heading", { name: m("report.judgment.title"), exact: true })).toBeVisible();
       await noHorizontalScroll(page);
 
       // Check the stored data (hard rule 10), also after a reload
@@ -167,13 +182,24 @@ for (const { locale, language } of LOCALES) {
         expect(v.least).not.toBe(v.value);
       }
 
+      // Judgment tasks: the answer with its confidence, no time limit; "everything matches" was shown last.
+      const judged = answers.filter((x) => x.format === "judgment");
+      expect(judged).toHaveLength(count("judgment"));
+      judged.forEach((x, i) => {
+        expect(x.response_format).toBe("confidence");
+        expect(x.confidence).toBe([25, 50, 75, 100][i % 4]);
+        expect(x.time_limit_ms).toBeNull();
+        expect(x.chosen_position).toBe(3);
+      });
+      expect(judged.filter((x) => x.value === "none")).toHaveLength(items.filter((i) => "task" in i && i.task === "ai_check").length);
+
       // Card exercise: two preferences and two rejections, without a time limit.
       const k = answers.find((x) => x.format === "card_sort")!;
       expect(k.response_format).toBe("sort");
-      expect(k.sort).toEqual({ prefer: ["sage", "creator"], reject: ["ruler", "warrior"] });
-      expect(k.value).toBe("sage");
+      expect(k.sort).toEqual({ prefer: ["elder", "builder"], reject: ["caravan_leader", "falconer"] });
+      expect(k.value).toBe("elder");
       expect(k.time_limit_ms).toBeNull();
-      expect([...k.shown_order].sort()).toEqual(["caregiver", "creator", "explorer", "jester", "rebel", "ruler", "sage", "warrior"]);
+      expect([...k.shown_order].sort()).toEqual(["builder", "caravan_leader", "diver", "elder", "falconer", "guide", "host", "poet"]);
 
       // The valid answer per item is the latest attempt.
       const latest = new Map<string, Answer>();
@@ -185,7 +211,7 @@ for (const { locale, language } of LOCALES) {
         const item = items.find((i) => i.id === a.item_id)!;
         expect(item, `unknown item ${a.item_id}`).toBeTruthy();
         expect(a.item_version).toBe(item.version);
-        expect(a.scoring_version).toBe("2.0.0");
+        expect(a.scoring_version).toBe("2.1.0");
         expect(a.shown_order.length).toBeGreaterThanOrEqual(2);
         if (a.timed_out) {
           expect(a.value).toBeNull();

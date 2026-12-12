@@ -1,6 +1,7 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
+import { printReport } from "./print";
 import { localize, type ItemRegister } from "@/content/itemRegister";
 import { CardImage } from "@/content/cardPhotos";
 import { useLanguage, useT } from "@/i18n/context";
@@ -33,11 +34,24 @@ export function Report({
   const t = useT();
   const report = useMemo(() => makeReport(score(session, register), register), [session, register]);
   const [side, setSide] = useState<Side>("participant");
+  const root = useRef<HTMLDivElement>(null);
+  const [saving, setSaving] = useState<"idle" | "busy" | "failed">("idle");
+
+  async function save() {
+    if (!root.current || saving === "busy") return;
+    setSaving("busy");
+    try {
+      await printReport(root.current, `leadership-compass-report-${side}.pdf`);
+      setSaving("idle");
+    } catch {
+      setSaving("failed");
+    }
+  }
 
   return (
-    <div className="stack report">
+    <div className="stack report" ref={root}>
       {sample && <span className="sample-label">{t("report.ui.sample")}</span>}
-      <div className="stack-tight">
+      <div className="stack-tight" data-pdf-head>
         <span className="eyebrow">{t("report.ui.label")}</span>
         <h1>{t("report.ui.title")}</h1>
       </div>
@@ -64,8 +78,11 @@ export function Report({
       </div>
       <div className="row no-print">
         {onBack && <button type="button" onClick={onBack}>{t("report.ui.back")}</button>}
-        <button type="button" onClick={() => window.print()}>{t("report.ui.print")}</button>
+        <button type="button" onClick={save} disabled={saving === "busy"} aria-busy={saving === "busy"}>
+          {t(saving === "busy" ? "report.ui.saving" : "report.ui.print")}
+        </button>
       </div>
+      {saving === "failed" && <p className="notice no-print" role="alert">{t("report.ui.saveFailed")}</p>}
     </div>
   );
 }

@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { localize, type Item } from "@/content/itemRegister";
+import { CONFIDENCE_LEVELS, localize, type Item } from "@/content/itemRegister";
 import { AbstractImage } from "@/content/images";
 import { CardImage } from "@/content/cardPhotos";
 import { useLanguage, useT } from "@/i18n/context";
@@ -16,6 +16,9 @@ export interface Choice {
   least_response_time_ms?: number | null;
   /** Card exercise only. */
   sort?: { prefer: string[]; reject: string[] };
+  /** Judgment tasks only: confidence in percent. */
+  confidence?: number;
+  confidence_response_time_ms?: number;
 }
 
 interface QuestionProps {
@@ -231,6 +234,83 @@ export function Vignette({ item, order, onChoice, limitMs }: QuestionProps & { i
       <p className="question-text">{localize(item.text, language)}</p>
       <p className="muted">{t("session.vignette.mostQuestion")}</p>
       <TimeBar limitMs={limitMs} running={running} />
+      <div className="options">
+        {order.map((k) => (
+          <button key={k} type="button" className="option" data-option={k} onClick={() => choose(k)}>
+            {option(k)}
+          </button>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+/**
+ * Judgment task (phase 4): a problem, or an AI summary next to its source. No time limit.
+ * Step 1: the answer. Step 2: how sure the participant is of it. The answer cannot be changed after step 1.
+ */
+export function Judgment({ item, order, onChoice }: Omit<QuestionProps, "limitMs"> & { item: Item }) {
+  const t = useT();
+  const language = useLanguage();
+  const [given, setGiven] = useState<{ value: string; ms: number; interrupted: boolean } | null>(null);
+  const { choose } = useQuestion(null, useCallback((c: Choice) => {
+    if (c.value !== null) setGiven({ value: c.value, ms: c.response_time_ms!, interrupted: c.interrupted });
+  }, []));
+  const secondStart = useRef(0);
+  useEffect(() => {
+    if (given) secondStart.current = performance.now();
+  }, [given]);
+  const option = (k: string) => localize(item.options?.[k], language);
+  const problem = item.source ? (
+    <>
+      <div className="quote" data-part="source">
+        <span className="eyebrow">{t("session.judgment.source")}</span>
+        <p>{localize(item.source, language)}</p>
+      </div>
+      <div className="quote" data-part="summary">
+        <span className="eyebrow">{t("session.judgment.summary")}</span>
+        <p>{localize(item.text, language)}</p>
+      </div>
+    </>
+  ) : (
+    <p className="question-text">{localize(item.text, language)}</p>
+  );
+
+  if (given) {
+    return (
+      <section className="panel">
+        <span className="eyebrow">{t("session.judgment.saved")}</span>
+        <p className="question-text">{option(given.value)}</p>
+        <p><b>{t("session.judgment.confidenceQuestion")}</b></p>
+        <div className="options" role="group" aria-label={t("session.judgment.confidenceScale")}>
+          {CONFIDENCE_LEVELS.map((level) => (
+            <button
+              key={level}
+              type="button"
+              className="option"
+              data-confidence={level}
+              onClick={() =>
+                onChoice({
+                  value: given.value,
+                  response_time_ms: given.ms,
+                  interrupted: given.interrupted,
+                  confidence: level,
+                  confidence_response_time_ms: performance.now() - secondStart.current,
+                })
+              }
+            >
+              {t(`session.judgment.confidence.${level}`)}
+            </button>
+          ))}
+        </div>
+      </section>
+    );
+  }
+
+  return (
+    <section className="panel">
+      {problem}
+      <p><b>{localize(item.question, language)}</b></p>
       <div className="options">
         {order.map((k) => (
           <button key={k} type="button" className="option" data-option={k} onClick={() => choose(k)}>

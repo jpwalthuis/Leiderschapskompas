@@ -1,6 +1,6 @@
 /**
  * Abstract images for the reflex measurement (phase 1) and the practice round. Own design, no licence needed.
- * The card exercise (phase 4) uses photos: see cardPhotos.tsx.
+ * The card exercise (phase 5) uses illustrations: see cardPhotos.tsx.
  * Placeholders until the final images are designed and tested in the pilot (see build plan, "Outside the code").
  */
 import type { ReactElement } from "react";
