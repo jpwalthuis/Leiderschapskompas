@@ -27,13 +27,14 @@ const js = await build({
   write: false,
 });
 
-// Embed the Inter font from public/fonts: the demo has no server that serves public/.
-const inter = (await readFile(resolve(root, "public/fonts/InterVariable.woff2"))).toString("base64");
-const css = (await readFile(resolve(root, "src/app/globals.css"), "utf8")).replace(
-  'url("/fonts/InterVariable.woff2")',
-  `url(data:font/woff2;base64,${inter})`,
-);
-if (css.includes('"/fonts/')) throw new Error("The font was not embedded.");
+// Embed the fonts from public/fonts: the demo has no server that serves public/.
+let css = await readFile(resolve(root, "src/app/globals.css"), "utf8");
+for (const name of await readdir(resolve(root, "public/fonts"))) {
+  if (!name.endsWith(".woff2")) continue;
+  const data = (await readFile(resolve(root, "public/fonts", name))).toString("base64");
+  css = css.split(`url("/fonts/${name}")`).join(`url(data:font/woff2;base64,${data})`);
+}
+if (css.includes('"/fonts/')) throw new Error("Not every font was embedded.");
 // Embed the card photos from public/cards: the demo has no server that serves public/.
 let script = js.outputFiles[0].text;
 for (const name of await readdir(resolve(root, "public/cards")).catch(() => [])) {

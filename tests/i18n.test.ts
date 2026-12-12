@@ -2,7 +2,8 @@ import { describe, expect, it } from "vitest";
 import register from "../content/item-register.json";
 import en from "@/i18n/messages/en.json";
 import nl from "@/i18n/messages/nl.json";
-import { DEFAULT_LANGUAGE, LANGUAGES, detectLanguage, t } from "@/i18n";
+import ar from "@/i18n/messages/ar.json";
+import { DEFAULT_LANGUAGE, DIRECTION, LANGUAGES, detectLanguage, t } from "@/i18n";
 import { forbiddenTerm } from "@/content/itemRegister";
 
 /** All strings in a message file, by dotted key. */
@@ -59,7 +60,8 @@ describe("the language follows the browser", () => {
     ["NL-be", "nl"],
     ["de-DE,de;q=0.9,nl;q=0.8,en;q=0.5", "nl"],
     ["de-DE,de;q=0.9", "en"],
-    ["ar-SA,ar;q=0.9,en;q=0.8", "en"],
+    ["ar-SA,ar;q=0.9,en;q=0.8", "ar"],
+    ["fr-FR,fr;q=0.9,en;q=0.8", "en"],
     ["en;q=0.5,nl;q=0.9", "nl"],
     ["nl;q=0", "en"],
     ["*", "en"],
@@ -87,7 +89,31 @@ describe("texts follow the item register", () => {
 });
 
 describe("rule 8 in every text, in every language", () => {
-  it.each([["en", en], ["nl", nl]])("no %s translation names an existing instrument", (_l, messages) => {
+  it.each([["en", en], ["nl", nl], ["ar", ar]])("no %s translation names an existing instrument", (_l, messages) => {
     expect(Object.values(flatten(messages)).map(forbiddenTerm).filter(Boolean)).toEqual([]);
+  });
+});
+
+describe("Arabic", () => {
+  const english = flatten(en) as Record<string, string>;
+  const arabic = flatten(ar) as Record<string, string>;
+
+  it("has every key, with the same placeholders as English", () => {
+    expect(Object.keys(arabic).sort()).toEqual(Object.keys(english).sort());
+    const placeholders = (text: string) => (text.match(/\{\w+\}/g) ?? []).sort();
+    for (const key of Object.keys(english)) expect(placeholders(arabic[key]), key).toEqual(placeholders(english[key]));
+  });
+
+  it("uses Western digits and no hidden direction marks", () => {
+    for (const [key, text] of Object.entries(arabic)) {
+      expect(text, key).not.toMatch(/[\u0660-\u0669\u06F0-\u06F9]/);
+      expect(text, key).not.toMatch(/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/);
+    }
+  });
+
+  it("is written right to left, and keeps the product and owner names in Latin script", () => {
+    expect(DIRECTION.ar).toBe("rtl");
+    expect(t("app.name", {}, "ar")).toBe("Leadership Compass");
+    expect(t("app.owner", {}, "ar")).toBe("xlrAID");
   });
 });

@@ -11,6 +11,10 @@
  * Accessibility (WCAG 2.2): text ≥ 4.5:1, controls and graphical elements ≥ 3:1. Jade and orange do not reach
  * 3:1 on white or ivory, so on light surfaces they are decorative only; Deep Emerald carries the accents there.
  */
+@font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 400; font-display: swap; src: url("/fonts/IBMPlexSansArabic-Regular.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 500; font-display: swap; src: url("/fonts/IBMPlexSansArabic-Medium.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 600; font-display: swap; src: url("/fonts/IBMPlexSansArabic-SemiBold.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 700; font-display: swap; src: url("/fonts/IBMPlexSansArabic-Bold.woff2") format("woff2"); }
 @font-face {
   font-family: "Inter";
   font-style: normal;
@@ -80,6 +84,19 @@
     color-scheme: dark;
   }
 }
+
+/*
+ * Arabic: the kit's Arabic typeface (IBM Plex Sans Arabic, self-hosted), right to left.
+ * Layout uses logical properties (inline-start and inline-end), so it mirrors by itself. Letter-spacing is off:
+ * it breaks the joining of Arabic letters. Charts with a fixed left and right keep their direction, because the
+ * report text refers to "left" and "right": see the direction rules near the charts.
+ */
+:root:lang(ar) {
+  --font-display: "IBM Plex Sans Arabic", "Inter", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans Arabic", "Inter", system-ui, sans-serif;
+}
+:lang(ar) h1, :lang(ar) h2 { letter-spacing: 0; line-height: 1.35; }
+:lang(ar) body { line-height: 1.75; }
 
 * { box-sizing: border-box; }
 
@@ -181,7 +198,7 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
   font-weight: 600;
 }
 
-.phases { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+.phases { margin: 0; padding-inline-start: 20px; display: flex; flex-direction: column; gap: 6px; }
 
 .progress { height: 4px; background: var(--grey-soft); border-radius: 4px; overflow: hidden; }
 .progress > i { display: block; height: 100%; background: var(--accent); transition: width 0.2s; }
@@ -190,6 +207,7 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
 .word { font-family: var(--font-display); font-size: 2.2rem; font-weight: 700; color: var(--heading); text-align: center; }
 .time-bar { height: 6px; background: var(--grey-soft); border-radius: 6px; overflow: hidden; }
 .time-bar > i { display: block; height: 100%; background: var(--accent); transform-origin: left; transform: scaleX(1); }
+[dir="rtl"] .time-bar > i { transform-origin: right; }
 
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .image {
@@ -212,11 +230,11 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
 .scale-labels { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted); }
 
 .options { display: flex; flex-direction: column; gap: 10px; }
-.option { border-radius: 10px; text-align: left; width: 100%; line-height: 1.4; }
+.option { border-radius: 10px; text-align: start; width: 100%; line-height: 1.4; }
 
 /* Judgment tasks (phase 4): the source and the AI summary as two quoted blocks. */
-.quote { border-left: 3px solid var(--line); padding: 2px 0 2px 12px; display: flex; flex-direction: column; gap: 4px; }
-.quote[data-part="summary"] { border-left-color: var(--accent); }
+.quote { border-inline-start: 3px solid var(--line); padding-block: 2px; padding-inline-start: 12px; display: flex; flex-direction: column; gap: 4px; }
+.quote[data-part="summary"] { border-inline-start-color: var(--accent); }
 .quote p { margin: 0; line-height: 1.5; }
 
 /* Card exercise (phase 5): two columns on a phone, four on an unfolded foldable. */
@@ -326,14 +344,14 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
 .ranking li { display: grid; grid-template-columns: 2.6rem 1fr; gap: 8px; align-items: start; }
 .ranking-place { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; color: var(--heading); }
 
-.list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
-.notice-block { border: 1px solid var(--line); border-left: 4px solid var(--muted); border-radius: 8px; padding: 12px 14px; }
+.list { margin: 0; padding-inline-start: 20px; display: flex; flex-direction: column; gap: 8px; }
+.notice-block { border: 1px solid var(--line); border-inline-start: 4px solid var(--muted); border-radius: 8px; padding: 12px 14px; }
 /* The one use of Signature Orange: the mark on a notice that needs attention. The text carries the meaning. */
-.notice-block[data-tone="attention"] { border-left-color: var(--orange); }
+.notice-block[data-tone="attention"] { border-inline-start-color: var(--orange); }
 
 .table-wrap { overflow-x: auto; max-width: 100%; }
 .table-wrap table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
-.table-wrap th, .table-wrap td { text-align: left; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.table-wrap th, .table-wrap td { text-align: start; padding-block: 8px; padding-inline: 0 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .table-wrap th { font-size: 0.78rem; color: var(--muted); font-weight: 600; }
 .table-wrap td.number { font-variant-numeric: tabular-nums; }
 /* On a phone: each row becomes a block of labelled values, so nothing drops off or scrolls sideways. */
@@ -414,16 +432,16 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
 
 .pressure-course { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
 .pressure-course th, .pressure-course td { padding: 6px 4px; border-bottom: 1px solid var(--line); text-align: center; }
-.pressure-course th[scope="row"] { text-align: left; font-weight: 400; }
+.pressure-course th[scope="row"] { text-align: start; font-weight: 400; }
 .pressure-course thead th { font-size: 0.75rem; color: var(--muted); font-weight: 600; }
 .pressure-dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: middle; }
 .pressure-dot.most { background: var(--series-1); }
 .pressure-dot.least { border: 2px solid var(--ink); }
 .pressure-dot.empty { width: 6px; height: 6px; background: var(--line); }
 .pressure-gone { color: var(--muted); }
-.legend .pressure-dot, .legend .pressure-gone { margin-right: 6px; }
+.legend .pressure-dot, .legend .pressure-gone { margin-inline-end: 6px; }
 
-.meaning { border-left: 4px solid var(--accent); background: var(--bg); border-radius: 0 8px 8px 0; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
+.meaning { border-inline-start: 4px solid var(--accent); background: var(--bg); border-radius: 8px; border-start-start-radius: 0; border-end-start-radius: 0; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
 .meaning h3 { font-size: 1.05rem; margin: 0; color: var(--heading); }
 .meaning-question { font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; }
 .explanation { border-top: 1px solid var(--line); padding-top: 8px; }
@@ -437,3 +455,16 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
   .panel { break-inside: avoid; border-color: #999; }
 }
 
+
+/* Language switch on the first screen. */
+.language-switch { display: flex; gap: 6px; flex-wrap: wrap; }
+.language-switch button { padding: 6px 12px; min-height: 36px; font-size: 0.9rem; }
+.language-switch button[aria-pressed="true"] { background: var(--chosen); border-color: var(--chosen); color: var(--chosen-text); }
+
+/*
+ * These keep left and right the same in every language: the two images of the reflex choice ("left image",
+ * arrow keys), the energy axis and the needs balance (the report says "to the left" and "to the right"),
+ * and the values circle (opposite values sit opposite each other).
+ */
+.pair, .axis-line, .axis-poles, .balance-row, .value-circle, .chart svg { direction: ltr; }
+[dir="rtl"] .value-cell, [dir="rtl"] .axis-poles > *, [dir="rtl"] .balance-name { unicode-bidi: plaintext; }

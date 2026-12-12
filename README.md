@@ -14,7 +14,7 @@ Translation: `npm run translation:export ar` writes every English text that need
 
 Printed cards: `npm run cards` builds print-ready PDFs of the card set in `dist/cards`.
 
-The test is offered in Saudi Arabia only; `docs/ksa-compliance.md` lists what Saudi data protection law asks of it. The interface is in English, and in Dutch when the browser prefers Dutch. Arabic comes later.
+The test is offered in Saudi Arabia only; `docs/ksa-compliance.md` lists what Saudi data protection law asks of it. The interface is in English, Arabic (draft translation, right to left) and Dutch. It follows the browser's language and can be switched on the first screen.
 
 Status: prototype. The questions have not yet been psychometrically tested.
 

@@ -1,17 +1,22 @@
 /**
  * Translation layer (hard rule 19). All UI text comes from a message file per language.
- * English is the default; Dutch is used when the browser prefers Dutch.
+ * English is the default. Arabic or Dutch is used when the browser prefers it, and the viewer can switch on the first screen.
+ * The Arabic texts come from content/translations/ar.json (scripts/i18n/import.mjs).
  */
 import en from "./messages/en.json";
 import nl from "./messages/nl.json";
+import ar from "./messages/ar.json";
 
-export const MESSAGES = { en, nl } as const;
+export const MESSAGES = { en, ar, nl } as const;
 export type Language = keyof typeof MESSAGES;
 export const LANGUAGES = Object.keys(MESSAGES) as Language[];
 export const DEFAULT_LANGUAGE: Language = "en";
 
 /** Text direction per language. */
-export const DIRECTION: Record<Language, "ltr" | "rtl"> = { en: "ltr", nl: "ltr" };
+export const DIRECTION: Record<Language, "ltr" | "rtl"> = { en: "ltr", ar: "rtl", nl: "ltr" };
+
+/** The name of each language in that language, for the language switch. */
+export const LANGUAGE_NAMES: Record<Language, string> = { en: "English", ar: "العربية", nl: "Nederlands" };
 
 export function isLanguage(value: unknown): value is Language {
   return typeof value === "string" && (LANGUAGES as string[]).includes(value);

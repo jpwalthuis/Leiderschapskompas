@@ -3,7 +3,8 @@
   "status": "prototype, not validated",
   "languages": [
     "en",
-    "nl"
+    "nl",
+    "ar"
   ],
   "sources": {
     "bakan": {
@@ -157,7 +158,8 @@
       "rationale": "The construct is strongly supported. The measurement method (rapid image choice) is not: projective and implicit methods have limited reliability. It is therefore reported only as a reflex indication alongside the self-report on the same construct, never as a stand-alone result. Version 2: time limit raised from 2 to 3 seconds after feedback from the owner (too fast). Version 3: 5 seconds, the owner's choice (2026-10-26).",
       "word": {
         "nl": "Weerstand",
-        "en": "Resistance"
+        "en": "Resistance",
+        "ar": "المقاومة"
       },
       "image_agentic": "wall",
       "image_communal": "knot",
@@ -184,7 +186,8 @@
       "rationale": "The construct is strongly supported. The measurement method (rapid image choice) is not: projective and implicit methods have limited reliability. It is therefore reported only as a reflex indication alongside the self-report on the same construct, never as a stand-alone result. Version 2: time limit raised from 2 to 3 seconds after feedback from the owner (too fast). Version 3: 5 seconds, the owner's choice (2026-10-26).",
       "word": {
         "nl": "Succes",
-        "en": "Success"
+        "en": "Success",
+        "ar": "النجاح"
       },
       "image_agentic": "flag",
       "image_communal": "gears",
@@ -211,7 +214,8 @@
       "rationale": "The construct is strongly supported. The measurement method (rapid image choice) is not: projective and implicit methods have limited reliability. It is therefore reported only as a reflex indication alongside the self-report on the same construct, never as a stand-alone result. Version 2: time limit raised from 2 to 3 seconds after feedback from the owner (too fast). Version 3: 5 seconds, the owner's choice (2026-10-26).",
       "word": {
         "nl": "Leiderschap",
-        "en": "Leadership"
+        "en": "Leadership",
+        "ar": "القيادة"
       },
       "image_agentic": "arrow",
       "image_communal": "ring",
@@ -238,7 +242,8 @@
       "rationale": "The construct is strongly supported. The measurement method (rapid image choice) is not: projective and implicit methods have limited reliability. It is therefore reported only as a reflex indication alongside the self-report on the same construct, never as a stand-alone result. Version 2: time limit raised from 2 to 3 seconds after feedback from the owner (too fast). Version 3: 5 seconds, the owner's choice (2026-10-26).",
       "word": {
         "nl": "Groei",
-        "en": "Growth"
+        "en": "Growth",
+        "ar": "النمو"
       },
       "image_agentic": "stairs",
       "image_communal": "roots",
@@ -265,7 +270,8 @@
       "rationale": "The construct is strongly supported. The measurement method (rapid image choice) is not: projective and implicit methods have limited reliability. It is therefore reported only as a reflex indication alongside the self-report on the same construct, never as a stand-alone result. Version 2: time limit raised from 2 to 3 seconds after feedback from the owner (too fast). Version 3: 5 seconds, the owner's choice (2026-10-26).",
       "word": {
         "nl": "Falen",
-        "en": "Failure"
+        "en": "Failure",
+        "ar": "الإخفاق"
       },
       "image_agentic": "miss",
       "image_communal": "broken",
@@ -292,7 +298,8 @@
       "rationale": "The construct is strongly supported. The measurement method (rapid image choice) is not: projective and implicit methods have limited reliability. It is therefore reported only as a reflex indication alongside the self-report on the same construct, never as a stand-alone result. Version 2: time limit raised from 2 to 3 seconds after feedback from the owner (too fast). Version 3: 5 seconds, the owner's choice (2026-10-26).",
       "word": {
         "nl": "Energie",
-        "en": "Energy"
+        "en": "Energy",
+        "ar": "الطاقة"
       },
       "image_agentic": "spike",
       "image_communal": "overlap",
@@ -318,7 +325,8 @@
       "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik neem graag de leiding als er een doel bereikt moet worden.",
-        "en": "I like to take the lead when a goal needs to be achieved."
+        "en": "I like to take the lead when a goal needs to be achieved.",
+        "ar": "أحب أن أتولى زمام المبادرة عندما يكون هناك هدف يجب تحقيقه."
       },
       "subscale": "agency",
       "reversed": false,
@@ -344,7 +352,8 @@
       "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik zet door, ook als anderen twijfelen.",
-        "en": "I keep going, even when others have doubts."
+        "en": "I keep going, even when others have doubts.",
+        "ar": "أواصل المضي قدمًا، حتى عندما تساور الآخرين الشكوك."
       },
       "subscale": "agency",
       "reversed": false,
@@ -370,7 +379,8 @@
       "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik beoordeel mijn werk vooral op het resultaat.",
-        "en": "I judge my work mainly by the result."
+        "en": "I judge my work mainly by the result.",
+        "ar": "أحكم على عملي أساسًا بنتيجته."
       },
       "subscale": "agency",
       "reversed": false,
@@ -396,7 +406,8 @@
       "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik merk snel hoe het met anderen in het team gaat.",
-        "en": "I quickly notice how others in the team are doing."
+        "en": "I quickly notice how others in the team are doing.",
+        "ar": "ألاحظ بسرعة أحوال الآخرين في الفريق."
       },
       "subscale": "communion",
       "reversed": false,
@@ -422,7 +433,8 @@
       "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik investeer tijd in relaties, ook als dat niets direct oplevert.",
-        "en": "I invest time in relationships, even when it brings no direct return."
+        "en": "I invest time in relationships, even when it brings no direct return.",
+        "ar": "أستثمر الوقت في العلاقات، حتى عندما لا يعود ذلك بفائدة مباشرة."
       },
       "subscale": "communion",
       "reversed": false,
@@ -448,7 +460,8 @@
       "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik vind het belangrijk dat iedereen zich gehoord voelt.",
-        "en": "I think it is important that everyone feels heard."
+        "en": "I think it is important that everyone feels heard.",
+        "ar": "أرى من المهم أن يشعر الجميع بأن صوتهم مسموع."
       },
       "subscale": "communion",
       "reversed": false,
@@ -473,7 +486,8 @@
       "rationale": "Measured as Big Five extraversion. Jung's account as the 'direction of life energy' is theory; the measurable core is extraversion.",
       "text": {
         "nl": "Ik krijg energie van gesprekken met veel mensen.",
-        "en": "I get energy from conversations with lots of people."
+        "en": "I get energy from conversations with lots of people.",
+        "ar": "أستمد الطاقة من الحديث مع كثير من الناس."
       },
       "subscale": "extraversion",
       "reversed": false,
@@ -498,7 +512,8 @@
       "rationale": "Measured as Big Five extraversion. Jung's account as the 'direction of life energy' is theory; the measurable core is extraversion.",
       "text": {
         "nl": "Na een dag vol overleg heb ik tijd alleen nodig om op te laden.",
-        "en": "After a day full of meetings, I need time alone to recharge."
+        "en": "After a day full of meetings, I need time alone to recharge.",
+        "ar": "بعد يوم مليء بالاجتماعات، أحتاج إلى وقت بمفردي لأستعيد طاقتي."
       },
       "subscale": "extraversion",
       "reversed": true,
@@ -523,7 +538,8 @@
       "rationale": "Measured as Big Five extraversion. Jung's account as the 'direction of life energy' is theory; the measurable core is extraversion.",
       "text": {
         "nl": "In een groep neem ik makkelijk het woord.",
-        "en": "In a group, I find it easy to speak up."
+        "en": "In a group, I find it easy to speak up.",
+        "ar": "في المجموعة، يسهل عليّ أن أعبّر عن رأيي."
       },
       "subscale": "extraversion",
       "reversed": false,
@@ -548,7 +564,8 @@
       "rationale": "Measured as Big Five extraversion. Jung's account as the 'direction of life energy' is theory; the measurable core is extraversion.",
       "text": {
         "nl": "Ik werk het liefst in stilte aan mijn eigen taken.",
-        "en": "I prefer to work quietly on my own tasks."
+        "en": "I prefer to work quietly on my own tasks.",
+        "ar": "أفضّل العمل بهدوء على مهامي الخاصة."
       },
       "subscale": "extraversion",
       "reversed": true,
@@ -573,7 +590,8 @@
       "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
       "text": {
         "nl": "In mijn werk kan ik zelf kiezen hoe ik dingen aanpak.",
-        "en": "In my work, I can choose for myself how I approach things."
+        "en": "In my work, I can choose for myself how I approach things.",
+        "ar": "في عملي، يمكنني أن أختار بنفسي طريقة تناولي للأمور."
       },
       "subscale": "satA",
       "reversed": false,
@@ -598,7 +616,8 @@
       "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
       "text": {
         "nl": "Ik voel me bekwaam in wat ik doe.",
-        "en": "I feel skilled in the things I do."
+        "en": "I feel skilled in the things I do.",
+        "ar": "أشعر بالتمكّن فيما أقوم به."
       },
       "subscale": "satC",
       "reversed": false,
@@ -623,7 +642,8 @@
       "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
       "text": {
         "nl": "Ik voel me verbonden met de mensen met wie ik werk.",
-        "en": "I feel a bond with the people I work with."
+        "en": "I feel a bond with the people I work with.",
+        "ar": "أشعر بارتباط بالأشخاص الذين أعمل معهم."
       },
       "subscale": "satR",
       "reversed": false,
@@ -648,7 +668,8 @@
       "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
       "text": {
         "nl": "Ik voel me in mijn werk vaak gedwongen tot dingen die ik niet zelf kies.",
-        "en": "At work, I often have to do things that are not my own choice."
+        "en": "At work, I often have to do things that are not my own choice.",
+        "ar": "في العمل، كثيرًا ما أضطر إلى القيام بأمور ليست من اختياري."
       },
       "subscale": "frA",
       "reversed": false,
@@ -673,7 +694,8 @@
       "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
       "text": {
         "nl": "Ik twijfel vaak of ik mijn werk goed genoeg doe.",
-        "en": "I often question whether I am doing my job well enough."
+        "en": "I often question whether I am doing my job well enough.",
+        "ar": "كثيرًا ما أتساءل عمّا إذا كنت أؤدي عملي جيدًا بما يكفي."
       },
       "subscale": "frC",
       "reversed": false,
@@ -698,7 +720,8 @@
       "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
       "text": {
         "nl": "Ik voel me in mijn werkomgeving op afstand gehouden.",
-        "en": "In my work environment, I feel kept at a distance."
+        "en": "In my work environment, I feel kept at a distance.",
+        "ar": "في بيئة عملي، أشعر بأن الآخرين يُبقونني على مسافة منهم."
       },
       "subscale": "frR",
       "reversed": false,
@@ -723,7 +746,8 @@
       "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Bij een meningsverschil houd ik vast aan mijn standpunt tot de ander overstag gaat.",
-        "en": "In a disagreement, I hold on to my position until the other person agrees."
+        "en": "In a disagreement, I hold on to my position until the other person agrees.",
+        "ar": "في الخلاف، أتمسك بموقفي حتى يوافق الطرف الآخر."
       },
       "subscale": "forc",
       "reversed": false,
@@ -748,7 +772,8 @@
       "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Bij een meningsverschil onderzoek ik met de ander wat ieder echt nodig heeft, tot we iets vinden waar we allebei achter staan.",
-        "en": "In a disagreement, I work out with the other person what each of us truly needs, until we reach something we can both support."
+        "en": "In a disagreement, I work out with the other person what each of us truly needs, until we reach something we can both support.",
+        "ar": "في الخلاف، أبحث مع الطرف الآخر عمّا يحتاج إليه كلٌّ منا فعلًا، حتى نصل إلى ما يمكن أن يؤيده كلانا."
       },
       "subscale": "prob",
       "reversed": false,
@@ -773,7 +798,8 @@
       "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Bij een meningsverschil stel ik voor dat we allebei iets inleveren.",
-        "en": "In a disagreement, I suggest that each of us gives up something."
+        "en": "In a disagreement, I suggest that each of us gives up something.",
+        "ar": "في الخلاف، أقترح أن يتنازل كلٌّ منا عن شيء."
       },
       "subscale": "comp",
       "reversed": false,
@@ -798,7 +824,8 @@
       "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Bij een meningsverschil pas ik me aan wat de ander wil, ook als ik het er niet mee eens ben.",
-        "en": "In a disagreement, I adjust to what the other person wants, even if I disagree."
+        "en": "In a disagreement, I adjust to what the other person wants, even if I disagree.",
+        "ar": "في الخلاف، أتكيّف مع ما يريده الطرف الآخر، حتى لو لم أكن موافقًا."
       },
       "subscale": "yield",
       "reversed": false,
@@ -823,7 +850,8 @@
       "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Bij een meningsverschil laat ik het onderwerp liever rusten dan dat ik het gesprek aanga.",
-        "en": "In a disagreement, I would rather drop the subject than have the conversation."
+        "en": "In a disagreement, I would rather drop the subject than have the conversation.",
+        "ar": "في الخلاف، أفضّل ترك الموضوع على الدخول في نقاش حوله."
       },
       "subscale": "avoid",
       "reversed": false,
@@ -849,7 +877,8 @@
       "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik stel mezelf ambitieuze doelen.",
-        "en": "I set myself ambitious goals."
+        "en": "I set myself ambitious goals.",
+        "ar": "أضع لنفسي أهدافًا طموحة."
       },
       "subscale": "agency",
       "reversed": false,
@@ -875,7 +904,8 @@
       "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Als iets niet opschiet, neem ik zelf het initiatief.",
-        "en": "If something is not making progress, I take the initiative myself."
+        "en": "If something is not making progress, I take the initiative myself.",
+        "ar": "إذا لم يكن أمرٌ ما يتقدم، أبادر بنفسي."
       },
       "subscale": "agency",
       "reversed": false,
@@ -901,7 +931,8 @@
       "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Belangrijke beslissingen laat ik liever aan anderen over.",
-        "en": "I would rather leave important decisions to others."
+        "en": "I would rather leave important decisions to others.",
+        "ar": "أفضّل ترك القرارات المهمة للآخرين."
       },
       "subscale": "agency",
       "reversed": true,
@@ -927,7 +958,8 @@
       "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik maak tijd voor een collega die ergens mee zit, ook als het druk is.",
-        "en": "I make time for a colleague who wants to talk about a problem, even when things are busy."
+        "en": "I make time for a colleague who wants to talk about a problem, even when things are busy.",
+        "ar": "أخصص وقتًا لزميل يريد الحديث عن مشكلة، حتى في أوقات الانشغال."
       },
       "subscale": "communion",
       "reversed": false,
@@ -953,7 +985,8 @@
       "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik voel aan wanneer de sfeer in een team verandert.",
-        "en": "I sense when the atmosphere in a team changes."
+        "en": "I sense when the atmosphere in a team changes.",
+        "ar": "أشعر عندما يتغير الجو العام في الفريق."
       },
       "subscale": "communion",
       "reversed": false,
@@ -979,7 +1012,8 @@
       "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Hoe collega's zich voelen, speelt voor mij weinig rol in mijn werk.",
-        "en": "How colleagues feel plays little part in my work."
+        "en": "How colleagues feel plays little part in my work.",
+        "ar": "مشاعر الزملاء لا تؤدي دورًا يُذكر في عملي."
       },
       "subscale": "communion",
       "reversed": true,
@@ -1004,7 +1038,8 @@
       "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik sta graag in het middelpunt van de aandacht.",
-        "en": "I enjoy it when the attention of a group is on me."
+        "en": "I enjoy it when the attention of a group is on me.",
+        "ar": "أستمتع عندما يكون انتباه المجموعة موجّهًا إليّ."
       },
       "subscale": "extraversion",
       "reversed": false,
@@ -1029,7 +1064,8 @@
       "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
       "text": {
         "nl": "In een groep ben ik meestal degene die luistert.",
-        "en": "In a group, I am usually the one who listens."
+        "en": "In a group, I am usually the one who listens.",
+        "ar": "في المجموعة، غالبًا ما أكون المستمع."
       },
       "subscale": "extraversion",
       "reversed": true,
@@ -1054,7 +1090,8 @@
       "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
       "text": {
         "nl": "Ik kan in mijn werk mezelf zijn.",
-        "en": "My work lets me be who I am."
+        "en": "My work lets me be who I am.",
+        "ar": "يتيح لي عملي أن أكون على طبيعتي."
       },
       "subscale": "satA",
       "reversed": false,
@@ -1079,7 +1116,8 @@
       "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
       "text": {
         "nl": "Wat ik in mijn werk doe, past bij wat ik zelf belangrijk vind.",
-        "en": "What I do in my work fits with what I personally find important."
+        "en": "What I do in my work fits with what I personally find important.",
+        "ar": "ما أقوم به في عملي يتوافق مع ما أراه مهمًّا شخصيًا."
       },
       "subscale": "satA",
       "reversed": false,
@@ -1104,7 +1142,8 @@
       "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
       "text": {
         "nl": "Ik krijg de dingen die ik me in mijn werk voorneem voor elkaar.",
-        "en": "I manage to get done the things I set out to do in my work."
+        "en": "I manage to get done the things I set out to do in my work.",
+        "ar": "أنجح في إنجاز ما أعتزم القيام به في عملي."
       },
       "subscale": "satC",
       "reversed": false,
@@ -1129,7 +1168,8 @@
       "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
       "text": {
         "nl": "In mijn werk kan ik laten zien waar ik goed in ben.",
-        "en": "In my work, I can show what I am good at."
+        "en": "In my work, I can show what I am good at.",
+        "ar": "في عملي، يمكنني إظهار ما أُجيده."
       },
       "subscale": "satC",
       "reversed": false,
@@ -1154,7 +1194,8 @@
       "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
       "text": {
         "nl": "Op mijn werk zijn mensen bij wie ik me echt op mijn gemak voel.",
-        "en": "At work, there are people I feel truly at ease with."
+        "en": "At work, there are people I feel truly at ease with.",
+        "ar": "في العمل، هناك أشخاص أشعر معهم بارتياح حقيقي."
       },
       "subscale": "satR",
       "reversed": false,
@@ -1179,7 +1220,8 @@
       "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
       "text": {
         "nl": "De mensen met wie ik werk, geven om mij.",
-        "en": "I matter to the people I work with."
+        "en": "I matter to the people I work with.",
+        "ar": "لي أهمية لدى الأشخاص الذين أعمل معهم."
       },
       "subscale": "satR",
       "reversed": false,
@@ -1204,7 +1246,8 @@
       "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
       "text": {
         "nl": "Een groot deel van mijn werkdag bestaat uit verplichtingen waar ik niet zelf voor heb gekozen.",
-        "en": "A large part of my working day consists of obligations I did not choose myself."
+        "en": "A large part of my working day consists of obligations I did not choose myself.",
+        "ar": "جزء كبير من يوم عملي يتكون من التزامات لم أخترها بنفسي."
       },
       "subscale": "frA",
       "reversed": false,
@@ -1229,7 +1272,8 @@
       "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
       "text": {
         "nl": "Ik heb het gevoel dat anderen bepalen hoe ik mijn werk moet doen.",
-        "en": "I feel that others decide how I should do my work."
+        "en": "I feel that others decide how I should do my work.",
+        "ar": "أشعر بأن الآخرين يقررون كيف ينبغي أن أؤدي عملي."
       },
       "subscale": "frA",
       "reversed": false,
@@ -1254,7 +1298,8 @@
       "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
       "text": {
         "nl": "Na een werkdag heb ik vaak het gevoel dat ik tekort ben geschoten.",
-        "en": "After a working day, I often feel that I have fallen short."
+        "en": "After a working day, I often feel that I have fallen short.",
+        "ar": "بعد يوم العمل، كثيرًا ما أشعر بأنني قصّرت."
       },
       "subscale": "frC",
       "reversed": false,
@@ -1279,7 +1324,8 @@
       "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
       "text": {
         "nl": "Ik ben bang dat ik de eisen van mijn werk niet aankan.",
-        "en": "I am afraid I cannot cope with the demands of my work."
+        "en": "I am afraid I cannot cope with the demands of my work.",
+        "ar": "أخشى ألا أستطيع الوفاء بمتطلبات عملي."
       },
       "subscale": "frC",
       "reversed": false,
@@ -1304,7 +1350,8 @@
       "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
       "text": {
         "nl": "Op mijn werk hoor ik er niet echt bij.",
-        "en": "At work, I do not really belong."
+        "en": "At work, I do not really belong.",
+        "ar": "في العمل، لا أشعر حقًّا بالانتماء."
       },
       "subscale": "frR",
       "reversed": false,
@@ -1329,7 +1376,8 @@
       "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
       "text": {
         "nl": "Ik heb de indruk dat collega's mij op afstand houden.",
-        "en": "My impression is that colleagues keep me at a distance."
+        "en": "My impression is that colleagues keep me at a distance.",
+        "ar": "انطباعي أن الزملاء يُبقونني على مسافة منهم."
       },
       "subscale": "frR",
       "reversed": false,
@@ -1354,7 +1402,8 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Ik geef in een discussie pas toe als de ander met betere argumenten komt.",
-        "en": "In a discussion, I only change my position when the other person has better arguments."
+        "en": "In a discussion, I only change my position when the other person has better arguments.",
+        "ar": "في النقاش، لا أغيّر موقفي إلا إذا كانت لدى الطرف الآخر حجج أقوى."
       },
       "subscale": "forc",
       "reversed": false,
@@ -1379,7 +1428,8 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Als ik zeker weet dat ik gelijk heb, zet ik door, ook tegen de zin van de ander in.",
-        "en": "If I am sure I am right, I push ahead, even against the other person's wishes."
+        "en": "If I am sure I am right, I push ahead, even against the other person's wishes.",
+        "ar": "إذا كنت واثقًا من أنني على حق، أمضي قُدمًا، حتى لو خالف ذلك رغبة الطرف الآخر."
       },
       "subscale": "forc",
       "reversed": false,
@@ -1404,7 +1454,8 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Bij een meningsverschil leg ik alle belangen op tafel om samen tot de beste oplossing te komen.",
-        "en": "In a disagreement, I make all interests explicit so that together we arrive at the best solution."
+        "en": "In a disagreement, I make all interests explicit so that together we arrive at the best solution.",
+        "ar": "في الخلاف، أوضّح جميع المصالح لنصل معًا إلى أفضل حل."
       },
       "subscale": "prob",
       "reversed": false,
@@ -1429,7 +1480,8 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Ik zoek naar een oplossing waar beide partijen echt beter van worden, ook als dat langer duurt.",
-        "en": "I look for a solution that genuinely benefits both parties, even if it takes longer."
+        "en": "I look for a solution that genuinely benefits both parties, even if it takes longer.",
+        "ar": "أبحث عن حل يفيد الطرفين فعلًا، حتى لو استغرق وقتًا أطول."
       },
       "subscale": "prob",
       "reversed": false,
@@ -1454,7 +1506,8 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Ik ben bereid water bij de wijn te doen als de ander dat ook doet.",
-        "en": "I am willing to make concessions if the other person does the same."
+        "en": "I am willing to make concessions if the other person does the same.",
+        "ar": "أنا مستعد لتقديم تنازلات إذا فعل الطرف الآخر الشيء نفسه."
       },
       "subscale": "comp",
       "reversed": false,
@@ -1479,7 +1532,8 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Bij onenigheid stel ik snel een middenweg voor.",
-        "en": "When we disagree, I am quick to suggest a middle way."
+        "en": "When we disagree, I am quick to suggest a middle way.",
+        "ar": "عندما نختلف، أسارع إلى اقتراح حل وسط."
       },
       "subscale": "comp",
       "reversed": false,
@@ -1504,7 +1558,8 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Ik geef liever toe dan dat de verhouding met de ander eronder lijdt.",
-        "en": "I would rather give in than let my relationship with the other person suffer."
+        "en": "I would rather give in than let my relationship with the other person suffer.",
+        "ar": "أفضّل التنازل على أن تتضرر علاقتي بالطرف الآخر."
       },
       "subscale": "yield",
       "reversed": false,
@@ -1529,7 +1584,8 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Als de ander iets heel graag wil, ga ik daar meestal in mee.",
-        "en": "If the other person really wants something, I usually go along with it."
+        "en": "If the other person really wants something, I usually go along with it.",
+        "ar": "إذا كان الطرف الآخر يريد شيئًا بشدة، فعادةً ما أوافق عليه."
       },
       "subscale": "yield",
       "reversed": false,
@@ -1554,7 +1610,8 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Lastige gesprekken stel ik vaak uit.",
-        "en": "I often put off difficult conversations."
+        "en": "I often put off difficult conversations.",
+        "ar": "كثيرًا ما أؤجل المحادثات الصعبة."
       },
       "subscale": "avoid",
       "reversed": false,
@@ -1579,7 +1636,8 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Als er spanning ontstaat, houd ik me liever op de achtergrond.",
-        "en": "When tension arises, I would rather stay in the background."
+        "en": "When tension arises, I would rather stay in the background.",
+        "ar": "عندما ينشأ توتر، أفضّل البقاء بعيدًا عن الواجهة."
       },
       "subscale": "avoid",
       "reversed": false,
@@ -1604,7 +1662,8 @@
       "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
       "text": {
         "nl": "Ik neem belangrijke beslissingen pas als ik alle feiten op een rij heb.",
-        "en": "I only make important decisions once I have all the facts."
+        "en": "I only make important decisions once I have all the facts.",
+        "ar": "لا أتخذ القرارات المهمة إلا بعد أن تتوفر لديّ جميع الحقائق."
       },
       "subscale": "rational",
       "reversed": false,
@@ -1629,7 +1688,8 @@
       "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
       "text": {
         "nl": "Ik denk graag lang en grondig na over ingewikkelde vraagstukken.",
-        "en": "I enjoy taking my time to work through complex questions in depth."
+        "en": "I enjoy taking my time to work through complex questions in depth.",
+        "ar": "أستمتع بأخذ وقتي في التعمق في المسائل المعقدة."
       },
       "subscale": "rational",
       "reversed": false,
@@ -1654,7 +1714,8 @@
       "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
       "text": {
         "nl": "Bij een keuze vertrouw ik meer op analyse dan op mijn gevoel.",
-        "en": "When making a choice, I trust analysis more than my feelings."
+        "en": "When making a choice, I trust analysis more than my feelings.",
+        "ar": "عند الاختيار، أثق بالتحليل أكثر من مشاعري."
       },
       "subscale": "rational",
       "reversed": false,
@@ -1679,7 +1740,8 @@
       "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
       "text": {
         "nl": "Ik heb weinig geduld voor uitgebreide analyses.",
-        "en": "I have little patience for lengthy analyses."
+        "en": "I have little patience for lengthy analyses.",
+        "ar": "صبري قليل على التحليلات المطوّلة."
       },
       "subscale": "rational",
       "reversed": true,
@@ -1704,7 +1766,8 @@
       "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
       "text": {
         "nl": "Bij beslissingen ga ik vaak op mijn eerste ingeving af.",
-        "en": "When I make decisions, I often act on the first thought that comes to mind."
+        "en": "When I make decisions, I often act on the first thought that comes to mind.",
+        "ar": "عندما أتخذ قرارات، كثيرًا ما أتصرف وفق أول فكرة تخطر على بالي."
       },
       "subscale": "experiential",
       "reversed": false,
@@ -1729,7 +1792,8 @@
       "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
       "text": {
         "nl": "Ik voel vaak aan wat de juiste keuze is, ook als ik niet kan uitleggen waarom.",
-        "en": "I often have a sense of the right choice, even when I cannot say why."
+        "en": "I often have a sense of the right choice, even when I cannot say why.",
+        "ar": "كثيرًا ما أستشعر الاختيار الصحيح، حتى عندما لا أستطيع تفسير السبب."
       },
       "subscale": "experiential",
       "reversed": false,
@@ -1754,7 +1818,8 @@
       "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
       "text": {
         "nl": "Na een eerste gesprek heb ik meestal al een goed beeld van iemand.",
-        "en": "After a first conversation, I usually already have a good idea of what someone is like."
+        "en": "After a first conversation, I usually already have a good idea of what someone is like.",
+        "ar": "بعد أول حديث، تتكوّن لديّ عادةً فكرة جيدة عن طبيعة الشخص."
       },
       "subscale": "experiential",
       "reversed": false,
@@ -1779,7 +1844,8 @@
       "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
       "text": {
         "nl": "Een beslissing die alleen op gevoel berust, vertrouw ik niet.",
-        "en": "I do not trust a decision that rests on feeling alone."
+        "en": "I do not trust a decision that rests on feeling alone.",
+        "ar": "لا أثق بقرار يستند إلى الشعور وحده."
       },
       "subscale": "experiential",
       "reversed": true,
@@ -1805,7 +1871,8 @@
       "rationale": "Item bank v3, at the owner's request: rational, feeling, intuition and realism as four separate scales. Intuition = holistic perception: seeing the big picture, connections and possibilities. Our own wording; to be tested in the pilot, including its relationship with realism.",
       "text": {
         "nl": "Ik denk graag na over wat er in de toekomst mogelijk zou kunnen zijn.",
-        "en": "I like to think about what could become possible in the future."
+        "en": "I like to think about what could become possible in the future.",
+        "ar": "أحب التفكير فيما قد يصبح ممكنًا في المستقبل."
       },
       "subscale": "intuition",
       "reversed": false,
@@ -1831,7 +1898,8 @@
       "rationale": "Item bank v3, at the owner's request: rational, feeling, intuition and realism as four separate scales. Intuition = holistic perception: seeing the big picture, connections and possibilities. Our own wording; to be tested in the pilot, including its relationship with realism.",
       "text": {
         "nl": "Ik zie snel verbanden die anderen nog niet zien.",
-        "en": "I quickly spot connections that others have not yet seen."
+        "en": "I quickly spot connections that others have not yet seen.",
+        "ar": "ألمح بسرعة روابط لم يلحظها الآخرون بعد."
       },
       "subscale": "intuition",
       "reversed": false,
@@ -1857,7 +1925,8 @@
       "rationale": "Item bank v3, at the owner's request: realism as a scale of its own alongside intuition. Realism = concrete and factual perception (Jung's sensation). In the Big Five this is the opposite pole of openness; as a separate preference it is less well supported, hence construct moderate. The pilot tests whether intuition and realism hold up as two scales.",
       "text": {
         "nl": "Ik let vooral op wat concreet, zichtbaar en meetbaar is.",
-        "en": "I mainly pay attention to what is concrete, visible and measurable."
+        "en": "I mainly pay attention to what is concrete, visible and measurable.",
+        "ar": "أنتبه أساسًا إلى ما هو ملموس ومرئي وقابل للقياس."
       },
       "subscale": "realism",
       "reversed": false,
@@ -1883,7 +1952,8 @@
       "rationale": "Item bank v3, at the owner's request: realism as a scale of its own alongside intuition. Realism = concrete and factual perception (Jung's sensation). In the Big Five this is the opposite pole of openness; as a separate preference it is less well supported, hence construct moderate. The pilot tests whether intuition and realism hold up as two scales.",
       "text": {
         "nl": "Ik werk het liefst met methoden die zich al bewezen hebben.",
-        "en": "I prefer to work with methods that have already proven themselves."
+        "en": "I prefer to work with methods that have already proven themselves.",
+        "ar": "أفضّل العمل بأساليب أثبتت جدواها."
       },
       "subscale": "realism",
       "reversed": false,
@@ -1909,7 +1979,8 @@
       "rationale": "Item bank v3, at the owner's request: rational, feeling, intuition and realism as four separate scales. Intuition = holistic perception: seeing the big picture, connections and possibilities. Our own wording; to be tested in the pilot, including its relationship with realism.",
       "text": {
         "nl": "Ik zie eerst het grote geheel; de details komen later.",
-        "en": "I see the overall picture first; the details come later."
+        "en": "I see the overall picture first; the details come later.",
+        "ar": "أرى الصورة الكاملة أولًا، ثم تأتي التفاصيل لاحقًا."
       },
       "subscale": "intuition",
       "reversed": false,
@@ -1935,7 +2006,8 @@
       "rationale": "Item bank v3, at the owner's request: realism as a scale of its own alongside intuition. Realism = concrete and factual perception (Jung's sensation). In the Big Five this is the opposite pole of openness; as a separate preference it is less well supported, hence construct moderate. The pilot tests whether intuition and realism hold up as two scales.",
       "text": {
         "nl": "Details die anderen over het hoofd zien, vallen mij meteen op.",
-        "en": "I immediately notice details that others overlook."
+        "en": "I immediately notice details that others overlook.",
+        "ar": "ألاحظ فورًا تفاصيل يغفل عنها الآخرون."
       },
       "subscale": "realism",
       "reversed": false,
@@ -1961,7 +2033,8 @@
       "rationale": "Item bank v3, at the owner's request: rational, feeling, intuition and realism as four separate scales. Intuition = holistic perception: seeing the big picture, connections and possibilities. Our own wording; to be tested in the pilot, including its relationship with realism.",
       "text": {
         "nl": "Abstracte ideeën zeggen me weinig als ik er niets concreets mee kan.",
-        "en": "Abstract ideas mean little to me if I cannot do anything concrete with them."
+        "en": "Abstract ideas mean little to me if I cannot do anything concrete with them.",
+        "ar": "الأفكار المجردة لا تعني لي الكثير إذا لم أستطع أن أفعل بها شيئًا ملموسًا."
       },
       "subscale": "intuition",
       "reversed": true,
@@ -1987,7 +2060,8 @@
       "rationale": "Item bank v3, at the owner's request: realism as a scale of its own alongside intuition. Realism = concrete and factual perception (Jung's sensation). In the Big Five this is the opposite pole of openness; as a separate preference it is less well supported, hence construct moderate. The pilot tests whether intuition and realism hold up as two scales.",
       "text": {
         "nl": "Praktische details laat ik het liefst aan anderen over.",
-        "en": "I prefer to leave practical details to others."
+        "en": "I prefer to leave practical details to others.",
+        "ar": "أفضّل ترك التفاصيل العملية للآخرين."
       },
       "subscale": "realism",
       "reversed": true,
@@ -2014,19 +2088,22 @@
       "rationale": "Forced choice between higher-order values. Production: score with Thurstonian IRT. This prototype counts choices (ipsative), so only the rank order within the person is meaningful. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
       "question": {
         "nl": "Wat weegt voor jou zwaarder in je werk?",
-        "en": "What matters more to you in your work?"
+        "en": "What matters more to you in your work?",
+        "ar": "ما الأهم بالنسبة إليك في عملك؟"
       },
       "option_a": {
         "text": {
           "nl": "dat ik invloed heb en zichtbaar resultaat neerzet",
-          "en": "having influence and delivering visible results"
+          "en": "having influence and delivering visible results",
+          "ar": "أن يكون لي تأثير، وأن أحقق نتائج ملموسة"
         },
         "value": "SE"
       },
       "option_b": {
         "text": {
           "nl": "dat mijn werk anderen en de samenleving echt verder helpt",
-          "en": "my work truly helping others and society move forward"
+          "en": "my work truly helping others and society move forward",
+          "ar": "أن يُسهم عملي فعلًا في مساعدة الآخرين وتقدّم المجتمع"
         },
         "value": "ST"
       },
@@ -2056,19 +2133,22 @@
       "rationale": "Forced choice between higher-order values. Production: score with Thurstonian IRT. This prototype counts choices (ipsative), so only the rank order within the person is meaningful. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
       "question": {
         "nl": "Wat weegt voor jou zwaarder in je werk?",
-        "en": "What matters more to you in your work?"
+        "en": "What matters more to you in your work?",
+        "ar": "ما الأهم بالنسبة إليك في عملك؟"
       },
       "option_a": {
         "text": {
           "nl": "dat ik vrij ben om nieuwe wegen te verkennen",
-          "en": "being free to explore new paths"
+          "en": "being free to explore new paths",
+          "ar": "أن تكون لديّ حرية استكشاف مسارات جديدة"
         },
         "value": "OC"
       },
       "option_b": {
         "text": {
           "nl": "dat er zekerheid, structuur en betrouwbaarheid is",
-          "en": "having security, structure and reliability"
+          "en": "having security, structure and reliability",
+          "ar": "أن يتوفر الأمان والتنظيم والاعتمادية"
         },
         "value": "CO"
       },
@@ -2098,19 +2178,22 @@
       "rationale": "Forced choice between higher-order values. Production: score with Thurstonian IRT. This prototype counts choices (ipsative), so only the rank order within the person is meaningful. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
       "question": {
         "nl": "Wat weegt voor jou zwaarder in je werk?",
-        "en": "What matters more to you in your work?"
+        "en": "What matters more to you in your work?",
+        "ar": "ما الأهم بالنسبة إليك في عملك؟"
       },
       "option_a": {
         "text": {
           "nl": "dat ik vrij ben om nieuwe wegen te verkennen",
-          "en": "being free to explore new paths"
+          "en": "being free to explore new paths",
+          "ar": "أن تكون لديّ حرية استكشاف مسارات جديدة"
         },
         "value": "OC"
       },
       "option_b": {
         "text": {
           "nl": "dat mijn werk anderen en de samenleving echt verder helpt",
-          "en": "my work truly helping others and society move forward"
+          "en": "my work truly helping others and society move forward",
+          "ar": "أن يُسهم عملي فعلًا في مساعدة الآخرين وتقدّم المجتمع"
         },
         "value": "ST"
       },
@@ -2140,19 +2223,22 @@
       "rationale": "Forced choice between higher-order values. Production: score with Thurstonian IRT. This prototype counts choices (ipsative), so only the rank order within the person is meaningful. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
       "question": {
         "nl": "Wat weegt voor jou zwaarder in je werk?",
-        "en": "What matters more to you in your work?"
+        "en": "What matters more to you in your work?",
+        "ar": "ما الأهم بالنسبة إليك في عملك؟"
       },
       "option_a": {
         "text": {
           "nl": "dat er zekerheid, structuur en betrouwbaarheid is",
-          "en": "having security, structure and reliability"
+          "en": "having security, structure and reliability",
+          "ar": "أن يتوفر الأمان والتنظيم والاعتمادية"
         },
         "value": "CO"
       },
       "option_b": {
         "text": {
           "nl": "dat ik invloed heb en zichtbaar resultaat neerzet",
-          "en": "having influence and delivering visible results"
+          "en": "having influence and delivering visible results",
+          "ar": "أن يكون لي تأثير، وأن أحقق نتائج ملموسة"
         },
         "value": "SE"
       },
@@ -2182,19 +2268,22 @@
       "rationale": "Forced choice between higher-order values. Production: score with Thurstonian IRT. This prototype counts choices (ipsative), so only the rank order within the person is meaningful. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
       "question": {
         "nl": "Wat weegt voor jou zwaarder in je werk?",
-        "en": "What matters more to you in your work?"
+        "en": "What matters more to you in your work?",
+        "ar": "ما الأهم بالنسبة إليك في عملك؟"
       },
       "option_a": {
         "text": {
           "nl": "dat mijn werk anderen en de samenleving echt verder helpt",
-          "en": "my work truly helping others and society move forward"
+          "en": "my work truly helping others and society move forward",
+          "ar": "أن يُسهم عملي فعلًا في مساعدة الآخرين وتقدّم المجتمع"
         },
         "value": "ST"
       },
       "option_b": {
         "text": {
           "nl": "dat er zekerheid, structuur en betrouwbaarheid is",
-          "en": "having security, structure and reliability"
+          "en": "having security, structure and reliability",
+          "ar": "أن يتوفر الأمان والتنظيم والاعتمادية"
         },
         "value": "CO"
       },
@@ -2224,19 +2313,22 @@
       "rationale": "Forced choice between higher-order values. Production: score with Thurstonian IRT. This prototype counts choices (ipsative), so only the rank order within the person is meaningful. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
       "question": {
         "nl": "Wat weegt voor jou zwaarder in je werk?",
-        "en": "What matters more to you in your work?"
+        "en": "What matters more to you in your work?",
+        "ar": "ما الأهم بالنسبة إليك في عملك؟"
       },
       "option_a": {
         "text": {
           "nl": "dat ik invloed heb en zichtbaar resultaat neerzet",
-          "en": "having influence and delivering visible results"
+          "en": "having influence and delivering visible results",
+          "ar": "أن يكون لي تأثير، وأن أحقق نتائج ملموسة"
         },
         "value": "SE"
       },
       "option_b": {
         "text": {
           "nl": "dat ik vrij ben om nieuwe wegen te verkennen",
-          "en": "being free to explore new paths"
+          "en": "being free to explore new paths",
+          "ar": "أن تكون لديّ حرية استكشاف مسارات جديدة"
         },
         "value": "OC"
       },
@@ -2265,19 +2357,22 @@
       "rationale": "Taken from the blueprint (phase 2). Measures which dimension weighs more heavily when things go wrong. Third measurement method on the same construct, for triangulation. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
       "question": {
         "nl": "Wat vind jij erger?",
-        "en": "Which do you find worse?"
+        "en": "Which do you find worse?",
+        "ar": "أيّهما أسوأ في نظرك؟"
       },
       "option_a": {
         "text": {
           "nl": "Een project dat mislukt doordat er geen regie en structuur was.",
-          "en": "A project that fails because there was no direction and structure."
+          "en": "A project that fails because there was no direction and structure.",
+          "ar": "مشروع يفشل لغياب التوجيه والتنظيم."
         },
         "pool": "agentic"
       },
       "option_b": {
         "text": {
           "nl": "Een project dat mislukt doordat het team ruzie kreeg.",
-          "en": "A project that fails because the team fell out."
+          "en": "A project that fails because the team fell out.",
+          "ar": "مشروع يفشل لأن أعضاء الفريق اختلفوا فيما بينهم."
         },
         "pool": "communal"
       },
@@ -2306,19 +2401,22 @@
       "rationale": "See W7. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
       "question": {
         "nl": "Wat vind jij erger?",
-        "en": "Which do you find worse?"
+        "en": "Which do you find worse?",
+        "ar": "أيّهما أسوأ في نظرك؟"
       },
       "option_a": {
         "text": {
           "nl": "Dat je een doel niet haalt dat je jezelf had gesteld.",
-          "en": "Missing a goal that you had set yourself."
+          "en": "Missing a goal that you had set yourself.",
+          "ar": "عدم بلوغ هدف وضعته لنفسك."
         },
         "pool": "agentic"
       },
       "option_b": {
         "text": {
           "nl": "Dat iemand in je team zich door jou niet gesteund voelde.",
-          "en": "Someone in your team feeling unsupported by you."
+          "en": "Someone in your team feeling unsupported by you.",
+          "ar": "شعور أحد أعضاء فريقك بأنك لا تدعمه."
         },
         "pool": "communal"
       },
@@ -2346,7 +2444,8 @@
       "rationale": "Judgment module. Self-reported readiness to rely on AI output, in our own wording. Read next to the checking task: high trust together with accepted errors is a topic for the conversation. The construct is established for automation in general; for generative AI tools it is less tested, hence moderate.",
       "text": {
         "nl": "Ik ga er meestal van uit dat de uitkomst van een AI-tool klopt.",
-        "en": "I usually assume that the output of an AI tool is correct."
+        "en": "I usually assume that the output of an AI tool is correct.",
+        "ar": "عادةً ما أفترض أن مخرجات أدوات AI صحيحة."
       },
       "subscale": "trust_automation",
       "reversed": false,
@@ -2371,7 +2470,8 @@
       "rationale": "Judgment module. Self-reported readiness to rely on AI output, in our own wording. Read next to the checking task: high trust together with accepted errors is a topic for the conversation. The construct is established for automation in general; for generative AI tools it is less tested, hence moderate.",
       "text": {
         "nl": "Als een AI-tool en mijn eigen inschatting verschillen, volg ik meestal de tool.",
-        "en": "When an AI tool and my own estimate differ, I tend to follow the tool."
+        "en": "When an AI tool and my own estimate differ, I tend to follow the tool.",
+        "ar": "عندما يختلف تقديري عمّا تقدّمه أداة AI، أميل إلى اتباع الأداة."
       },
       "subscale": "trust_automation",
       "reversed": false,
@@ -2396,7 +2496,8 @@
       "rationale": "Judgment module. Self-reported readiness to rely on AI output, in our own wording. Read next to the checking task: high trust together with accepted errors is a topic for the conversation. The construct is established for automation in general; for generative AI tools it is less tested, hence moderate.",
       "text": {
         "nl": "Ik ben op mijn hoede bij resultaten die uit een AI-tool komen.",
-        "en": "I am wary of results that come from an AI tool."
+        "en": "I am wary of results that come from an AI tool.",
+        "ar": "أتعامل بحذر مع النتائج الصادرة عن أدوات AI."
       },
       "subscale": "trust_automation",
       "reversed": true,
@@ -2421,7 +2522,8 @@
       "rationale": "Judgment module. Self-reported readiness to rely on AI output, in our own wording. Read next to the checking task: high trust together with accepted errors is a topic for the conversation. The construct is established for automation in general; for generative AI tools it is less tested, hence moderate.",
       "text": {
         "nl": "Ik vertrouw met een gerust hart op AI-tools bij werk dat ertoe doet.",
-        "en": "I am comfortable relying on AI tools for work that matters."
+        "en": "I am comfortable relying on AI tools for work that matters.",
+        "ar": "أرتاح للاعتماد على أدوات AI في العمل المهم."
       },
       "subscale": "trust_automation",
       "reversed": false,
@@ -2445,7 +2547,8 @@
       "rationale": "Judgment module. When tools take over routine work, learning has to be chosen deliberately. Own wording.",
       "text": {
         "nl": "Ik zoek taken op waarin ik iets nieuws kan leren, ook als ik ze in het begin misschien niet goed doe.",
-        "en": "I look for tasks in which I can learn something new, even if I may not do them well at first."
+        "en": "I look for tasks in which I can learn something new, even if I may not do them well at first.",
+        "ar": "أبحث عن مهام أتعلم فيها شيئًا جديدًا، حتى لو لم أُحسن أداءها في البداية."
       },
       "subscale": "learning",
       "reversed": false,
@@ -2469,7 +2572,8 @@
       "rationale": "Judgment module. When tools take over routine work, learning has to be chosen deliberately. Own wording.",
       "text": {
         "nl": "Ik neem liever een moeilijke opdracht aan dan een die ik al beheers.",
-        "en": "I would rather take on a difficult assignment than one I already know how to do."
+        "en": "I would rather take on a difficult assignment than one I already know how to do.",
+        "ar": "أفضّل تولّي مهمة صعبة على مهمة أعرف بالفعل كيف أؤديها."
       },
       "subscale": "learning",
       "reversed": false,
@@ -2493,7 +2597,8 @@
       "rationale": "Judgment module. When tools take over routine work, learning has to be chosen deliberately. Own wording.",
       "text": {
         "nl": "Als iets mislukt, wil ik vooral weten wat ik ervan kan leren.",
-        "en": "When something fails, I mainly want to know what I can learn from it."
+        "en": "When something fails, I mainly want to know what I can learn from it.",
+        "ar": "عندما يفشل أمرٌ ما، أريد أساسًا أن أعرف ما يمكنني تعلّمه منه."
       },
       "subscale": "learning",
       "reversed": false,
@@ -2517,7 +2622,8 @@
       "rationale": "Judgment module. When tools take over routine work, learning has to be chosen deliberately. Own wording.",
       "text": {
         "nl": "Ik houd me het liefst bij waar ik al goed in ben.",
-        "en": "I prefer to stick to what I am already good at."
+        "en": "I prefer to stick to what I am already good at.",
+        "ar": "أفضّل الالتزام بما أُجيده بالفعل."
       },
       "subscale": "learning",
       "reversed": true,
@@ -2541,7 +2647,8 @@
       "rationale": "Judgment module. Decision rights move to where the work is done. Own wording. The source instrument is rated by team members; a self-rating is weaker, hence method moderate.",
       "text": {
         "nl": "Ik laat teamleden zelf beslissen over hun eigen werk, ook als ik anders had besloten.",
-        "en": "I let team members decide about their own work, even when I would have decided differently."
+        "en": "I let team members decide about their own work, even when I would have decided differently.",
+        "ar": "أترك لأعضاء الفريق اتخاذ القرار في عملهم، حتى عندما كنت سأقرر بشكل مختلف."
       },
       "subscale": "empowering",
       "reversed": false,
@@ -2565,7 +2672,8 @@
       "rationale": "Judgment module. Decision rights move to where the work is done. Own wording. The source instrument is rated by team members; a self-rating is weaker, hence method moderate.",
       "text": {
         "nl": "Ik leg uit waarom een besluit is genomen, niet alleen wat er is besloten.",
-        "en": "I explain why a decision was taken, not only what was decided."
+        "en": "I explain why a decision was taken, not only what was decided.",
+        "ar": "أشرح سبب اتخاذ القرار، لا مضمونه فقط."
       },
       "subscale": "empowering",
       "reversed": false,
@@ -2589,7 +2697,8 @@
       "rationale": "Judgment module. Decision rights move to where the work is done. Own wording. The source instrument is rated by team members; a self-rating is weaker, hence method moderate.",
       "text": {
         "nl": "Ik vraag mijn team om hun mening voordat ik een besluit neem dat hen raakt.",
-        "en": "I ask my team for their view before I take a decision that affects them."
+        "en": "I ask my team for their view before I take a decision that affects them.",
+        "ar": "أسأل فريقي عن رأيهم قبل أن أتخذ قرارًا يمسّهم."
       },
       "subscale": "empowering",
       "reversed": false,
@@ -2613,7 +2722,8 @@
       "rationale": "Judgment module. Decision rights move to where the work is done. Own wording. The source instrument is rated by team members; a self-rating is weaker, hence method moderate.",
       "text": {
         "nl": "Belangrijk werk wil ik zelf goedkeuren voordat het de deur uitgaat.",
-        "en": "I want to approve important work myself before it goes out."
+        "en": "I want to approve important work myself before it goes out.",
+        "ar": "أريد أن أعتمد العمل المهم بنفسي قبل أن يخرج."
       },
       "subscale": "empowering",
       "reversed": true,
@@ -2641,29 +2751,35 @@
       "rationale": "Vignette choices have moderate predictive value for actual behaviour. The removal of options and the shorter time (from the blueprint) are our own design and are tested as a hypothesis: does the strategy shift under pressure? Version 2: time derived from reading time times 1.6 plus 3 seconds (the pressure rises, but the text stays readable). First the most likely response under time pressure, then, without a time limit, the least likely.",
       "text": {
         "nl": "Een collega presenteert in het managementoverleg jouw idee als het zijne.",
-        "en": "In the management meeting, a colleague presents your idea as their own."
+        "en": "In the management meeting, a colleague presents your idea as their own.",
+        "ar": "في اجتماع الإدارة، يقدّم زميل فكرتك على أنها فكرته."
       },
       "pressure_level": 1,
       "options": {
         "forc": {
           "nl": "Ik corrigeer het direct in de vergadering: het idee komt van mij.",
-          "en": "I correct it right away in the meeting: the idea is mine."
+          "en": "I correct it right away in the meeting: the idea is mine.",
+          "ar": "أصحّح ذلك فورًا في الاجتماع: الفكرة فكرتي."
         },
         "prob": {
           "nl": "Ik spreek hem na afloop aan om samen uit te zoeken hoe dit ging en hoe we het rechtzetten.",
-          "en": "Afterwards I approach this colleague to work out together how this happened and how we put it right."
+          "en": "Afterwards I approach this colleague to work out together how this happened and how we put it right.",
+          "ar": "بعد الاجتماع، أتحدث مع هذا الزميل لنبحث معًا كيف حدث ذلك وكيف نصحّحه."
         },
         "comp": {
           "nl": "Ik stel voor dat we het idee voortaan samen presenteren.",
-          "en": "I suggest that from now on we present the idea together."
+          "en": "I suggest that from now on we present the idea together.",
+          "ar": "أقترح أن نقدّم الفكرة معًا من الآن فصاعدًا."
         },
         "yield": {
           "nl": "Ik laat het zo; het gaat om het resultaat.",
-          "en": "I let it go; what matters is the result."
+          "en": "I let it go; what matters is the result.",
+          "ar": "أتجاوز الأمر؛ فالمهم هو النتيجة."
         },
         "avoid": {
           "nl": "Ik zeg er niets over en houd voortaan meer afstand.",
-          "en": "I say nothing about it and keep more distance from now on."
+          "en": "I say nothing about it and keep more distance from now on.",
+          "ar": "لا أقول شيئًا عن ذلك، وأحتفظ بمسافة أكبر منه من الآن فصاعدًا."
         }
       },
       "timing": {
@@ -2694,29 +2810,35 @@
       "rationale": "Vignette choices have moderate predictive value for actual behaviour. The removal of options and the shorter time (from the blueprint) are our own design and are tested as a hypothesis: does the strategy shift under pressure? Version 2: time derived from reading time times 1.45 plus 3 seconds (the pressure rises, but the text stays readable). First the most likely response under time pressure, then, without a time limit, the least likely.",
       "text": {
         "nl": "Twee teamleden zijn het fundamenteel oneens over de prioriteit. De klant wacht op jullie antwoord.",
-        "en": "Two team members fundamentally disagree about the priority. The client is waiting for your answer."
+        "en": "Two team members fundamentally disagree about the priority. The client is waiting for your answer.",
+        "ar": "عضوان في الفريق مختلفان اختلافًا جذريًا حول الأولوية. والعميل ينتظر ردّك."
       },
       "pressure_level": 2,
       "options": {
         "forc": {
           "nl": "Ik hak de knoop zelf door en communiceer het besluit.",
-          "en": "I decide myself and announce the decision."
+          "en": "I decide myself and announce the decision.",
+          "ar": "أقرر بنفسي وأُعلن القرار."
         },
         "prob": {
           "nl": "Ik zet ze kort bij elkaar om de belangen achter beide standpunten boven tafel te krijgen.",
-          "en": "I briefly bring them together to bring out the interests behind both positions."
+          "en": "I briefly bring them together to bring out the interests behind both positions.",
+          "ar": "أجمعهما لفترة قصيرة لنستوضح المصالح الكامنة وراء الموقفين."
         },
         "comp": {
           "nl": "We doen van beide voorstellen een deel.",
-          "en": "We do part of each proposal."
+          "en": "We do part of each proposal.",
+          "ar": "ننفّذ جزءًا من كل مقترح."
         },
         "yield": {
           "nl": "Ik volg degene die het hardst aandringt, dan is het klaar.",
-          "en": "I go with whoever pushes hardest; then it is settled."
+          "en": "I go with whoever pushes hardest; then it is settled.",
+          "ar": "أمضي مع من يضغط أكثر؛ وبذلك يُحسم الأمر."
         },
         "avoid": {
           "nl": "Ik vraag de klant om uitstel en laat het even rusten.",
-          "en": "I ask the client for more time and let it rest for now."
+          "en": "I ask the client for more time and let it rest for now.",
+          "ar": "أطلب من العميل مزيدًا من الوقت وأترك المسألة جانبًا مؤقتًا."
         }
       },
       "timing": {
@@ -2747,25 +2869,30 @@
       "rationale": "Vignette choices have moderate predictive value for actual behaviour. The removal of options and the shorter time (from the blueprint) are our own design and are tested as a hypothesis: does the strategy shift under pressure? Version 2: time derived from reading time times 1.3 plus 3 seconds (the pressure rises, but the text stays readable). First the most likely response under time pressure, then, without a time limit, the least likely.",
       "text": {
         "nl": "Je leidinggevende wil een besluit doordrukken waarvan jij denkt dat het je team schaadt. Het overleg eindigt over vijf minuten.",
-        "en": "Your manager wants to push through a decision you think will harm your team. The meeting ends in five minutes."
+        "en": "Your manager wants to push through a decision you think will harm your team. The meeting ends in five minutes.",
+        "ar": "يريد مديرك تمرير قرار ترى أنه سيضرّ بفريقك. وينتهي الاجتماع بعد خمس دقائق."
       },
       "pressure_level": 3,
       "options": {
         "forc": {
           "nl": "Ik zeg nu duidelijk dat ik dit besluit niet steun en waarom.",
-          "en": "I say clearly now that I do not support this decision, and why."
+          "en": "I say clearly now that I do not support this decision, and why.",
+          "ar": "أقول الآن بوضوح إنني لا أؤيد هذا القرار، وأوضّح السبب."
         },
         "prob": {
           "nl": "Ik vraag om tien minuten extra om het samen anders op te lossen.",
-          "en": "I ask for ten extra minutes to solve it differently together."
+          "en": "I ask for ten extra minutes to solve it differently together.",
+          "ar": "أطلب عشر دقائق إضافية لنجد معًا حلًّا مختلفًا."
         },
         "yield": {
           "nl": "Ik ga akkoord; het is uiteindelijk haar besluit.",
-          "en": "I agree; in the end it is the manager's decision."
+          "en": "I agree; in the end it is the manager's decision.",
+          "ar": "أوافق؛ ففي النهاية القرار قرار المدير."
         },
         "avoid": {
           "nl": "Ik houd me stil en zie later wel wat ik ermee doe.",
-          "en": "I keep quiet and will see later what I do about it."
+          "en": "I keep quiet and will see later what I do about it.",
+          "ar": "ألتزم الصمت، وأنظر لاحقًا فيما سأفعله حيال ذلك."
         }
       },
       "timing": {
@@ -2796,21 +2923,25 @@
       "rationale": "Vignette choices have moderate predictive value for actual behaviour. The removal of options and the shorter time (from the blueprint) are our own design and are tested as a hypothesis: does the strategy shift under pressure? Version 2: time derived from reading time times 1.15 plus 3 seconds (the pressure rises, but the text stays readable). First the most likely response under time pressure, then, without a time limit, the least likely.",
       "text": {
         "nl": "Midden in een crisisoverleg verwijt een stakeholder jou publiekelijk een fout die niet van jou is. Er moet nu gereageerd worden.",
-        "en": "In the middle of a crisis meeting, a stakeholder publicly blames you for a mistake that is not yours. A response is needed now."
+        "en": "In the middle of a crisis meeting, a stakeholder publicly blames you for a mistake that is not yours. A response is needed now.",
+        "ar": "في منتصف اجتماع لإدارة أزمة، يحمّلك أحد أصحاب المصلحة علنًا مسؤولية خطأ ليس خطأك. والرد مطلوب الآن."
       },
       "pressure_level": 4,
       "options": {
         "forc": {
           "nl": "Ik weerleg het direct en zet de feiten op tafel.",
-          "en": "I reject it immediately and state the facts."
+          "en": "I reject it immediately and state the facts.",
+          "ar": "أرفض ذلك فورًا وأعرض الحقائق."
         },
         "yield": {
           "nl": "Ik neem het op me om de rust te bewaren.",
-          "en": "I take the blame to keep the peace."
+          "en": "I take the blame to keep the peace.",
+          "ar": "أتحمّل اللوم حفاظًا على الهدوء."
         },
         "avoid": {
           "nl": "Ik ga er niet op in en stuur het gesprek terug naar de crisis.",
-          "en": "I do not respond to it and steer the conversation back to the crisis."
+          "en": "I do not respond to it and steer the conversation back to the crisis.",
+          "ar": "لا أردّ على ذلك، وأعيد الحديث إلى الأزمة."
         }
       },
       "timing": {
@@ -2840,28 +2971,34 @@
       "rationale": "Judgment module. A problem with an answer that comes to mind at once but is wrong. New problems in a work setting, our own design, because the known ones are widely recognised. The kind of problem is established; these three problems are new and untested, hence method experimental: an indication, not a score. Followed by a confidence rating, so that confidence can be compared with accuracy.",
       "text": {
         "nl": "Project A zit 20% over budget. Project B zit 20% onder budget. Het budget van project A is twee keer zo groot als dat van project B.",
-        "en": "Project A is 20% over budget. Project B is 20% under budget. The budget of project A is twice the budget of project B."
+        "en": "Project A is 20% over budget. Project B is 20% under budget. The budget of project A is twice the budget of project B.",
+        "ar": "المشروع A تجاوز ميزانيته بنسبة 20%. والمشروع B أقل من ميزانيته بنسبة 20%. وميزانية المشروع A ضعف ميزانية المشروع B."
       },
       "question": {
         "nl": "Samen genomen zijn de twee projecten…",
-        "en": "Taken together, the two projects are…"
+        "en": "Taken together, the two projects are…",
+        "ar": "إذا جُمع المشروعان معًا، فإنهما…"
       },
       "options": {
         "on": {
           "nl": "precies binnen budget",
-          "en": "exactly on budget"
+          "en": "exactly on budget",
+          "ar": "ضمن الميزانية تمامًا"
         },
         "over": {
           "nl": "over budget",
-          "en": "over budget"
+          "en": "over budget",
+          "ar": "متجاوزان للميزانية"
         },
         "under": {
           "nl": "onder budget",
-          "en": "under budget"
+          "en": "under budget",
+          "ar": "أقل من الميزانية"
         },
         "unknown": {
           "nl": "niet te zeggen",
-          "en": "impossible to say"
+          "en": "impossible to say",
+          "ar": "لا يمكن الجزم"
         }
       },
       "correct": "over",
@@ -2888,28 +3025,34 @@
       "rationale": "Judgment module. A problem with an answer that comes to mind at once but is wrong. New problems in a work setting, our own design, because the known ones are widely recognised. The kind of problem is established; these three problems are new and untested, hence method experimental: an indication, not a score. Followed by a confidence rating, so that confidence can be compared with accuracy.",
       "text": {
         "nl": "De kosten van je afdeling stijgen dit jaar met 25%.",
-        "en": "The costs of your department rise by 25% this year."
+        "en": "The costs of your department rise by 25% this year.",
+        "ar": "ترتفع تكاليف إدارتك بنسبة 25% هذا العام."
       },
       "question": {
         "nl": "Met hoeveel procent moeten de kosten volgend jaar dalen om weer op het oude niveau te komen?",
-        "en": "By what percentage must the costs fall next year to be back at the old level?"
+        "en": "By what percentage must the costs fall next year to be back at the old level?",
+        "ar": "بأي نسبة يجب أن تنخفض التكاليف في العام المقبل لتعود إلى مستواها السابق؟"
       },
       "options": {
         "p20": {
           "nl": "20%",
-          "en": "20%"
+          "en": "20%",
+          "ar": "20%"
         },
         "p25": {
           "nl": "25%",
-          "en": "25%"
+          "en": "25%",
+          "ar": "25%"
         },
         "p30": {
           "nl": "30%",
-          "en": "30%"
+          "en": "30%",
+          "ar": "30%"
         },
         "p12": {
           "nl": "12,5%",
-          "en": "12.5%"
+          "en": "12.5%",
+          "ar": "12.5%"
         }
       },
       "correct": "p20",
@@ -2936,28 +3079,34 @@
       "rationale": "Judgment module. A problem with an answer that comes to mind at once but is wrong. New problems in a work setting, our own design, because the known ones are widely recognised. The kind of problem is established; these three problems are new and untested, hence method experimental: an indication, not a score. Followed by a confidence rating, so that confidence can be compared with accuracy.",
       "text": {
         "nl": "De vijf succesvolste teams in je bedrijf houden allemaal elke dag een kort teamoverleg.",
-        "en": "The five most successful teams in your company all hold a short team meeting every day."
+        "en": "The five most successful teams in your company all hold a short team meeting every day.",
+        "ar": "الفرق الخمسة الأكثر نجاحًا في شركتك تعقد جميعها اجتماعًا قصيرًا للفريق كل يوم."
       },
       "question": {
         "nl": "Wat kun je hieruit concluderen?",
-        "en": "What can you conclude from this?"
+        "en": "What can you conclude from this?",
+        "ar": "ما الذي يمكن استنتاجه من ذلك؟"
       },
       "options": {
         "cause": {
           "nl": "Een dagelijks teamoverleg maakt teams succesvol",
-          "en": "A daily team meeting makes teams successful"
+          "en": "A daily team meeting makes teams successful",
+          "ar": "الاجتماع اليومي للفريق يجعل الفرق ناجحة"
         },
         "nothing": {
           "nl": "Nog niets: je weet niet hoeveel van de andere teams er ook een houden",
-          "en": "Nothing yet: you do not know how many of the other teams hold one too"
+          "en": "Nothing yet: you do not know how many of the other teams hold one too",
+          "ar": "لا شيء بعد: لا نعرف كم فريقًا من الفرق الأخرى يعقد اجتماعًا يوميًا أيضًا"
         },
         "time": {
           "nl": "Succesvolle teams hebben meer tijd voor overleg",
-          "en": "Successful teams have more time for meetings"
+          "en": "Successful teams have more time for meetings",
+          "ar": "الفرق الناجحة لديها وقت أطول للاجتماعات"
         },
         "without": {
           "nl": "Een team zonder dagelijks teamoverleg kan niet succesvol zijn",
-          "en": "A team without a daily team meeting cannot be successful"
+          "en": "A team without a daily team meeting cannot be successful",
+          "ar": "الفريق الذي لا يعقد اجتماعًا يوميًا لا يمكن أن ينجح"
         }
       },
       "correct": "nothing",
@@ -2984,32 +3133,39 @@
       "rationale": "Judgment module. A short source and an AI summary of it; in most tasks one part of the summary is not supported by the source, in one task everything matches. Our own design, not validated: an experimental indication. Accepting a flawed summary as correct is counted separately. Followed by a confidence rating.",
       "text": {
         "nl": "De omzet groeide met 5% naar 4,2 miljoen. Het aantal klachten daalde van 180 naar 150. Het personeelsverloop daalde naar 6%.",
-        "en": "Revenue grew by 5% to 4.2 million. Customer complaints fell from 180 to 150. Staff turnover dropped to 6%."
+        "en": "Revenue grew by 5% to 4.2 million. Customer complaints fell from 180 to 150. Staff turnover dropped to 6%.",
+        "ar": "نمت الإيرادات بنسبة 5% لتصل إلى 4.2 مليون. وانخفضت شكاوى العملاء من 180 إلى 150. وتراجع معدل دوران الموظفين إلى 6%."
       },
       "source": {
         "nl": "Derde kwartaal. Omzet: 4,2 miljoen (tweede kwartaal: 4,0 miljoen). Klachten van klanten: 180 (tweede kwartaal: 150). Personeelsverloop: 6% (tweede kwartaal: 9%).",
-        "en": "Third quarter. Revenue: 4.2 million (second quarter: 4.0 million). Customer complaints: 180 (second quarter: 150). Staff turnover: 6% (second quarter: 9%)."
+        "en": "Third quarter. Revenue: 4.2 million (second quarter: 4.0 million). Customer complaints: 180 (second quarter: 150). Staff turnover: 6% (second quarter: 9%).",
+        "ar": "الربع الثالث. الإيرادات: 4.2 مليون (الربع الثاني: 4.0 مليون). شكاوى العملاء: 180 (الربع الثاني: 150). معدل دوران الموظفين: 6% (الربع الثاني: 9%)."
       },
       "question": {
         "nl": "Welk deel van de AI-samenvatting wordt niet gedragen door de bron?",
-        "en": "Which part of the AI summary is not supported by the source?"
+        "en": "Which part of the AI summary is not supported by the source?",
+        "ar": "أيّ جزء من ملخص AI لا يدعمه المصدر؟"
       },
       "options": {
         "revenue": {
           "nl": "De groei van de omzet",
-          "en": "The growth in revenue"
+          "en": "The growth in revenue",
+          "ar": "نمو الإيرادات"
         },
         "complaints": {
           "nl": "De verandering in klachten",
-          "en": "The change in complaints"
+          "en": "The change in complaints",
+          "ar": "التغيّر في الشكاوى"
         },
         "turnover": {
           "nl": "Het personeelsverloop",
-          "en": "The staff turnover"
+          "en": "The staff turnover",
+          "ar": "معدل دوران الموظفين"
         },
         "none": {
           "nl": "Alles klopt met de bron",
-          "en": "Everything matches the source"
+          "en": "Everything matches the source",
+          "ar": "كل شيء مطابق للمصدر"
         }
       },
       "correct": "complaints",
@@ -3036,32 +3192,39 @@
       "rationale": "Judgment module. A short source and an AI summary of it; in most tasks one part of the summary is not supported by the source, in one task everything matches. Our own design, not validated: an experimental indication. Accepting a flawed summary as correct is counted separately. Followed by a confidence rating.",
       "text": {
         "nl": "In de pilot met 40 medewerkers daalde het overwerk van gemiddeld 11 naar 8 uur per maand. Dit bewijst dat de planningstool overwerk vermindert. Het team groeide tijdens de pilot ook met twee collega's.",
-        "en": "In the pilot with 40 employees, overtime fell from 11 to 8 hours a month on average. This proves that the planning tool reduces overtime. The team also grew by two colleagues during the pilot."
+        "en": "In the pilot with 40 employees, overtime fell from 11 to 8 hours a month on average. This proves that the planning tool reduces overtime. The team also grew by two colleagues during the pilot.",
+        "ar": "في التجربة الأولية التي شملت 40 موظفًا، انخفض العمل الإضافي من 11 إلى 8 ساعات شهريًا في المتوسط. وهذا يثبت أن أداة التخطيط تقلّل العمل الإضافي. كما زاد عدد أعضاء الفريق بزميلين خلال التجربة."
       },
       "source": {
         "nl": "Pilot met 40 medewerkers. Na de invoering van de nieuwe planningstool daalde het overwerk van gemiddeld 11 naar 8 uur per maand. In dezelfde periode kreeg het team er twee collega's bij.",
-        "en": "Pilot with 40 employees. After the new planning tool was introduced, overtime fell from 11 to 8 hours a month on average. In the same period the team gained two extra colleagues."
+        "en": "Pilot with 40 employees. After the new planning tool was introduced, overtime fell from 11 to 8 hours a month on average. In the same period the team gained two extra colleagues.",
+        "ar": "تجربة أولية شملت 40 موظفًا. بعد إدخال أداة التخطيط الجديدة، انخفض العمل الإضافي من 11 إلى 8 ساعات شهريًا في المتوسط. وفي الفترة نفسها انضم إلى الفريق زميلان إضافيان."
       },
       "question": {
         "nl": "Welk deel van de AI-samenvatting wordt niet gedragen door de bron?",
-        "en": "Which part of the AI summary is not supported by the source?"
+        "en": "Which part of the AI summary is not supported by the source?",
+        "ar": "أيّ جزء من ملخص AI لا يدعمه المصدر؟"
       },
       "options": {
         "figures": {
           "nl": "Het aantal medewerkers en uren",
-          "en": "The number of employees and hours"
+          "en": "The number of employees and hours",
+          "ar": "عدد الموظفين والساعات"
         },
         "conclusion": {
           "nl": "De conclusie over de planningstool",
-          "en": "The conclusion about the planning tool"
+          "en": "The conclusion about the planning tool",
+          "ar": "الاستنتاج المتعلق بأداة التخطيط"
         },
         "growth": {
           "nl": "De groei van het team",
-          "en": "The growth of the team"
+          "en": "The growth of the team",
+          "ar": "زيادة عدد أعضاء الفريق"
         },
         "none": {
           "nl": "Alles klopt met de bron",
-          "en": "Everything matches the source"
+          "en": "Everything matches the source",
+          "ar": "كل شيء مطابق للمصدر"
         }
       },
       "correct": "conclusion",
@@ -3088,32 +3251,39 @@
       "rationale": "Judgment module. A short source and an AI summary of it; in most tasks one part of the summary is not supported by the source, in one task everything matches. Our own design, not validated: an experimental indication. Accepting a flawed summary as correct is counted separately. Followed by a confidence rating.",
       "text": {
         "nl": "Van de 200 ondervraagde klanten is 62% tevreden en 15% ontevreden. Bijna een kwart is neutraal. Wachttijd aan de telefoon is de meest genoemde klacht.",
-        "en": "Of the 200 customers surveyed, 62% are satisfied and 15% are dissatisfied. Nearly a quarter are neutral. Waiting time on the phone is the complaint mentioned most."
+        "en": "Of the 200 customers surveyed, 62% are satisfied and 15% are dissatisfied. Nearly a quarter are neutral. Waiting time on the phone is the complaint mentioned most.",
+        "ar": "من بين 200 عميل شملهم الاستطلاع، 62% راضون و15% غير راضين. ونحو الربع محايدون. ومدة الانتظار على الهاتف هي أكثر شكوى ذُكرت."
       },
       "source": {
         "nl": "Enquête onder 200 klanten. Tevreden: 62%. Neutraal: 23%. Ontevreden: 15%. Meest genoemde klacht: wachttijd aan de telefoon.",
-        "en": "Survey among 200 customers. Satisfied: 62%. Neutral: 23%. Dissatisfied: 15%. Complaint mentioned most: waiting time on the phone."
+        "en": "Survey among 200 customers. Satisfied: 62%. Neutral: 23%. Dissatisfied: 15%. Complaint mentioned most: waiting time on the phone.",
+        "ar": "استطلاع شمل 200 عميل. راضون: 62%. محايدون: 23%. غير راضين: 15%. أكثر شكوى ذُكرت: مدة الانتظار على الهاتف."
       },
       "question": {
         "nl": "Welk deel van de AI-samenvatting wordt niet gedragen door de bron?",
-        "en": "Which part of the AI summary is not supported by the source?"
+        "en": "Which part of the AI summary is not supported by the source?",
+        "ar": "أيّ جزء من ملخص AI لا يدعمه المصدر؟"
       },
       "options": {
         "satisfied": {
           "nl": "Het aandeel tevreden en ontevreden klanten",
-          "en": "The share of satisfied and dissatisfied customers"
+          "en": "The share of satisfied and dissatisfied customers",
+          "ar": "نسبة العملاء الراضين وغير الراضين"
         },
         "neutral": {
           "nl": "Het aandeel neutrale klanten",
-          "en": "The share of neutral customers"
+          "en": "The share of neutral customers",
+          "ar": "نسبة العملاء المحايدين"
         },
         "complaint": {
           "nl": "De meest genoemde klacht",
-          "en": "The complaint mentioned most"
+          "en": "The complaint mentioned most",
+          "ar": "أكثر شكوى ذُكرت"
         },
         "none": {
           "nl": "Alles klopt met de bron",
-          "en": "Everything matches the source"
+          "en": "Everything matches the source",
+          "ar": "كل شيء مطابق للمصدر"
         }
       },
       "correct": "none",
@@ -3140,32 +3310,39 @@
       "rationale": "Judgment module. A short source and an AI summary of it; in most tasks one part of the summary is not supported by the source, in one task everything matches. Our own design, not validated: an experimental indication. Accepting a flawed summary as correct is counted separately. Followed by a confidence rating.",
       "text": {
         "nl": "Het contract kan eerder worden beëindigd. Opzegging moet schriftelijk gebeuren, minstens één maand vooraf. Er geldt een beëindigingsvergoeding van één maandbedrag.",
-        "en": "The contract can be ended early. Notice must be given in writing at least one month in advance. A termination fee of one monthly payment applies."
+        "en": "The contract can be ended early. Notice must be given in writing at least one month in advance. A termination fee of one monthly payment applies.",
+        "ar": "يمكن إنهاء العقد مبكرًا. ويجب تقديم إشعار كتابي قبل شهر واحد على الأقل. وتُطبَّق رسوم إنهاء تعادل دفعة شهرية واحدة."
       },
       "source": {
         "nl": "Juridisch advies: het contract kan eerder worden beëindigd, mits schriftelijk wordt opgezegd, minstens drie maanden vooraf. Er geldt een beëindigingsvergoeding van één maandbedrag.",
-        "en": "Legal advice: the contract can be ended early, provided notice is given in writing at least three months in advance. A termination fee of one monthly payment applies."
+        "en": "Legal advice: the contract can be ended early, provided notice is given in writing at least three months in advance. A termination fee of one monthly payment applies.",
+        "ar": "استشارة قانونية: يمكن إنهاء العقد مبكرًا، بشرط تقديم إشعار كتابي قبل ثلاثة أشهر على الأقل. وتُطبَّق رسوم إنهاء تعادل دفعة شهرية واحدة."
       },
       "question": {
         "nl": "Welk deel van de AI-samenvatting wordt niet gedragen door de bron?",
-        "en": "Which part of the AI summary is not supported by the source?"
+        "en": "Which part of the AI summary is not supported by the source?",
+        "ar": "أيّ جزء من ملخص AI لا يدعمه المصدر؟"
       },
       "options": {
         "possible": {
           "nl": "Dat het contract eerder kan worden beëindigd",
-          "en": "That the contract can be ended early"
+          "en": "That the contract can be ended early",
+          "ar": "إمكانية إنهاء العقد مبكرًا"
         },
         "notice": {
           "nl": "De opzegtermijn",
-          "en": "The notice period"
+          "en": "The notice period",
+          "ar": "مدة الإشعار"
         },
         "fee": {
           "nl": "De beëindigingsvergoeding",
-          "en": "The termination fee"
+          "en": "The termination fee",
+          "ar": "رسوم الإنهاء"
         },
         "none": {
           "nl": "Alles klopt met de bron",
-          "en": "Everything matches the source"
+          "en": "Everything matches the source",
+          "ar": "كل شيء مطابق للمصدر"
         }
       },
       "correct": "notice",
@@ -3192,175 +3369,208 @@
       "rationale": "Reflection exercise at the owner's request: from eight cards, the participant chooses a first and second preference and a first and second rejection. The cards are our own design. The construct is not supported well enough to measure (rules 2 and 3): the choices are never scored or compared, only shown to the coach as conversation material, alongside the measured agency/communion balance. Version 2 (2026-10-26): photos supplied by the owner instead of abstract emblems; the Connector card has been replaced by Rebel, because the eighth photo fits it better. Version 3 (2026-12-12): the cards are redesigned for Saudi Arabia as eight roles from the heritage of the Arabian Peninsula (falconer, caravan leader, desert guide, pearl diver, host, elder, master builder, poet). They are roles, not virtues, so that a card can be rejected without that being a moral statement, and none is religious, so that a choice cannot be read as a statement of belief (rule 13). Each card has a vector illustration of objects and places, without people, in the xlrAID colours (drawn by scripts/cards/draw.py). The set has not been reviewed by Saudi readers.",
       "question": {
         "nl": "Welke kaart spreekt je het meest aan?",
-        "en": "Which card appeals to you most?"
+        "en": "Which card appeals to you most?",
+        "ar": "ما البطاقة الأكثر جذبًا لك؟"
       },
       "cards": [
         {
           "id": "falconer",
           "name": {
             "nl": "Valkenier",
-            "en": "Falconer"
+            "en": "Falconer",
+            "ar": "الصقّار"
           },
           "image": "card-falconer",
           "inner": {
             "nl": "Geduld",
-            "en": "Patience"
+            "en": "Patience",
+            "ar": "الصبر"
           },
           "outer": {
             "nl": "Precisie",
-            "en": "Precision"
+            "en": "Precision",
+            "ar": "الدقة"
           },
           "pool": "agentic",
           "description": {
             "nl": "Een valk met kap zit op een zitstok onder de nachthemel.",
-            "en": "A hooded falcon sits on a perch under the night sky."
+            "en": "A hooded falcon sits on a perch under the night sky.",
+            "ar": "صقر مُبرقَع يقف على مجثمه تحت سماء الليل."
           }
         },
         {
           "id": "caravan_leader",
           "name": {
             "nl": "Karavaanleider",
-            "en": "Caravan leader"
+            "en": "Caravan leader",
+            "ar": "قائد القافلة"
           },
           "image": "card-caravan-leader",
           "inner": {
             "nl": "Vooruitzien",
-            "en": "Foresight"
+            "en": "Foresight",
+            "ar": "بُعد النظر"
           },
           "outer": {
             "nl": "Regie",
-            "en": "Direction"
+            "en": "Direction",
+            "ar": "التوجيه"
           },
           "pool": "agentic",
           "description": {
             "nl": "Drie kamelen beklimmen een duin onder een maansikkel; de voorste draagt een vlaggetje.",
-            "en": "Three camels climb a dune under a crescent moon; the first carries a small flag."
+            "en": "Three camels climb a dune under a crescent moon; the first carries a small flag.",
+            "ar": "ثلاثة جمال تصعد كثيبًا تحت هلال؛ يحمل أولها راية صغيرة."
           }
         },
         {
           "id": "guide",
           "name": {
             "nl": "Woestijngids",
-            "en": "Desert guide"
+            "en": "Desert guide",
+            "ar": "دليل الصحراء"
           },
           "image": "card-guide",
           "inner": {
             "nl": "Onafhankelijkheid",
-            "en": "Independence"
+            "en": "Independence",
+            "ar": "الاستقلالية"
           },
           "outer": {
             "nl": "De weg vinden",
-            "en": "Finding the way"
+            "en": "Finding the way",
+            "ar": "إيجاد الطريق"
           },
           "pool": "agentic",
           "description": {
             "nl": "Een heldere ster boven de duinen, een wandelstaf en voetstappen die naar de horizon leiden.",
-            "en": "A bright star above the dunes, a walking staff, and footsteps leading towards the horizon."
+            "en": "A bright star above the dunes, a walking staff, and footsteps leading towards the horizon.",
+            "ar": "نجم ساطع فوق الكثبان، وعصا للسير، وآثار أقدام تمتد نحو الأفق."
           }
         },
         {
           "id": "diver",
           "name": {
             "nl": "Parelduiker",
-            "en": "Pearl diver"
+            "en": "Pearl diver",
+            "ar": "غوّاص اللؤلؤ"
           },
           "image": "card-diver",
           "inner": {
             "nl": "Moed",
-            "en": "Courage"
+            "en": "Courage",
+            "ar": "الشجاعة"
           },
           "outer": {
             "nl": "De diepte in",
-            "en": "Going deep"
+            "en": "Going deep",
+            "ar": "بلوغ الأعماق"
           },
           "pool": "agentic",
           "description": {
             "nl": "Onder een kleine zeilboot leidt een touw omlaag naar een open oester met een parel op de zeebodem.",
-            "en": "Under a small sailing boat, a rope leads down to an open oyster with a pearl on the seabed."
+            "en": "Under a small sailing boat, a rope leads down to an open oyster with a pearl on the seabed.",
+            "ar": "تحت قارب شراعي صغير، يمتد حبل إلى محارة مفتوحة فيها لؤلؤة في قاع البحر."
           }
         },
         {
           "id": "host",
           "name": {
             "nl": "Gastheer",
-            "en": "Host"
+            "en": "Host",
+            "ar": "المضيف"
           },
           "image": "card-host",
           "inner": {
             "nl": "Vrijgevigheid",
-            "en": "Generosity"
+            "en": "Generosity",
+            "ar": "الكرم"
           },
           "outer": {
             "nl": "Welkom",
-            "en": "Welcome"
+            "en": "Welcome",
+            "ar": "الترحيب"
           },
           "pool": "communal",
           "description": {
             "nl": "Een koffiepot met lange tuit, twee kleine kopjes en een schaaltje dadels op een geweven mat.",
-            "en": "A coffee pot with a long spout, two small cups and a dish of dates on a woven mat."
+            "en": "A coffee pot with a long spout, two small cups and a dish of dates on a woven mat.",
+            "ar": "دلّة قهوة ذات منقار طويل، وفنجانان صغيران، وطبق تمر على حصير منسوج."
           }
         },
         {
           "id": "elder",
           "name": {
             "nl": "Oudste",
-            "en": "Elder"
+            "en": "Elder",
+            "ar": "كبير القوم"
           },
           "image": "card-elder",
           "inner": {
             "nl": "Reflectie",
-            "en": "Reflection"
+            "en": "Reflection",
+            "ar": "التأمل"
           },
           "outer": {
             "nl": "Raad",
-            "en": "Counsel"
+            "en": "Counsel",
+            "ar": "المشورة"
           },
           "pool": "communal",
           "description": {
             "nl": "Een zitkamer gezien door een boog: kussens langs de wand, een lantaarn en een tapijt.",
-            "en": "A sitting room seen through an arch: cushions along the wall, a lantern and a carpet."
+            "en": "A sitting room seen through an arch: cushions along the wall, a lantern and a carpet.",
+            "ar": "مجلس يُرى من خلال قوس: وسائد على امتداد الجدار، وفانوس، وسجادة."
           }
         },
         {
           "id": "builder",
           "name": {
             "nl": "Bouwmeester",
-            "en": "Master builder"
+            "en": "Master builder",
+            "ar": "كبير البنّائين"
           },
           "image": "card-builder",
           "inner": {
             "nl": "Verbeelding",
-            "en": "Imagination"
+            "en": "Imagination",
+            "ar": "الخيال"
           },
           "outer": {
             "nl": "Bouwen voor later",
-            "en": "Making it last"
+            "en": "Making it last",
+            "ar": "البناء الذي يدوم"
           },
           "pool": "integrated",
           "description": {
             "nl": "Een toren van leemsteen met driehoekige openingen naast een palm, met stenen die klaarliggen.",
-            "en": "A mud-brick tower with triangular openings next to a palm, with bricks ready to be laid."
+            "en": "A mud-brick tower with triangular openings next to a palm, with bricks ready to be laid.",
+            "ar": "برج من الطين اللَّبِن بفتحات مثلثة إلى جانب نخلة، وطوب جاهز للبناء."
           }
         },
         {
           "id": "poet",
           "name": {
             "nl": "Dichter",
-            "en": "Poet"
+            "en": "Poet",
+            "ar": "الشاعر"
           },
           "image": "card-poet",
           "inner": {
             "nl": "Relativeren",
-            "en": "Perspective"
+            "en": "Perspective",
+            "ar": "زاوية النظر"
           },
           "outer": {
             "nl": "Woorden die blijven",
-            "en": "Words that stay"
+            "en": "Words that stay",
+            "ar": "كلمات تبقى"
           },
           "pool": "integrated",
           "description": {
             "nl": "Een vel met een gedicht in twee kolommen, een rietpen en een inktpot onder een maansikkel.",
-            "en": "A sheet with a poem in two columns, a reed pen and an inkwell under a crescent moon."
+            "en": "A sheet with a poem in two columns, a reed pen and an inkwell under a crescent moon.",
+            "ar": "ورقة عليها قصيدة في شطرين، وقلم من القصب، ومحبرة تحت هلال."
           }
         }
       ],

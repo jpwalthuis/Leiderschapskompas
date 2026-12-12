@@ -38,6 +38,7 @@ for (const { locale, language } of LOCALES) {
     test("full session: all answers stored with response time and versions", async ({ page }) => {
       await page.goto("/");
       await expect(page.locator("html")).toHaveAttribute("lang", language);
+      await expect(page.locator("html")).toHaveAttribute("dir", language === "ar" ? "rtl" : "ltr");
       await noHorizontalScroll(page);
       await page.getByRole("link", { name: m("start.toTest") }).click();
 

@@ -20,6 +20,7 @@ import {
 import { sampleSession } from "@/sample";
 import { Report } from "@/components/report/Report";
 import { Wordmark } from "@/components/Wordmark";
+import { LanguageSwitch } from "@/components/LanguageSwitch";
 import { CardSort, Dilemma, ImageChoice, Judgment, Statement, Vignette, type Choice } from "./Questions";
 
 function makeStore(): SessionStore {
@@ -140,6 +141,7 @@ export function Session({ register }: { register: ItemRegister }) {
   if (!step) {
     return (
       <div className="stack">
+        <LanguageSwitch />
         <h1>{t("session.welcome.title")}</h1>
         <p className="publisher">{t("app.publisher", { owner: "" })}<Wordmark /></p>
         <p className="muted">{t("session.welcome.text")}</p>

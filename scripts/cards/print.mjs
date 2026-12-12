@@ -11,7 +11,7 @@
  * - png/<card>.png: each illustration at 1600 x 2000 px, for slides and other uses.
  *
  * The PDFs are vector and in RGB. A print shop converts to CMYK; ask for a proof, because the greens shift.
- * Text is in English: pass a language code as the first argument once another language exists in the register.
+ * Text is in English by default: pass a language code for another language, for example "ar" (writes to dist/cards-ar).
  */
 import { chromium } from "playwright";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
@@ -19,8 +19,8 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
-const out = resolve(root, "dist/cards");
 const language = process.argv[2] ?? "en";
+const out = resolve(root, language === "en" ? "dist/cards" : `dist/cards-${language}`);
 
 const register = JSON.parse(await readFile(resolve(root, "content/item-register.json"), "utf8"));
 const messages = JSON.parse(await readFile(resolve(root, `src/i18n/messages/${language}.json`), "utf8"));
@@ -31,6 +31,8 @@ const file = (name) => name.replace(/^card-/, "") + ".svg";
 const svg = Object.fromEntries(await Promise.all(cards.map(async (c) => [c.id, await readFile(resolve(root, "public/cards", file(c.image)), "utf8")])));
 const b64 = async (path) => (await readFile(resolve(root, path))).toString("base64");
 const font = await b64("public/fonts/InterVariable.woff2");
+const arabic = { 400: await b64("public/fonts/IBMPlexSansArabic-Regular.woff2"), 700: await b64("public/fonts/IBMPlexSansArabic-Bold.woff2") };
+const rtl = language === "ar";
 const logo = await b64("public/brand/logo-reversed.webp");
 
 // Trim size and bleed in millimetres.
@@ -38,14 +40,16 @@ const W = 90, H = 130, BLEED = 3;
 
 const css = `
 @font-face { font-family: "Inter"; font-weight: 100 900; src: url(data:font/woff2;base64,${font}) format("woff2"); }
+@font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 400; src: url(data:font/woff2;base64,${arabic[400]}) format("woff2"); }
+@font-face { font-family: "IBM Plex Sans Arabic"; font-weight: 700; src: url(data:font/woff2;base64,${arabic[700]}) format("woff2"); }
 * { box-sizing: border-box; margin: 0; }
-body { font-family: "Inter", sans-serif; color: #0B2038; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: ${rtl ? '"IBM Plex Sans Arabic", ' : ""}"Inter", sans-serif; color: #0B2038; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 .face { position: relative; width: ${W + 2 * BLEED}mm; height: ${H + 2 * BLEED}mm; overflow: hidden; }
 .front { background: #F7F5EF; }
 .front .inner { position: absolute; inset: ${BLEED}mm; padding: 6mm 6mm 5mm; display: flex; flex-direction: column; }
 .front .art { width: 78mm; height: 97.5mm; border-radius: 3mm; overflow: hidden; }
 .front .art svg { display: block; width: 100%; height: 100%; }
-.front h2 { font-size: 15pt; font-weight: 700; letter-spacing: -0.01em; margin-top: 3.2mm; line-height: 1.1; }
+.front h2 { font-size: 15pt; font-weight: 700; letter-spacing: ${rtl ? "0" : "-0.01em"}; margin-top: 3.2mm; line-height: 1.1; }
 .front .qualities { display: flex; gap: 6mm; margin-top: 1.8mm; font-size: 8.5pt; line-height: 1.25; }
 .front .qualities div { border-inline-start: 0.7mm solid #117568; padding-inline-start: 1.6mm; }
 .front .qualities span { display: block; font-size: 6.5pt; color: #26384A; }
@@ -56,7 +60,7 @@ body { font-family: "Inter", sans-serif; color: #0B2038; -webkit-print-color-adj
 .back .frame { position: absolute; inset: ${BLEED + 5}mm; border: 0.35mm solid rgba(197, 236, 255, 0.45); border-radius: 3mm; }
 `;
 
-const front = (c) => `<div class="face front"><div class="inner">
+const front = (c) => `<div class="face front" dir="${rtl ? "rtl" : "ltr"}"><div class="inner">
   <div class="art">${svg[c.id]}</div>
   <h2>${text(c.name)}</h2>
   <div class="qualities">

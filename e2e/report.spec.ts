@@ -61,11 +61,12 @@ for (const { locale, language } of LOCALES) {
         await expect(evidence.locator('tr[data-use="interpretation"]')).toContainText(m("report.component.cards"));
         await expect(evidence.locator('tr[data-use="indication"]').first()).toContainText(m("report.component.reflex"));
         // An explanation per component, collapsible.
-        const term = language === "nl" ? "zelfdeterminatietheorie" : "self-determination theory";
+        // The first words of the explanation, taken from the message file so that the test holds in every language.
+        const term = m("report.explanation.needs").split("\n")[0].split(" ").slice(0, 6).join(" ");
         const explanation = page.locator('[data-section="needs"] details.explanation');
         await expect(explanation.getByText(term)).toBeHidden();
         await explanation.getByText(m("report.ui.explanation")).click();
-        await expect(explanation.getByText(new RegExp(term))).toBeVisible();
+        await expect(explanation.getByText(term)).toBeVisible();
         await noHorizontalScroll(page);
       });
     });
