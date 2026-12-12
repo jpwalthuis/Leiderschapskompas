@@ -326,7 +326,7 @@
     },
     {
       "id": "Z2",
-      "version": 1,
+      "version": 2,
       "phase": 2,
       "format": "likert",
       "construct": "Agency",
@@ -344,7 +344,7 @@
       "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik zet door, ook als anderen twijfelen.",
-        "en": "I push on, even when others have doubts."
+        "en": "I keep going, even when others have doubts."
       },
       "subscale": "agency",
       "reversed": false,
@@ -631,7 +631,7 @@
     },
     {
       "id": "B4",
-      "version": 1,
+      "version": 2,
       "phase": 2,
       "format": "likert",
       "construct": "Autonomy: frustration (energy drain)",
@@ -648,7 +648,7 @@
       "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
       "text": {
         "nl": "Ik voel me in mijn werk vaak gedwongen tot dingen die ik niet zelf kies.",
-        "en": "At work, I often feel compelled to do things that are not my own choice."
+        "en": "At work, I often have to do things that are not my own choice."
       },
       "subscale": "frA",
       "reversed": false,
@@ -706,7 +706,7 @@
     },
     {
       "id": "C1",
-      "version": 1,
+      "version": 2,
       "phase": 2,
       "format": "likert",
       "construct": "Forcing",
@@ -723,7 +723,7 @@
       "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Bij een meningsverschil houd ik vast aan mijn standpunt tot de ander overstag gaat.",
-        "en": "In a disagreement, I hold on to my position until the other person comes round."
+        "en": "In a disagreement, I hold on to my position until the other person agrees."
       },
       "subscale": "forc",
       "reversed": false,
@@ -756,7 +756,7 @@
     },
     {
       "id": "C3",
-      "version": 1,
+      "version": 2,
       "phase": 2,
       "format": "likert",
       "construct": "Compromising",
@@ -773,7 +773,7 @@
       "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Bij een meningsverschil stel ik voor dat we allebei iets inleveren.",
-        "en": "In a disagreement, I suggest that each of us concedes something."
+        "en": "In a disagreement, I suggest that each of us gives up something."
       },
       "subscale": "comp",
       "reversed": false,
@@ -806,7 +806,7 @@
     },
     {
       "id": "C5",
-      "version": 1,
+      "version": 2,
       "phase": 2,
       "format": "likert",
       "construct": "Avoiding",
@@ -823,7 +823,7 @@
       "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Bij een meningsverschil laat ik het onderwerp liever rusten dan dat ik het gesprek aanga.",
-        "en": "In a disagreement, I would rather let the subject rest than have the conversation."
+        "en": "In a disagreement, I would rather drop the subject than have the conversation."
       },
       "subscale": "avoid",
       "reversed": false,
@@ -909,7 +909,7 @@
     },
     {
       "id": "Z10",
-      "version": 1,
+      "version": 2,
       "phase": 2,
       "format": "likert",
       "construct": "Communion",
@@ -927,7 +927,7 @@
       "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik maak tijd voor een collega die ergens mee zit, ook als het druk is.",
-        "en": "I make time for a colleague who has something on their mind, even when things are busy."
+        "en": "I make time for a colleague who wants to talk about a problem, even when things are busy."
       },
       "subscale": "communion",
       "reversed": false,
@@ -987,7 +987,7 @@
     },
     {
       "id": "E5",
-      "version": 1,
+      "version": 2,
       "phase": 2,
       "format": "likert",
       "construct": "Extraversion",
@@ -1004,7 +1004,7 @@
       "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
       "text": {
         "nl": "Ik sta graag in het middelpunt van de aandacht.",
-        "en": "I enjoy being in the spotlight."
+        "en": "I enjoy it when the attention of a group is on me."
       },
       "subscale": "extraversion",
       "reversed": false,
@@ -1337,7 +1337,7 @@
     },
     {
       "id": "C6",
-      "version": 1,
+      "version": 2,
       "phase": 2,
       "format": "likert",
       "construct": "Forcing",
@@ -1354,7 +1354,7 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Ik geef in een discussie pas toe als de ander met betere argumenten komt.",
-        "en": "In a discussion, I only give way when the other person comes up with better arguments."
+        "en": "In a discussion, I only change my position when the other person has better arguments."
       },
       "subscale": "forc",
       "reversed": false,
@@ -1387,7 +1387,7 @@
     },
     {
       "id": "C8",
-      "version": 1,
+      "version": 2,
       "phase": 2,
       "format": "likert",
       "construct": "Problem solving",
@@ -1404,7 +1404,7 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Bij een meningsverschil leg ik alle belangen op tafel om samen tot de beste oplossing te komen.",
-        "en": "In a disagreement, I put all interests on the table so that together we arrive at the best solution."
+        "en": "In a disagreement, I make all interests explicit so that together we arrive at the best solution."
       },
       "subscale": "prob",
       "reversed": false,
@@ -1462,7 +1462,7 @@
     },
     {
       "id": "C11",
-      "version": 1,
+      "version": 2,
       "phase": 2,
       "format": "likert",
       "construct": "Compromising",
@@ -1479,7 +1479,7 @@
       "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
       "text": {
         "nl": "Bij onenigheid stel ik snel een middenweg voor.",
-        "en": "When we disagree, I am quick to suggest meeting halfway."
+        "en": "When we disagree, I am quick to suggest a middle way."
       },
       "subscale": "comp",
       "reversed": false,
@@ -1587,7 +1587,7 @@
     },
     {
       "id": "T1",
-      "version": 1,
+      "version": 2,
       "phase": 2,
       "format": "likert",
       "construct": "Rational thinking style (rational)",
@@ -1604,7 +1604,7 @@
       "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
       "text": {
         "nl": "Ik neem belangrijke beslissingen pas als ik alle feiten op een rij heb.",
-        "en": "I only make important decisions once I have all the facts lined up."
+        "en": "I only make important decisions once I have all the facts."
       },
       "subscale": "rational",
       "reversed": false,
@@ -2469,7 +2469,7 @@
       "rationale": "Judgment module. When tools take over routine work, learning has to be chosen deliberately. Own wording.",
       "text": {
         "nl": "Ik neem liever een moeilijke opdracht aan dan een die ik al beheers.",
-        "en": "I would rather take on a difficult assignment than one I already master."
+        "en": "I would rather take on a difficult assignment than one I already know how to do."
       },
       "subscale": "learning",
       "reversed": false,
@@ -2621,7 +2621,7 @@
     },
     {
       "id": "D1",
-      "version": 2,
+      "version": 3,
       "phase": 3,
       "format": "vignette",
       "construct": "Conflict strategy under rising pressure",
@@ -2641,7 +2641,7 @@
       "rationale": "Vignette choices have moderate predictive value for actual behaviour. The removal of options and the shorter time (from the blueprint) are our own design and are tested as a hypothesis: does the strategy shift under pressure? Version 2: time derived from reading time times 1.6 plus 3 seconds (the pressure rises, but the text stays readable). First the most likely response under time pressure, then, without a time limit, the least likely.",
       "text": {
         "nl": "Een collega presenteert in het managementoverleg jouw idee als het zijne.",
-        "en": "In the management meeting, a colleague presents your idea as his own."
+        "en": "In the management meeting, a colleague presents your idea as their own."
       },
       "pressure_level": 1,
       "options": {
@@ -2651,7 +2651,7 @@
         },
         "prob": {
           "nl": "Ik spreek hem na afloop aan om samen uit te zoeken hoe dit ging en hoe we het rechtzetten.",
-          "en": "Afterwards I approach him to work out together how this happened and how we put it right."
+          "en": "Afterwards I approach this colleague to work out together how this happened and how we put it right."
         },
         "comp": {
           "nl": "Ik stel voor dat we het idee voortaan samen presenteren.",
@@ -2674,7 +2674,7 @@
     },
     {
       "id": "D2",
-      "version": 2,
+      "version": 3,
       "phase": 3,
       "format": "vignette",
       "construct": "Conflict strategy under rising pressure",
@@ -2700,7 +2700,7 @@
       "options": {
         "forc": {
           "nl": "Ik hak de knoop zelf door en communiceer het besluit.",
-          "en": "I make the call myself and communicate the decision."
+          "en": "I decide myself and announce the decision."
         },
         "prob": {
           "nl": "Ik zet ze kort bij elkaar om de belangen achter beide standpunten boven tafel te krijgen.",
@@ -2727,7 +2727,7 @@
     },
     {
       "id": "D3",
-      "version": 2,
+      "version": 3,
       "phase": 3,
       "format": "vignette",
       "construct": "Conflict strategy under rising pressure",
@@ -2761,7 +2761,7 @@
         },
         "yield": {
           "nl": "Ik ga akkoord; het is uiteindelijk haar besluit.",
-          "en": "I agree; in the end it is her decision."
+          "en": "I agree; in the end it is the manager's decision."
         },
         "avoid": {
           "nl": "Ik houd me stil en zie later wel wat ik ermee doe.",
@@ -2776,7 +2776,7 @@
     },
     {
       "id": "D4",
-      "version": 2,
+      "version": 3,
       "phase": 3,
       "format": "vignette",
       "construct": "Conflict strategy under rising pressure",
@@ -2802,7 +2802,7 @@
       "options": {
         "forc": {
           "nl": "Ik weerleg het direct en zet de feiten op tafel.",
-          "en": "I refute it immediately and put the facts on the table."
+          "en": "I reject it immediately and state the facts."
         },
         "yield": {
           "nl": "Ik neem het op me om de rust te bewaren.",
@@ -2935,8 +2935,8 @@
       },
       "rationale": "Judgment module. A problem with an answer that comes to mind at once but is wrong. New problems in a work setting, our own design, because the known ones are widely recognised. The kind of problem is established; these three problems are new and untested, hence method experimental: an indication, not a score. Followed by a confidence rating, so that confidence can be compared with accuracy.",
       "text": {
-        "nl": "De vijf succesvolste teams in je bedrijf houden allemaal een dagelijkse stand-up.",
-        "en": "The five most successful teams in your company all hold a daily stand-up."
+        "nl": "De vijf succesvolste teams in je bedrijf houden allemaal elke dag een kort teamoverleg.",
+        "en": "The five most successful teams in your company all hold a short team meeting every day."
       },
       "question": {
         "nl": "Wat kun je hieruit concluderen?",
@@ -2944,8 +2944,8 @@
       },
       "options": {
         "cause": {
-          "nl": "Een dagelijkse stand-up maakt teams succesvol",
-          "en": "A daily stand-up makes teams successful"
+          "nl": "Een dagelijks teamoverleg maakt teams succesvol",
+          "en": "A daily team meeting makes teams successful"
         },
         "nothing": {
           "nl": "Nog niets: je weet niet hoeveel van de andere teams er ook een houden",
@@ -2956,8 +2956,8 @@
           "en": "Successful teams have more time for meetings"
         },
         "without": {
-          "nl": "Een team zonder dagelijkse stand-up kan niet succesvol zijn",
-          "en": "A team without a daily stand-up cannot be successful"
+          "nl": "Een team zonder dagelijks teamoverleg kan niet succesvol zijn",
+          "en": "A team without a daily team meeting cannot be successful"
         }
       },
       "correct": "nothing",
@@ -3035,8 +3035,8 @@
       },
       "rationale": "Judgment module. A short source and an AI summary of it; in most tasks one part of the summary is not supported by the source, in one task everything matches. Our own design, not validated: an experimental indication. Accepting a flawed summary as correct is counted separately. Followed by a confidence rating.",
       "text": {
-        "nl": "In de pilot met 40 medewerkers daalde het overwerk van 11 naar 8 uur per maand. Dit bewijst dat de planningstool overwerk vermindert. Het team groeide tijdens de pilot ook met twee collega's.",
-        "en": "In the pilot with 40 employees, overtime fell from 11 to 8 hours a month. This proves that the planning tool reduces overtime. The team also grew by two colleagues during the pilot."
+        "nl": "In de pilot met 40 medewerkers daalde het overwerk van gemiddeld 11 naar 8 uur per maand. Dit bewijst dat de planningstool overwerk vermindert. Het team groeide tijdens de pilot ook met twee collega's.",
+        "en": "In the pilot with 40 employees, overtime fell from 11 to 8 hours a month on average. This proves that the planning tool reduces overtime. The team also grew by two colleagues during the pilot."
       },
       "source": {
         "nl": "Pilot met 40 medewerkers. Na de invoering van de nieuwe planningstool daalde het overwerk van gemiddeld 11 naar 8 uur per maand. In dezelfde periode kreeg het team er twee collega's bij.",
@@ -3370,6 +3370,152 @@
         "reject",
         "reject"
       ]
+    }
+  ],
+  "history": [
+    {
+      "id": "Z2",
+      "version": 2,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "text",
+      "previous": "I push on, even when others have doubts.",
+      "reason": "Idiom or phrasal verb replaced with plain wording, for readers who use English as a second language."
+    },
+    {
+      "id": "Z10",
+      "version": 2,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "text",
+      "previous": "I make time for a colleague who has something on their mind, even when things are busy.",
+      "reason": "Idiom or phrasal verb replaced with plain wording, for readers who use English as a second language."
+    },
+    {
+      "id": "E5",
+      "version": 2,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "text",
+      "previous": "I enjoy being in the spotlight.",
+      "reason": "Idiom or phrasal verb replaced with plain wording, for readers who use English as a second language."
+    },
+    {
+      "id": "B4",
+      "version": 2,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "text",
+      "previous": "At work, I often feel compelled to do things that are not my own choice.",
+      "reason": "'Compelled' replaced with plain wording."
+    },
+    {
+      "id": "C1",
+      "version": 2,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "text",
+      "previous": "In a disagreement, I hold on to my position until the other person comes round.",
+      "reason": "Idiom or phrasal verb replaced with plain wording, for readers who use English as a second language."
+    },
+    {
+      "id": "C3",
+      "version": 2,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "text",
+      "previous": "In a disagreement, I suggest that each of us concedes something.",
+      "reason": "'Concedes' replaced with plain wording."
+    },
+    {
+      "id": "C5",
+      "version": 2,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "text",
+      "previous": "In a disagreement, I would rather let the subject rest than have the conversation.",
+      "reason": "Idiom or phrasal verb replaced with plain wording, for readers who use English as a second language."
+    },
+    {
+      "id": "C6",
+      "version": 2,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "text",
+      "previous": "In a discussion, I only give way when the other person comes up with better arguments.",
+      "reason": "Idiom or phrasal verb replaced with plain wording, for readers who use English as a second language."
+    },
+    {
+      "id": "C8",
+      "version": 2,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "text",
+      "previous": "In a disagreement, I put all interests on the table so that together we arrive at the best solution.",
+      "reason": "Idiom or phrasal verb replaced with plain wording, for readers who use English as a second language."
+    },
+    {
+      "id": "C11",
+      "version": 2,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "text",
+      "previous": "When we disagree, I am quick to suggest meeting halfway.",
+      "reason": "Idiom or phrasal verb replaced with plain wording, for readers who use English as a second language."
+    },
+    {
+      "id": "T1",
+      "version": 2,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "text",
+      "previous": "I only make important decisions once I have all the facts lined up.",
+      "reason": "Idiom or phrasal verb replaced with plain wording, for readers who use English as a second language."
+    },
+    {
+      "id": "D1",
+      "version": 3,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "text",
+      "previous": "In the management meeting, a colleague presents your idea as his own.",
+      "reason": "Gender removed from the scenario: the gender of the other person can change the response and is not what the item measures."
+    },
+    {
+      "id": "D1",
+      "version": 3,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "options.prob",
+      "previous": "Afterwards I approach him to work out together how this happened and how we put it right.",
+      "reason": "Gender removed from the scenario: the gender of the other person can change the response and is not what the item measures."
+    },
+    {
+      "id": "D2",
+      "version": 3,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "options.forc",
+      "previous": "I make the call myself and communicate the decision.",
+      "reason": "Idiom or phrasal verb replaced with plain wording, for readers who use English as a second language."
+    },
+    {
+      "id": "D3",
+      "version": 3,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "options.yield",
+      "previous": "I agree; in the end it is her decision.",
+      "reason": "Gender removed from the scenario: the gender of the other person can change the response and is not what the item measures."
+    },
+    {
+      "id": "D4",
+      "version": 3,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "options.forc",
+      "previous": "I refute it immediately and put the facts on the table.",
+      "reason": "Idiom or phrasal verb replaced with plain wording, for readers who use English as a second language."
     }
   ]
 }

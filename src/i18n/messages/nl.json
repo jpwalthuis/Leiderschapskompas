@@ -1,6 +1,6 @@
 {
   "app": {
-    "name": "Leiderschapskompas",
+    "name": "Leadership Compass",
     "description": "Een test die laat zien hoe je leidt, waar je energie van krijgt en wat er gebeurt als de druk oploopt.",
     "owner": "Ekana",
     "publisher": "Een test van {owner}"
@@ -16,7 +16,7 @@
     "progress": "{percent}%",
     "continue": "Verder",
     "welcome": {
-      "title": "Leiderschapskompas",
+      "title": "Leadership Compass",
       "text": "Je doorloopt vijf fasen, samen ongeveer 20 minuten. Bij de meeste vragen is er geen goed of fout antwoord.",
       "phase1": "Reflex: zes woorden, steeds twee beelden. Kies binnen {seconds} seconden.",
       "phase2": "Zelfbeeld: stellingen en dilemma's over hoe je werkt, denkt en wat je drijft.",

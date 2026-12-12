@@ -20,13 +20,13 @@ Status: proposal, derived from the prototype (tab "Data model and roles" in the 
 | invariance_study | group_variable, construct, level (configural, metric, scalar, partial), n, date | Determines what the benchmark shows |
 | benchmark_aggregate | group_variable, group_value, construct, n, mean, interval, computed_at | Only n ≥ 10 and only with benchmark consent |
 
-## Roles under the GDPR
+## Roles under the Saudi Personal Data Protection Law (PDPL)
 
 - **Coach**: controller for the data of their clients (test, report, debrief).
-- **Us, for the coach report**: processor on behalf of the coach. Data processing agreement included in the licence.
-- **Us, for the benchmark**: controller, because the data is used for our own purpose (Article 28(10) GDPR). Legal basis: separate consent from the participant.
+- **Us, for the coach report**: processor on behalf of the coach. Written processing contract included in the licence.
+- **Us, for the benchmark**: controller, because the data is used for our own purpose. Legal basis: separate, explicit consent from the participant.
 - Pseudonymised data remains personal data. The benchmark never gets access to `identity`.
-- Only participants in the EU (main market the Netherlands); storage and processing in the EU. One privacy regime: the GDPR.
+- Participants in Saudi Arabia only, adults only; storage and processing inside the Kingdom. One privacy regime: the PDPL and its regulations. See `docs/ksa-compliance.md`.
 
 A legal review of this allocation of roles is required before go-live.
 

@@ -1,4 +1,4 @@
-# Leiderschapskompas
+# Leadership Compass
 
 Personality test for coaches: personality, leadership and drivers, measured with evidence-based frameworks and an experimental reflex measurement.
 
@@ -10,7 +10,7 @@ Personality test for coaches: personality, leadership and drivers, measured with
 - `content/item-register.json`: all questions with their rationale, in English and Dutch.
 - `prototype/leiderschapskompas.html`: clickable prototype (Dutch), open in a browser.
 
-The interface is in English, and in Dutch when the browser prefers Dutch.
+The test is offered in Saudi Arabia only; `docs/ksa-compliance.md` lists what Saudi data protection law asks of it. The interface is in English, and in Dutch when the browser prefers Dutch. Arabic comes later.
 
 Status: prototype. The questions have not yet been psychometrically tested.
 

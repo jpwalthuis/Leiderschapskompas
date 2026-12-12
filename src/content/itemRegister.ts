@@ -109,7 +109,20 @@ export interface Item {
   steps?: string[];
 }
 
+/** Rule 9: an earlier text of an item, kept when the text changed and the item got a new version. */
+export interface ItemChange {
+  id: string;
+  /** The version that replaced the previous text. */
+  version: number;
+  date: string;
+  language: string;
+  field: string;
+  previous: string;
+  reason: string;
+}
+
 export interface ItemRegister {
+  history?: ItemChange[];
   schema_version: number;
   status: string;
   languages: Language[];

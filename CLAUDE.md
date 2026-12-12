@@ -1,10 +1,11 @@
-# Leiderschapskompas
+# Leadership Compass
 
-Digital test that maps personality, leadership and drivers, with a report for the participant, an extended report and dashboard for the coach, and an anonymised benchmark. The owner of the test is Ekana (ekana.nl); the app follows Ekana's house style. Coaches use the test under a licence from Ekana. There is no direct access for commissioning organisations or employers. The test is only for participants in the EU, with the Netherlands as the main market.
+Digital test that maps personality, leadership and drivers, with a report for the participant, an extended report and dashboard for the coach, and an anonymised benchmark. The product name is Leadership Compass, in every language. The owner of the test is Ekana (ekana.nl); the app follows Ekana's house style. Coaches use the test under a licence from Ekana. There is no direct access for commissioning organisations or employers. The test is offered in Saudi Arabia only.
 
 Read before you start:
 - `docs/build-plan.md`: phases, order and definition of done per phase.
 - `docs/data-model.md`: tables, roles and privacy rules.
+- `docs/ksa-compliance.md`: what Saudi data protection law (PDPL) asks of the product, where the build meets it, and the open legal questions.
 - `docs/glossary.md`: Dutch terms used earlier and their English names in the code.
 - `content/item-register.json`: all questions with construct, framework, sources and evidence level. This is the source of truth for the content.
 - `prototype/leiderschapskompas.html`: clickable prototype (test flow, reports, coach dashboard). Its behaviour and texts are authoritative; the code is throwaway code and is not reused.
@@ -22,27 +23,27 @@ These rules apply to every change. A change that breaks one of them is not merge
 6. No norm scores or percentiles until there are norm data from the pilot. Until then, 0-100 is the position on the answer scale, and this is stated with every score.
 7. Forced-choice blocks are scored with Thurstonian IRT in production. Until that scoring exists, those scores are ipsative and the report may only show the rank order within the person.
 8. No items, names or brands of existing instruments: no TKI, Thomas-Kilmann, PMAI, MBTI or DUTCH items. We may use the models, in our own wording.
-9. Items are versioned. A changed text is a new item version, never an overwrite.
+9. Items are versioned. A changed text is a new item version, never an overwrite: the earlier text goes into `history` in the item register.
 
 ### Data and privacy
 10. For every answer, always store: item ID, item version, raw value, response time in ms, shown order, and the scoring version. Scores must be recalculable after every scoring change. Only statements may be revised; a revision is a new attempt alongside the earlier ones, which are kept. The latest attempt counts.
-11. Identity (name, email) is held in a separate, encrypted store and is linked only via a pseudonym ID. Analysis and benchmark code never gets access to that store.
-12. Background characteristics come from fixed lists (ISCO-08, NACE Rev. 2.1, ISCED, ISO 3166-2) with the version of the list. No free text. They belong to the session, not to the person.
-13. No special categories of personal data (Article 9 GDPR): no ethnicity, religion, health. Gender is optional and has the option "prefer not to say".
-14. Two separate consents: sharing the report with the coach, and inclusion in the benchmark. Without benchmark consent, a session does not count there. Withdrawal must always be possible.
+11. Identity (name, email) is held in a separate, encrypted store and is linked only via a pseudonym ID. Analysis and benchmark code never gets access to that store. All personal data is stored and processed inside the Kingdom of Saudi Arabia. No transfer abroad, including remote access from abroad, without a recorded legal basis under the PDPL.
+12. Background characteristics come from fixed lists (Saudi Standard Classification of Occupations, the Saudi national classification of economic activities, ISCED, ISO 3166-2:SA) with the version of the list. No free text. They belong to the session, not to the person.
+13. No sensitive data as defined in the Saudi Personal Data Protection Law (PDPL): no racial or ethnic origin, no religious, intellectual or political belief, no health, criminal, biometric or genetic data. No nationality. Gender is optional and has the option "prefer not to say". The test is not a clinical instrument and no report gives a diagnosis. Adults only: registration requires confirmation of age 18 or older.
+14. Two separate consents: sharing the report with the coach, and inclusion in the benchmark. Each consent is explicit and is stored with time, wording version and language. Without benchmark consent, a session does not count there. Withdrawal must always be possible and as easy as giving consent.
 15. Group figures only at n ≥ 10, enforced server-side, including for combined filters. The UI does not merely hide it; the API does not deliver it.
 16. A group comparison on means only if measurement invariance for that group variable has been demonstrated (status in the `invariance_study` table). Otherwise counts only.
 17. No real participant data in this repository, in tests or in development environments. Use synthetic data (see the generator in the prototype).
 
 ### Technology
 18. Mobile first. The app must work well on a phone and on an unfolded foldable phone. Colours come from the tokens in `src/app/globals.css` (Ekana house style) and meet WCAG contrast: 4.5:1 for text, 3:1 for controls and graphical elements. The brand orange itself is too light for text and is decorative only.
-19. The UI is available in English and Dutch. English is the default; Dutch is shown when the browser's preferred language is Dutch. All UI text lives in translation files (`src/i18n/messages/en.json` and `src/i18n/messages/nl.json`), and every key must exist in both. Participant-facing item texts are stored per language in the item register.
+19. English is the reference language: the default in the UI and the version the scores are pooled to. Dutch is shown when the browser's preferred language is Dutch. Arabic comes later and needs a right-to-left layout and a reviewed translation. All UI text lives in translation files (`src/i18n/messages/en.json` and `src/i18n/messages/nl.json`), and every key must exist in every language. Participant-facing item texts are stored per language in the item register. Every session records the language it was taken in.
 20. Scoring is a pure, tested module with no database or UI dependencies.
 21. Every phase in the build plan ends with working tests. For scoring and privacy rules, write the test first.
 
 ## Working practice
 - Work phase by phase from the build plan, in a separate branch, and finish with a pull request.
-- When in doubt about a content or legal choice: do not decide it yourself, but put it as an open question in the PR description.
+- When in doubt about a content or legal choice: do not decide it yourself, but put it as an open question in the PR description. Legal questions also go into `docs/ksa-compliance.md`.
 - Record new design decisions in `docs/decisions.md` (date, decision, reason).
 - Code, identifiers, comments, commit messages and documentation are in English. Dutch appears only as translated content (`nl.json` and the `nl` texts in the item register).
 

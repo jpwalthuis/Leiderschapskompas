@@ -76,3 +76,11 @@
 | 2026-12-10 | Phases renumbered: judgment is phase 4, the card exercise moves to phase 5 | The session still ends with the reflective exercise |
 | 2026-12-10 | Shifts 1, 5 and 8 from the owner's document appear only as three conversation dilemmas in the coach report | They are argued, not evidenced; rule 2 |
 | 2026-12-10 | Scoring version 2.1.0 | New scales and tasks; earlier scores unchanged |
+| 2026-12-12 | The product name is Leadership Compass in every language | Owner's decision. The repository keeps its name |
+| 2026-12-12 | The test is offered in Saudi Arabia only. The KSA branch becomes the product; the EU-only rule and the GDPR references are replaced by the Saudi PDPL | Owner's decision |
+| 2026-12-12 | The build meets the PDPL rules in force and, where they are stricter, the draft amendments of 6 October 2026: storage inside the Kingdom, every breach reported within 72 hours | The draft may be adopted during the build; meeting it now costs little |
+| 2026-12-12 | Adults only; no nationality; background lists switch to the Saudi classifications | PDPL: a person without full legal capacity cannot consent. Nationality sits close to origin and waits for counsel |
+| 2026-12-12 | English is the reference language; scores from other languages are pooled to it. Arabic follows later; Dutch stays available | Owner's decision. Equivalence between languages has not been tested; every session records its language so that it can be tested once there are data |
+| 2026-12-12 | English wording review: 15 released items reworded (version raised, earlier text kept in `history`), three unreleased items adjusted | Plain wording for readers who use English as a second language; gender removed from two scenarios; one checking task made unambiguous |
+| 2026-12-12 | Card names Rebel, Ruler and Jester are kept for now | They may read differently in Saudi Arabia and in Arabic; to be tested with local readers before the Arabic version, not changed on a guess |
+

@@ -158,3 +158,25 @@ describe("card sort", () => {
     expect(i.timing).toBeUndefined();
   });
 });
+
+describe("rule 9: a changed text is a new version and the earlier text is kept", () => {
+  const reg = register as unknown as ItemRegister;
+  const history = reg.history ?? [];
+
+  it("every change points at an existing item, at a version above 1 and not above the current one", () => {
+    expect(history.length).toBeGreaterThan(0);
+    for (const h of history) {
+      const item = reg.items.find((i) => i.id === h.id);
+      expect(item, h.id).toBeTruthy();
+      expect(h.version, h.id).toBeGreaterThan(1);
+      expect(h.version, h.id).toBeLessThanOrEqual(item!.version);
+      expect(h.previous.length, h.id).toBeGreaterThan(0);
+      expect(h.reason.length, h.id).toBeGreaterThan(0);
+    }
+  });
+
+  it("the earlier text is no longer the current text", () => {
+    const current = JSON.stringify(reg.items);
+    for (const h of history) expect(current.includes(JSON.stringify(h.previous)), h.id).toBe(false);
+  });
+});
