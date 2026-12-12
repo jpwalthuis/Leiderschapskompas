@@ -38,7 +38,8 @@ if (css.includes('"/fonts/')) throw new Error("The font was not embedded.");
 let script = js.outputFiles[0].text;
 for (const name of await readdir(resolve(root, "public/cards")).catch(() => [])) {
   const data = (await readFile(resolve(root, "public/cards", name))).toString("base64");
-  script = script.split(`"/cards/${name}"`).join(`"data:image/jpeg;base64,${data}"`);
+  const type = name.endsWith(".svg") ? "image/svg+xml" : "image/jpeg";
+  script = script.split(`"/cards/${name}"`).join(`"data:${type};base64,${data}"`);
 }
 if (script.includes('"/cards/')) throw new Error("Not all card photos were embedded.");
 for (const name of await readdir(resolve(root, "public/brand"))) {

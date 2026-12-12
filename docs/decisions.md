@@ -92,4 +92,6 @@
 | 2026-12-12 | The cards are roles, not virtues, and none is religious | The exercise asks for two rejections: a virtue or a religious value cannot be rejected comfortably, and a religious card would turn a choice into a statement of belief, which is sensitive data under the PDPL (rule 13). A test enforces this |
 | 2026-12-12 | Pools: four agentic roles, two communal, two integrated (was five, one, two) | A communal balance now fits more than one card |
 | 2026-12-12 | Card images are line drawings of objects, without people, as placeholders; the owner's photos of the archetype cards are removed | No images exist yet for the heritage roles. To be commissioned and reviewed by Saudi readers, together with the Arabic card names |
+| 2026-12-12 | Each card has its own vector illustration in the xlrAID colours, drawn by `scripts/cards/draw.py`; this replaces the placeholder line drawings of the same day | Owner's request. Objects and places only, no people; no colour outside the kit and no orange, which a test enforces |
+| 2026-12-12 | The same illustrations are used on screen and in print. `npm run cards` builds a print-shop PDF (90 × 130 mm, 3 mm bleed, crop marks), an A4 PDF for an office printer and PNG files | One source for the online test and the physical cards |
 

@@ -3189,7 +3189,7 @@
         "method": "experimental",
         "item": "new"
       },
-      "rationale": "Reflection exercise at the owner's request: from eight cards, the participant chooses a first and second preference and a first and second rejection. The cards are our own design. The construct is not supported well enough to measure (rules 2 and 3): the choices are never scored or compared, only shown to the coach as conversation material, alongside the measured agency/communion balance. Version 2 (2026-10-26): photos supplied by the owner instead of abstract emblems; the Connector card has been replaced by Rebel, because the eighth photo fits it better. Version 3 (2026-12-12): the cards are redesigned for Saudi Arabia as eight roles from the heritage of the Arabian Peninsula (falconer, caravan leader, desert guide, pearl diver, host, elder, master builder, poet). They are roles, not virtues, so that a card can be rejected without that being a moral statement, and none is religious, so that a choice cannot be read as a statement of belief (rule 13). Line drawings of objects are placeholders until images are commissioned. The set has not been reviewed by Saudi readers.",
+      "rationale": "Reflection exercise at the owner's request: from eight cards, the participant chooses a first and second preference and a first and second rejection. The cards are our own design. The construct is not supported well enough to measure (rules 2 and 3): the choices are never scored or compared, only shown to the coach as conversation material, alongside the measured agency/communion balance. Version 2 (2026-10-26): photos supplied by the owner instead of abstract emblems; the Connector card has been replaced by Rebel, because the eighth photo fits it better. Version 3 (2026-12-12): the cards are redesigned for Saudi Arabia as eight roles from the heritage of the Arabian Peninsula (falconer, caravan leader, desert guide, pearl diver, host, elder, master builder, poet). They are roles, not virtues, so that a card can be rejected without that being a moral statement, and none is religious, so that a choice cannot be read as a statement of belief (rule 13). Each card has a vector illustration of objects and places, without people, in the xlrAID colours (drawn by scripts/cards/draw.py). The set has not been reviewed by Saudi readers.",
       "question": {
         "nl": "Welke kaart spreekt je het meest aan?",
         "en": "Which card appeals to you most?"
@@ -3212,8 +3212,8 @@
           },
           "pool": "agentic",
           "description": {
-            "nl": "Een valk met kap zit op een gehandschoende hand.",
-            "en": "A hooded falcon sits on a gloved hand."
+            "nl": "Een valk met kap zit op een zitstok onder de nachthemel.",
+            "en": "A hooded falcon sits on a perch under the night sky."
           }
         },
         {
@@ -3233,8 +3233,8 @@
           },
           "pool": "agentic",
           "description": {
-            "nl": "Een rij kamelen trekt achter de leider aan over de duinen.",
-            "en": "A line of camels crosses the dunes behind its leader."
+            "nl": "Drie kamelen beklimmen een duin onder een maansikkel; de voorste draagt een vlaggetje.",
+            "en": "Three camels climb a dune under a crescent moon; the first carries a small flag."
           }
         },
         {
@@ -3254,8 +3254,8 @@
           },
           "pool": "agentic",
           "description": {
-            "nl": "Eén ster staat boven de duinen, met daaronder een spoor van voetstappen.",
-            "en": "A single star stands above the dunes, with a trail of footsteps below."
+            "nl": "Een heldere ster boven de duinen, een wandelstaf en voetstappen die naar de horizon leiden.",
+            "en": "A bright star above the dunes, a walking staff, and footsteps leading towards the horizon."
           }
         },
         {
@@ -3275,8 +3275,8 @@
           },
           "pool": "agentic",
           "description": {
-            "nl": "Een open oesterschelp met een parel, met een touw dat ernaartoe afdaalt.",
-            "en": "An open oyster shell holds a pearl, with a rope leading down to it."
+            "nl": "Onder een kleine zeilboot leidt een touw omlaag naar een open oester met een parel op de zeebodem.",
+            "en": "Under a small sailing boat, a rope leads down to an open oyster with a pearl on the seabed."
           }
         },
         {
@@ -3296,8 +3296,8 @@
           },
           "pool": "communal",
           "description": {
-            "nl": "Een koffiepot met lange tuit staat naast drie kleine kopjes.",
-            "en": "A coffee pot with a long spout stands next to three small cups."
+            "nl": "Een koffiepot met lange tuit, twee kleine kopjes en een schaaltje dadels op een geweven mat.",
+            "en": "A coffee pot with a long spout, two small cups and a dish of dates on a woven mat."
           }
         },
         {
@@ -3317,8 +3317,8 @@
           },
           "pool": "communal",
           "description": {
-            "nl": "Kussens langs drie kanten van een zitkamer onder een boog.",
-            "en": "Cushions line three sides of a sitting room under an arch."
+            "nl": "Een zitkamer gezien door een boog: kussens langs de wand, een lantaarn en een tapijt.",
+            "en": "A sitting room seen through an arch: cushions along the wall, a lantern and a carpet."
           }
         },
         {
@@ -3338,8 +3338,8 @@
           },
           "pool": "integrated",
           "description": {
-            "nl": "Een toren van leemsteen met driehoekige openingen staat naast een palm.",
-            "en": "A mud-brick tower with triangular openings rises beside a palm."
+            "nl": "Een toren van leemsteen met driehoekige openingen naast een palm, met stenen die klaarliggen.",
+            "en": "A mud-brick tower with triangular openings next to a palm, with bricks ready to be laid."
           }
         },
         {
@@ -3359,8 +3359,8 @@
           },
           "pool": "integrated",
           "description": {
-            "nl": "Een rietpen ligt naast regels van een gedicht.",
-            "en": "A reed pen rests beside lines of verse."
+            "nl": "Een vel met een gedicht in twee kolommen, een rietpen en een inktpot onder een maansikkel.",
+            "en": "A sheet with a poem in two columns, a reed pen and an inkwell under a crescent moon."
           }
         }
       ],

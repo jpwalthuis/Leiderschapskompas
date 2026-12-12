@@ -1,7 +1,6 @@
 /**
  * Abstract images for the reflex measurement (phase 1) and the practice round. Own design, no licence needed.
- * The card exercise (phase 5) uses line drawings of objects from the heritage of the Arabian Peninsula, named card-*:
- * no people are drawn. They too are placeholders until images are commissioned.
+ * The card exercise (phase 5) uses illustrations: see cardPhotos.tsx.
  * Placeholders until the final images are designed and tested in the pilot (see build plan, "Outside the code").
  */
 import type { ReactElement } from "react";
@@ -85,79 +84,6 @@ const IMAGES = {
   overlap: (
     <g {...line}>
       <circle cx="48" cy="46" r="26" /><circle cx="72" cy="46" r="26" />
-    </g>
-  ),
-  "card-falconer": (
-    <g {...line} strokeLinecap="round" strokeLinejoin="round">
-      <path d="M18 80 H56 C64 80 68 74 68 68 V62 H38 C28 62 18 68 18 80 Z" />
-      <path d="M50 62 C44 48 46 30 56 20 C62 14 72 14 76 22 C82 34 78 50 66 62" />
-      <path d="M76 24 C82 24 86 28 84 34 L78 30" />
-      <circle cx="68" cy="24" r="2" fill="currentColor" />
-      <path d="M54 34 C58 44 58 52 54 60 M62 38 C66 46 66 52 62 60" />
-      <path d="M56 20 C54 12 60 8 66 12" />
-    </g>
-  ),
-  "card-caravan-leader": (
-    <g {...line} strokeLinecap="round" strokeLinejoin="round">
-      <path d="M6 74 C30 60 46 76 70 64 C90 54 104 62 114 58" />
-      <path d="M70 56 V44 C70 38 76 38 78 44 C80 36 88 36 90 44 V56 M90 44 L96 34 L100 36" />
-      <path d="M36 62 V52 C36 48 40 48 42 52 C43 47 48 47 50 52 V62 M50 52 L54 46" />
-      <path d="M14 68 V61 C14 58 17 58 18 61 C19 58 22 58 23 61 V68" />
-      <circle cx="100" cy="16" r="7" />
-    </g>
-  ),
-  "card-guide": (
-    <g {...line} strokeLinecap="round" strokeLinejoin="round">
-      <path d="M60 8 L63 18 L73 21 L63 24 L60 34 L57 24 L47 21 L57 18 Z" />
-      <path d="M6 70 C28 52 44 72 66 58 C86 46 100 56 114 50" />
-      <path d="M6 84 C40 76 80 84 114 74" />
-      <path d="M30 80 l3 -2 M42 76 l3 -2 M54 73 l3 -2 M66 69 l3 -2 M78 66 l3 -2" strokeWidth={3} />
-    </g>
-  ),
-  "card-diver": (
-    <g {...line} strokeLinecap="round" strokeLinejoin="round">
-      <path d="M60 4 V40" strokeDasharray="4 4" />
-      <path d="M24 60 C24 44 42 38 60 38 C78 38 96 44 96 60 Z" />
-      <path d="M24 60 C28 76 44 84 60 84 C76 84 92 76 96 60" />
-      <path d="M40 60 V44 M50 60 V40 M60 60 V39 M70 60 V40 M80 60 V44" />
-      <circle cx="60" cy="68" r="7" />
-      <path d="M6 20 C14 16 22 24 30 20 M90 20 C98 16 106 24 114 20" />
-    </g>
-  ),
-  "card-host": (
-    <g {...line} strokeLinecap="round" strokeLinejoin="round">
-      <path d="M40 78 C30 62 34 46 44 40 H60 C70 46 74 62 64 78 Z" />
-      <path d="M44 40 C46 30 50 26 52 18 C54 26 58 30 60 40 M52 18 V12" />
-      <path d="M36 52 C20 46 14 36 12 28 C22 32 30 38 38 44" />
-      <path d="M66 50 C78 48 80 66 68 68" />
-      <path d="M82 66 h12 l-2 12 h-8 Z M98 66 h12 l-2 12 h-8 Z" />
-    </g>
-  ),
-  "card-elder": (
-    <g {...line} strokeLinecap="round" strokeLinejoin="round">
-      <path d="M14 84 V40 C14 18 34 8 60 8 C86 8 106 18 106 40 V84" />
-      <path d="M22 84 V66 H98 V84" />
-      <path d="M22 66 V56 H40 V66 M40 66 V56 H60 V66 M60 66 V56 H80 V66 M80 66 V56 H98 V66" />
-      <path d="M48 84 V78 H72 V84" />
-      <path d="M60 30 l5 6 l-5 6 l-5 -6 Z" />
-    </g>
-  ),
-  "card-builder": (
-    <g {...line} strokeLinecap="round" strokeLinejoin="round">
-      <path d="M30 84 L34 26 H66 L70 84 Z" />
-      <path d="M34 26 V18 H40 V26 M47 26 V18 H53 V26 M60 26 V18 H66 V26" />
-      <path d="M44 44 l6 -9 l6 9 Z M44 62 l6 -9 l6 9 Z" />
-      <path d="M45 84 V74 H55 V84" />
-      <path d="M94 84 V46 M94 46 C86 40 80 42 76 48 M94 46 C102 40 108 42 112 48 M94 46 C90 36 84 34 80 36 M94 46 C98 36 104 34 108 36" />
-      <path d="M6 84 H114" />
-    </g>
-  ),
-  "card-poet": (
-    <g {...line} strokeLinecap="round" strokeLinejoin="round">
-      <path d="M18 24 H62 M18 38 H54 M18 52 H62 M18 66 H46" />
-      <path d="M104 10 L70 70 L66 82 L76 74 L110 14 Z" />
-      <path d="M70 70 L76 74" />
-      <path d="M40 82 C52 78 58 84 66 82" />
     </g>
   ),
   circle: <circle cx="60" cy="46" r="28" {...line} strokeWidth={2.5} />,
