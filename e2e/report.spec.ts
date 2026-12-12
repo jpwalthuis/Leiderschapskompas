@@ -28,9 +28,11 @@ for (const { locale, language } of LOCALES) {
         const archetypes = page.locator('[data-section="archetypes"]');
         await expect(archetypes.getByText(m("report.interpretation")).first()).toBeVisible();
         await expect(archetypes.locator("[data-card]")).toHaveCount(4);
-        // Card photos really load.
-        const loaded = await archetypes.locator("img").evaluateAll((imgs) => imgs.map((i) => (i as HTMLImageElement).complete && (i as HTMLImageElement).naturalWidth > 0));
-        expect(loaded).toEqual([true, true, true, true]);
+        // Every chosen card shows its drawing, with a description for screen readers.
+        await expect(archetypes.locator("[data-card] svg")).toHaveCount(4);
+        for (const label of await archetypes.locator('[data-card] [role="img"]').evaluateAll((els) => els.map((e) => e.getAttribute("aria-label")))) {
+          expect(label).toBeTruthy();
+        }
         // Charts.
         const compass = ["ratio", "intuition", "feeling", "realism"].map((p, i) => `${m(`report.label.${p}`)} ${[75, 75, 50, 25][i]}`).join(", ");
         await expect(page.locator('[data-section="thinking"] .chart-compass svg')).toHaveAttribute("aria-label", new RegExp(compass));

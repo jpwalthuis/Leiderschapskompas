@@ -124,18 +124,18 @@ for (const { locale, language } of LOCALES) {
       await expect(page.getByRole("progressbar")).toHaveCount(0);
       const card = (id: string) => page.locator(`.card[data-card="${id}"]`);
       await expect(page.locator(".card")).toHaveCount(8);
-      await card("sage").click();
-      await card("sage").click({ force: true }); // tapping a chosen card again does nothing
-      await expect(card("sage")).toHaveAttribute("data-choice", "prefer1");
-      await card("jester").click();
+      await card("elder").click();
+      await card("elder").click({ force: true }); // tapping a chosen card again does nothing
+      await expect(card("elder")).toHaveAttribute("data-choice", "prefer1");
+      await card("poet").click();
       await page.getByRole("button", { name: m("session.cards.undo") }).click();
-      await expect(card("jester")).toHaveAttribute("aria-pressed", "false");
-      await card("creator").click();
-      await card("ruler").click();
-      await card("warrior").click();
-      await expect(card("warrior")).toHaveAttribute("data-choice", "reject2");
-      await card("caregiver").click({ force: true }); // after four choices no more can be chosen
-      await expect(card("caregiver")).toHaveAttribute("aria-pressed", "false");
+      await expect(card("poet")).toHaveAttribute("aria-pressed", "false");
+      await card("builder").click();
+      await card("caravan_leader").click();
+      await card("falconer").click();
+      await expect(card("falconer")).toHaveAttribute("data-choice", "reject2");
+      await card("host").click({ force: true }); // after four choices no more can be chosen
+      await expect(card("host")).toHaveAttribute("aria-pressed", "false");
       await noHorizontalScroll(page);
       await page.getByRole("button", { name: m("session.cards.confirm") }).click();
 
@@ -149,7 +149,7 @@ for (const { locale, language } of LOCALES) {
       await page.getByRole("button", { name: m("session.end.report") }).click();
       await expect(page.getByRole("heading", { name: m("report.ui.title") })).toBeVisible();
       await expect(page.getByText(m("report.ui.sample"))).toHaveCount(0);
-      await expect(page.locator('[data-section="archetypes"] [data-card="sage"]')).toBeVisible();
+      await expect(page.locator('[data-section="archetypes"] [data-card="elder"]')).toBeVisible();
       await expect(page.getByRole("heading", { name: m("report.judgment.title"), exact: true })).toBeVisible();
       await noHorizontalScroll(page);
 
@@ -195,10 +195,10 @@ for (const { locale, language } of LOCALES) {
       // Card exercise: two preferences and two rejections, without a time limit.
       const k = answers.find((x) => x.format === "card_sort")!;
       expect(k.response_format).toBe("sort");
-      expect(k.sort).toEqual({ prefer: ["sage", "creator"], reject: ["ruler", "warrior"] });
-      expect(k.value).toBe("sage");
+      expect(k.sort).toEqual({ prefer: ["elder", "builder"], reject: ["caravan_leader", "falconer"] });
+      expect(k.value).toBe("elder");
       expect(k.time_limit_ms).toBeNull();
-      expect([...k.shown_order].sort()).toEqual(["caregiver", "creator", "explorer", "jester", "rebel", "ruler", "sage", "warrior"]);
+      expect([...k.shown_order].sort()).toEqual(["builder", "caravan_leader", "diver", "elder", "falconer", "guide", "host", "poet"]);
 
       // The valid answer per item is the latest attempt.
       const latest = new Map<string, Answer>();

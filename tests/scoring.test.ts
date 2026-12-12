@@ -322,18 +322,18 @@ describe("item bank v2: conflict under pressure with most and least", () => {
 });
 
 describe("card exercise (rules 2 and 3): passed through as interpretation only", () => {
-  const sort = { prefer: ["sage", "creator"], reject: ["ruler", "jester"] };
+  const sort = { prefer: ["elder", "builder"], reject: ["caravan_leader", "poet"] };
   const withCards = () => {
     let s = newSession(reg, { id: "A-card", seed: 7, now: NOW });
-    s = record(s, makeAnswer(s, item("K1"), { value: "sage", sort, response_time_ms: 25000, order: optionOrder(item("K1"), 7), now: NOW }));
+    s = record(s, makeAnswer(s, item("K1"), { value: "elder", sort, response_time_ms: 25000, order: optionOrder(item("K1"), 7), now: NOW }));
     return s;
   };
 
   it("passes the choices through with name and qualities, in the participant's order", () => {
     const c = score(withCards(), reg).interpretation.cards!;
-    expect(c.prefer.map((x) => x.id)).toEqual(["sage", "creator"]);
-    expect(c.reject.map((x) => x.id)).toEqual(["ruler", "jester"]);
-    expect(c.prefer[0]).toMatchObject({ name: { nl: "Wijze", en: "Sage" }, inner: { nl: "Reflectie" }, outer: { nl: "Kennis delen" } });
+    expect(c.prefer.map((x) => x.id)).toEqual(["elder", "builder"]);
+    expect(c.reject.map((x) => x.id)).toEqual(["caravan_leader", "poet"]);
+    expect(c.prefer[0]).toMatchObject({ name: { nl: "Oudste", en: "Elder" }, inner: { nl: "Reflectie" }, outer: { nl: "Raad" } });
     expect(c.kind).toBe("interpretation");
   });
 
@@ -347,7 +347,7 @@ describe("card exercise (rules 2 and 3): passed through as interpretation only",
     const without = score(sessionWith(SAMPLE), reg);
     let s = newSession(reg, { id: "A-test", seed: 7, now: NOW });
     for (const x of sessionWith(SAMPLE).answers) s = record(s, x);
-    s = record(s, makeAnswer(s, item("K1"), { value: "sage", sort, response_time_ms: 25000, order: optionOrder(item("K1"), 7), now: NOW }));
+    s = record(s, makeAnswer(s, item("K1"), { value: "elder", sort, response_time_ms: 25000, order: optionOrder(item("K1"), 7), now: NOW }));
     expect(score(complete(s, NOW), reg).measurements).toEqual(without.measurements);
   });
 

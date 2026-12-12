@@ -395,8 +395,8 @@
       "level": "Pressure {level}"
     },
     "archetypes": {
-      "title": "Archetypal images",
-      "note": "Archetypes are images in which people recognise themselves. They are not measured or scored here.",
+      "title": "Roles from heritage",
+      "note": "These are roles from the heritage of the Arabian Peninsula, used as images in which people recognise themselves. They are not measured or scored here.",
       "cards": "This is what you chose yourself in the cards:",
       "balance": {
         "agentic": "Your measured balance, with more agency than communion, fits the cards {cards}.",
@@ -411,7 +411,7 @@
       "noNorm": "It does not compare you with others. A score from 0 to 100 shows where you stand on the response scale: 0 is the lowest answer, 100 the highest. Comparison with others is only possible after the pilot, once there are norm groups.",
       "prototype": "The questions have not yet been tested in a pilot. Treat the results as something to talk about, not as fact.",
       "reflex": "The reflex indication is experimental. A single measurement says little.",
-      "archetypes": "The archetypal images are interpretation, not measurement.",
+      "archetypes": "The heritage roles are interpretation, not measurement.",
       "noTime": "You took the test without time limits. The reflex indication and conflict under pressure therefore do not count.",
       "snapshot": "It is a snapshot. How things are going at work right now mainly colours the energy and basic needs; these can change when your situation changes.",
       "judgment": "The judgment tasks are new and few. They say nothing about your intelligence or about how you handle AI tools in your own work."
@@ -485,7 +485,7 @@
         "structure": "Structure: first the key figures and the session quality (read these before you interpret anything), then the debrief questions, then the details per component. The participant report is also visible; it contains the interpretation in plain language.",
         "scale": "Scores: 0 to 100 is the position on the response scale, not a comparison with others. 75 means the participant answered 'fits me well' on average, not that the participant scores higher than 75 per cent of people.",
         "evidence": "Evidence: each component has an evidence level. Rely on the components with strong evidence; use the experimental and interpretive components only as a way into the conversation.",
-        "interpretation": "Interpretation: the archetypes and the cards are not measured. They are material for conversation, linked to what is measured.",
+        "interpretation": "Interpretation: the heritage roles and the cards are not measured. They are material for conversation, linked to what is measured.",
         "conversation": "Conversation: differences are the most interesting. Between reflex and self-image, between rest and pressure, between top and bottom value, between chosen card and measured balance. Ask for examples from work.",
         "limits": "Limits: the questions have not yet been tested in a pilot. Do not use the report for selection or appraisal."
       },
@@ -547,7 +547,7 @@
       "careOpposed": "In the two choices about failure, the goal weighed most once and the people once. Question: which situation makes the difference?",
       "cards": "The participant chose {prefer} as most appealing and {reject} as least appealing. Question: what draws you to the one, and what bothers you about the other?",
       "cardsBalance": "None of the chosen cards fits the measured balance ({group}). Question: do you recognise yourself more in the image you chose, or in what your answers show?",
-      "consistent": "The profile is internally consistent. Question: which of the archetypal images do you recognise, and which do you not?",
+      "consistent": "The profile is internally consistent. Question: which of the heritage roles do you recognise, and which do you not?",
       "compass": "Strongest part: {strong}; weakest: {weak}. Question: when do you miss {weak} in your work, and who around you brings it in?",
       "values": "At the top {top}, at the bottom {bottom}: two values that often clash. Question: where in your work do you notice that tension?",
       "overconfident": "In the judgment tasks the participant was {confidence}% sure on average, with {accuracy}% right. Where in the work does the participant sign off things without checking, and what would be a reason to check?",
@@ -722,39 +722,39 @@
         "question": "Do you recognise the style you fall back on under pressure? What helps you to choose consciously at such a moment?"
       },
       "card": {
-        "warrior": {
-          "prefer": "You feel drawn to the Warrior: persevering, discipline and taking up the fight for what matters.",
-          "reject": "You feel little for the Warrior. Perhaps you see fighting mainly as something that costs too much, or you prefer a path other than confrontation."
+        "falconer": {
+          "prefer": "You feel drawn to the Falconer: patience, long training and striking at exactly the right moment.",
+          "reject": "You feel little for the Falconer. Perhaps long preparation tests your patience, or you would rather act than wait for the right moment."
         },
-        "ruler": {
-          "prefer": "You feel drawn to the Ruler: keeping overview, taking responsibility and creating order.",
-          "reject": "You feel little for the Ruler. Perhaps power or control provokes resistance in you, or you prefer to leave control to others."
+        "caravan_leader": {
+          "prefer": "You feel drawn to the Caravan leader: seeing ahead, taking responsibility for the whole group and bringing everyone to the destination.",
+          "reject": "You feel little for the Caravan leader. Perhaps carrying responsibility for everyone weighs on you, or you prefer to leave direction to others."
         },
-        "explorer": {
-          "prefer": "You feel drawn to the Explorer: freedom, new horizons and going your own way.",
-          "reject": "You feel little for the Explorer. Perhaps you find stability and belonging more important than always something new."
+        "guide": {
+          "prefer": "You feel drawn to the Desert guide: reading the land and the stars, trusting your own judgment and finding a way where there is no road.",
+          "reject": "You feel little for the Desert guide. Perhaps you find a known road and good company more important than going your own way."
         },
-        "creator": {
-          "prefer": "You feel drawn to the Creator: making something new, turning imagination into something tangible.",
-          "reject": "You feel little for the Creator. Perhaps you prefer what works over what is new."
+        "diver": {
+          "prefer": "You feel drawn to the Pearl diver: courage, taking a risk and going deep for something of value.",
+          "reject": "You feel little for the Pearl diver. Perhaps you find the risk too high for an uncertain reward, or you prefer steady work to the one great find."
         },
-        "caregiver": {
-          "prefer": "You feel drawn to the Caregiver: being there for someone else, offering support, helping someone up.",
-          "reject": "You feel little for the Caregiver. Perhaps caring for others has become too much of a given for you, or perhaps it costs you too much."
+        "host": {
+          "prefer": "You feel drawn to the Host: generosity, making people feel welcome and giving before being asked.",
+          "reject": "You feel little for the Host. Perhaps always being available for others costs you too much, or you would rather be judged on your work than on your welcome."
         },
-        "rebel": {
-          "prefer": "You feel drawn to the Rebel: independent-minded, not accepting how things have always been done, renewing the rules.",
-          "reject": "You feel little for the Rebel. Perhaps you value what works and believe change should happen within the existing frameworks."
+        "elder": {
+          "prefer": "You feel drawn to the Elder: listening first, weighing what is said and giving counsel that brings people together.",
+          "reject": "You feel little for the Elder. Perhaps long deliberation feels slow to you, or you prefer deciding to mediating."
         },
-        "sage": {
-          "prefer": "You feel drawn to the Sage: understanding, reflecting and sharing knowledge.",
-          "reject": "You feel little for the Sage. Perhaps you prefer doing to thinking, or you find contemplation too detached."
+        "builder": {
+          "prefer": "You feel drawn to the Master builder: imagining something that does not exist yet and building it so that it lasts for those who come after.",
+          "reject": "You feel little for the Master builder. Perhaps you prefer improving what exists to starting something new, or long projects hold you back."
         },
-        "jester": {
-          "prefer": "You feel drawn to the Jester: lightness, humour and the ability to put things in perspective.",
-          "reject": "You feel little for the Jester. Perhaps you feel that serious matters deserve seriousness, or you find humour at work uncomfortable."
+        "poet": {
+          "prefer": "You feel drawn to the Poet: seeing things from another side, and saying what matters in words people remember, sometimes with wit.",
+          "reject": "You feel little for the Poet. Perhaps you trust plain facts more than fine words, or you find eloquence at work uncomfortable."
         },
-        "shadow": "In the tradition of Jung, an image you reject sometimes says as much as an image you choose: what strongly repels us often touches something we would rather not see in ourselves, or have not yet developed. That is an invitation to talk, not a conclusion.",
+        "shadow": "An image you reject sometimes says as much as an image you choose: what puts us off often touches something we would rather not see in ourselves, or have not yet developed. That is an invitation to talk, not a conclusion.",
         "question": "What draws you to the card you chose first? And what does it tell you that you rejected the other?"
       },
       "judgment": {
@@ -790,7 +790,7 @@
       "compass": "What it is: four ways of looking and deciding, inspired by Jung's four functions, measured as four separate scales.\n\nRatio and feeling are about deciding. They come from the Rational-Experiential Inventory (Pacini and Epstein), validated in the Netherlands by Witteman et al.: two independent thinking styles. Intuition and realism are about perceiving. Intuition is holistic perception, seeing the big picture and connections (Pretz et al., 2014). Realism is concrete and factual perception.\n\nUnlike in typologies, no one is a type: these are four scales. Realism as a separate scale is less well supported (evidence level moderate); the pilot tests whether intuition and realism hold up as two scales.\n\nHow to read it: look at the strongest and weakest part and ask for examples.",
       "pressure": "What it is: four conflict situations with rising time pressure and fewer and fewer options. Based on the dual-concern model of conflict management: concern for one's own interests and concern for those of the other (Blake and Mouton; De Dreu et al.).\n\nThe first choice is timed: what does someone really do in the first moment? The least likely choice was made without time pressure. The difference from the preference at rest shows what someone falls back on.\n\nHow to read it: one choice per situation is little; see it as an illustration, not as a score. Without time limits, this component is dropped.",
       "values": "What it is: the four higher-order values from Schwartz's theory of values: openness to change, self-enhancement, conservation and self-transcendence.\n\nThe participant chose each time between two values (forced choice). As a result, only the ranking within the person can be interpreted (ipsative), not the strength and not the comparison with others. That changes only with Thurstonian IRT after the pilot.\n\nHow to read it: values that sit opposite each other in the circle often clash. Tension between the top value and the work is a fruitful topic of conversation.",
-      "cards": "What it is: a reflection exercise. From eight cards with archetypal images, the participant chose two that appeal and two that repel.\n\nArchetypes come from Jung. Their empirical basis is contested; that is why this is not scored and not compared. In the Jungian tradition, rejection sometimes says as much as preference.\n\nHow to use it: ask what the participant sees in the image and why. Compare with the measured balance between agency and communion, and ask about recognition, not confirmation.",
+      "cards": "What it is: a reflection exercise. From eight cards, the participant chose two that appeal and two that do not. Each card shows a role from the heritage of the Arabian Peninsula, with an inward and an outward quality: the falconer, the caravan leader, the desert guide, the pearl diver, the host, the elder, the master builder and the poet.\n\nThe cards work as archetypal images, an idea that comes from Jung. Its empirical basis is contested; that is why this is not scored and not compared. A card that is rejected sometimes says as much as one that is chosen. The cards are roles, not virtues, and none is religious: a choice says nothing about someone's beliefs or character.\n\nHow to use it: ask what the participant sees in the image and why. A participant who did not grow up in the region may read a role differently; ask what it means to them. Compare with the measured balance between agency and communion, and ask about recognition, not confirmation.",
       "evidence": "What it is: for each component, how well it is supported, at three levels.\n\nConstruct: has the concept itself been well researched? Method: is this way of measuring supported (self-report is; quick image choice is not yet)? Items: the questions themselves; these are all new until the pilot tests them.\n\nUse: measurement is scored; indication is scored but with an experimental method; interpretation is never scored.",
       "rules": "What it is: the fixed rules by which the report links words to scores and chooses debrief questions.\n\nThe thresholds are deliberately simple and the same for everyone. They are not norms. After the pilot they will be revised on the basis of real data.",
       "provenance": "What it is: the technical data with which this report can be recalculated later.\n\nThe scoring version says which calculation rules were used to compute the scores; the itemset, which version of the questions. With a new scoring version, an old session can be recalculated.\n\nHow to use it: quote these data if you have a question about a result.",

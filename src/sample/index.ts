@@ -23,12 +23,12 @@ export const SAMPLE_CHOICES: Record<string, string | null> = {
   W1: "a", W2: "a", W3: "a", W4: "b", W5: "a", W6: "b", W7: "a", W8: "b",
   D1: "prob", D2: "prob", D3: "forc", D4: "forc",
   J1: "over", J2: "p25", J3: "nothing", J4: "complaints", J5: "none", J6: "none", J7: "none",
-  K1: "sage",
+  K1: "elder",
 };
 /** Confidence per judgment task, in percent: high throughout, so the sample shows overconfidence. */
 export const SAMPLE_CONFIDENCE: Record<string, number> = { J1: 75, J2: 100, J3: 75, J4: 100, J5: 75, J6: 75, J7: 100 };
 export const SAMPLE_LEAST: Record<string, string> = { D1: "avoid", D2: "forc", D3: "avoid", D4: "yield" };
-export const SAMPLE_SORT = { prefer: ["sage", "explorer"], reject: ["caregiver", "jester"] };
+export const SAMPLE_SORT = { prefer: ["elder", "guide"], reject: ["host", "poet"] };
 const RT: Record<string, number> = { J1: 21000, J2: 9000, J3: 16000, J4: 31000, J5: 24000, J6: 27000, J7: 12000, R1: 1612, R2: 1845, R3: 1540, R4: 1701, R5: 1590, D1: 14200, D2: 12100, D3: 9900, D4: 7800 };
 
 export function sampleSession(

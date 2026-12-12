@@ -18,14 +18,14 @@ describe("images for the reflex measurement", () => {
     expect(IMAGE_NAMES).toContain("square");
   });
 
-  it("every card of the card exercise has its own photo that exists", () => {
+  it("every card of the card exercise has its own image: a photo that exists, or a line drawing", () => {
     const cards = reg.items.flatMap((i) => i.cards ?? []);
     expect(cards.length).toBeGreaterThan(0);
     expect(new Set(cards.map((c) => c.image)).size).toBe(cards.length);
     for (const c of cards) {
       const path = CARD_PHOTOS[c.image];
-      expect(path, c.id).toBeTruthy();
-      expect(existsSync(`public${path}`), path).toBe(true);
+      if (path) expect(existsSync(`public${path}`), path).toBe(true);
+      else expect(IMAGE_NAMES as string[], c.id).toContain(c.image);
       expect(c.description.en && c.description.nl, c.id).toBeTruthy();
     }
   });

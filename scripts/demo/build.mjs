@@ -36,7 +36,7 @@ const css = (await readFile(resolve(root, "src/app/globals.css"), "utf8")).repla
 if (css.includes('"/fonts/')) throw new Error("The font was not embedded.");
 // Embed the card photos from public/cards: the demo has no server that serves public/.
 let script = js.outputFiles[0].text;
-for (const name of await readdir(resolve(root, "public/cards"))) {
+for (const name of await readdir(resolve(root, "public/cards")).catch(() => [])) {
   const data = (await readFile(resolve(root, "public/cards", name))).toString("base64");
   script = script.split(`"/cards/${name}"`).join(`"data:image/jpeg;base64,${data}"`);
 }

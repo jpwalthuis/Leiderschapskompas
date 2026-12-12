@@ -3173,11 +3173,11 @@
     },
     {
       "id": "K1",
-      "version": 2,
+      "version": 3,
       "phase": 5,
       "format": "card_sort",
-      "construct": "Archetypal preference and rejection (interpretation, not measurement)",
-      "framework": "Jungian archetypes as conversation material; preference and rejection as a best-worst choice",
+      "construct": "Preference and rejection among heritage roles (interpretation, not measurement)",
+      "framework": "Roles from the heritage of the Arabian Peninsula as conversation material, in the tradition of archetypal images; preference and rejection as a best-worst choice",
       "sources": [
         "jung",
         "pearson",
@@ -3189,43 +3189,43 @@
         "method": "experimental",
         "item": "new"
       },
-      "rationale": "Reflection exercise at the owner's request: from eight cards, the participant chooses a first and second preference and a first and second rejection. The cards are our own design. The construct is not supported well enough to measure (rules 2 and 3): the choices are never scored or compared, only shown to the coach as conversation material, alongside the measured agency/communion balance. Version 2 (2026-10-26): photos supplied by the owner instead of abstract emblems; the Connector card has been replaced by Rebel, because the eighth photo fits it better.",
+      "rationale": "Reflection exercise at the owner's request: from eight cards, the participant chooses a first and second preference and a first and second rejection. The cards are our own design. The construct is not supported well enough to measure (rules 2 and 3): the choices are never scored or compared, only shown to the coach as conversation material, alongside the measured agency/communion balance. Version 2 (2026-10-26): photos supplied by the owner instead of abstract emblems; the Connector card has been replaced by Rebel, because the eighth photo fits it better. Version 3 (2026-12-12): the cards are redesigned for Saudi Arabia as eight roles from the heritage of the Arabian Peninsula (falconer, caravan leader, desert guide, pearl diver, host, elder, master builder, poet). They are roles, not virtues, so that a card can be rejected without that being a moral statement, and none is religious, so that a choice cannot be read as a statement of belief (rule 13). Line drawings of objects are placeholders until images are commissioned. The set has not been reviewed by Saudi readers.",
       "question": {
         "nl": "Welke kaart spreekt je het meest aan?",
         "en": "Which card appeals to you most?"
       },
       "cards": [
         {
-          "id": "warrior",
+          "id": "falconer",
           "name": {
-            "nl": "Strijder",
-            "en": "Warrior"
+            "nl": "Valkenier",
+            "en": "Falconer"
           },
-          "image": "photo-warrior",
+          "image": "card-falconer",
           "inner": {
-            "nl": "Discipline",
-            "en": "Discipline"
+            "nl": "Geduld",
+            "en": "Patience"
           },
           "outer": {
-            "nl": "Daadkracht",
-            "en": "Decisiveness"
+            "nl": "Precisie",
+            "en": "Precision"
           },
           "pool": "agentic",
           "description": {
-            "nl": "Een klimmer trekt zich tegen de zon in omhoog langs een steile rotswand.",
-            "en": "A climber pulls himself up a steep rock face, facing into the sun."
+            "nl": "Een valk met kap zit op een gehandschoende hand.",
+            "en": "A hooded falcon sits on a gloved hand."
           }
         },
         {
-          "id": "ruler",
+          "id": "caravan_leader",
           "name": {
-            "nl": "Heerser",
-            "en": "Ruler"
+            "nl": "Karavaanleider",
+            "en": "Caravan leader"
           },
-          "image": "photo-ruler",
+          "image": "card-caravan-leader",
           "inner": {
-            "nl": "Overzicht",
-            "en": "Overview"
+            "nl": "Vooruitzien",
+            "en": "Foresight"
           },
           "outer": {
             "nl": "Regie",
@@ -3233,134 +3233,134 @@
           },
           "pool": "agentic",
           "description": {
-            "nl": "Een figuur in een rode mantel staat op een balkon en overziet een stad bij zonsondergang.",
-            "en": "A figure in a red cloak stands on a balcony, looking out over a city at sunset."
+            "nl": "Een rij kamelen trekt achter de leider aan over de duinen.",
+            "en": "A line of camels crosses the dunes behind its leader."
           }
         },
         {
-          "id": "explorer",
+          "id": "guide",
           "name": {
-            "nl": "Ontdekker",
-            "en": "Explorer"
+            "nl": "Woestijngids",
+            "en": "Desert guide"
           },
-          "image": "photo-explorer",
+          "image": "card-guide",
           "inner": {
             "nl": "Onafhankelijkheid",
             "en": "Independence"
           },
           "outer": {
-            "nl": "Avontuur",
-            "en": "Adventure"
+            "nl": "De weg vinden",
+            "en": "Finding the way"
           },
           "pool": "agentic",
           "description": {
-            "nl": "Een wandelaar met rugzak staat op een bergtop boven de wolken.",
-            "en": "A hiker with a backpack stands on a mountain top above the clouds."
+            "nl": "Eén ster staat boven de duinen, met daaronder een spoor van voetstappen.",
+            "en": "A single star stands above the dunes, with a trail of footsteps below."
           }
         },
         {
-          "id": "creator",
+          "id": "diver",
           "name": {
-            "nl": "Schepper",
-            "en": "Creator"
+            "nl": "Parelduiker",
+            "en": "Pearl diver"
           },
-          "image": "photo-creator",
+          "image": "card-diver",
           "inner": {
-            "nl": "Verbeelding",
-            "en": "Imagination"
+            "nl": "Moed",
+            "en": "Courage"
           },
           "outer": {
-            "nl": "Vernieuwing",
-            "en": "Innovation"
+            "nl": "De diepte in",
+            "en": "Going deep"
           },
           "pool": "agentic",
           "description": {
-            "nl": "Handen vormen klei op een draaiende pottenbakkersschijf.",
-            "en": "Hands shape clay on a spinning potter's wheel."
+            "nl": "Een open oesterschelp met een parel, met een touw dat ernaartoe afdaalt.",
+            "en": "An open oyster shell holds a pearl, with a rope leading down to it."
           }
         },
         {
-          "id": "caregiver",
+          "id": "host",
           "name": {
-            "nl": "Zorggever",
-            "en": "Caregiver"
+            "nl": "Gastheer",
+            "en": "Host"
           },
-          "image": "photo-caregiver",
+          "image": "card-host",
           "inner": {
-            "nl": "Aandacht",
-            "en": "Attentiveness"
+            "nl": "Vrijgevigheid",
+            "en": "Generosity"
           },
           "outer": {
-            "nl": "Steun",
-            "en": "Support"
+            "nl": "Welkom",
+            "en": "Welcome"
           },
           "pool": "communal",
           "description": {
-            "nl": "Een hand pakt een andere hand vast en helpt iemand omhoog.",
-            "en": "One hand takes hold of another and helps someone up."
+            "nl": "Een koffiepot met lange tuit staat naast drie kleine kopjes.",
+            "en": "A coffee pot with a long spout stands next to three small cups."
           }
         },
         {
-          "id": "rebel",
+          "id": "elder",
           "name": {
-            "nl": "Rebel",
-            "en": "Rebel"
+            "nl": "Oudste",
+            "en": "Elder"
           },
-          "image": "photo-rebel",
-          "inner": {
-            "nl": "Eigenzinnigheid",
-            "en": "Nonconformity"
-          },
-          "outer": {
-            "nl": "Regels vernieuwen",
-            "en": "Rewriting the rules"
-          },
-          "pool": "agentic",
-          "description": {
-            "nl": "Een figuur in een capuchontrui zit alleen op een muur vol graffiti boven de stad.",
-            "en": "A figure in a hoodie sits alone on a graffiti-covered wall above the city."
-          }
-        },
-        {
-          "id": "sage",
-          "name": {
-            "nl": "Wijze",
-            "en": "Sage"
-          },
-          "image": "photo-sage",
+          "image": "card-elder",
           "inner": {
             "nl": "Reflectie",
             "en": "Reflection"
           },
           "outer": {
-            "nl": "Kennis delen",
-            "en": "Sharing knowledge"
+            "nl": "Raad",
+            "en": "Counsel"
           },
-          "pool": "integrated",
+          "pool": "communal",
           "description": {
-            "nl": "Een figuur in een pij zit op een rots en leest in een boek, met uitzicht over het water.",
-            "en": "A figure in a monk's habit sits on a rock reading a book, looking out over the water."
+            "nl": "Kussens langs drie kanten van een zitkamer onder een boog.",
+            "en": "Cushions line three sides of a sitting room under an arch."
           }
         },
         {
-          "id": "jester",
+          "id": "builder",
           "name": {
-            "nl": "Nar",
-            "en": "Jester"
+            "nl": "Bouwmeester",
+            "en": "Master builder"
           },
-          "image": "photo-jester",
+          "image": "card-builder",
+          "inner": {
+            "nl": "Verbeelding",
+            "en": "Imagination"
+          },
+          "outer": {
+            "nl": "Bouwen voor later",
+            "en": "Making it last"
+          },
+          "pool": "integrated",
+          "description": {
+            "nl": "Een toren van leemsteen met driehoekige openingen staat naast een palm.",
+            "en": "A mud-brick tower with triangular openings rises beside a palm."
+          }
+        },
+        {
+          "id": "poet",
+          "name": {
+            "nl": "Dichter",
+            "en": "Poet"
+          },
+          "image": "card-poet",
           "inner": {
             "nl": "Relativeren",
             "en": "Perspective"
           },
           "outer": {
-            "nl": "Humor",
-            "en": "Humour"
+            "nl": "Woorden die blijven",
+            "en": "Words that stay"
           },
           "pool": "integrated",
           "description": {
-            "nl": "Iemand springt met gespreide armen uitgelaten op in een zonnig veld.",
-            "en": "Someone leaps joyfully into the air with arms spread wide in a sunny field."
+            "nl": "Een rietpen ligt naast regels van een gedicht.",
+            "en": "A reed pen rests beside lines of verse."
           }
         }
       ],
@@ -3516,6 +3516,15 @@
       "field": "options.forc",
       "previous": "I refute it immediately and put the facts on the table.",
       "reason": "Idiom or phrasal verb replaced with plain wording, for readers who use English as a second language."
+    },
+    {
+      "id": "K1",
+      "version": 3,
+      "date": "2026-12-12",
+      "language": "en",
+      "field": "cards",
+      "previous": "Eight archetype cards with photos: Warrior, Ruler, Explorer, Creator, Caregiver, Rebel, Sage, Jester.",
+      "reason": "Redesigned for Saudi Arabia as roles from the heritage of the Arabian Peninsula."
     }
   ]
 }

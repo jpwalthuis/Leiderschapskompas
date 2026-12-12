@@ -218,6 +218,9 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
 .quote[data-part="summary"] { border-left-color: var(--accent); }
 .quote p { margin: 0; line-height: 1.5; }
 
+.card-drawing { display: block; width: 100%; height: 100%; }
+.card-drawing svg { display: block; width: 100%; height: 100%; padding: 12%; }
+
 /* Card exercise (phase 5): two columns on a phone, four on an unfolded foldable. */
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 @media (min-width: 640px) { .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }

@@ -198,16 +198,16 @@ describe("rule 3: archetypes as interpretation, not measurement", () => {
 
   it("shows the participant's card choices in their own order", () => {
     const c = blocks(section(report(), "participant", "archetypes"), "cards")[0];
-    expect(c.prefer.map((x) => x.id)).toEqual(["sage", "explorer"]);
-    expect(c.reject.map((x) => x.id)).toEqual(["caregiver", "jester"]);
+    expect(c.prefer.map((x) => x.id)).toEqual(["elder", "guide"]);
+    expect(c.reject.map((x) => x.id)).toEqual(["host", "poet"]);
   });
 
   it("names the cards of that pool for the measured balance, in the reader's language", () => {
     const s = section(report(), "participant", "archetypes");
     const t = texts([s]).find((x) => x.key.startsWith("report.archetypes.balance."))!;
     expect(t.key).toBe("report.archetypes.balance.agentic");
-    expect(en(t)).toContain("Warrior, Ruler, Explorer, Creator and Rebel");
-    expect(nl(t)).toContain("Strijder, Heerser, Ontdekker, Schepper en Rebel");
+    expect(en(t)).toContain("Falconer, Caravan leader, Desert guide and Pearl diver");
+    expect(nl(t)).toContain("Valkenier, Karavaanleider, Woestijngids en Parelduiker");
   });
 
   it("without the card exercise: only the balance, and the notice that the exercise was not done", () => {
@@ -295,8 +295,8 @@ describe("debrief questions for the coach", () => {
 
   it("names the chosen cards in the reader's language", () => {
     const q = texts([section(report(), "coach", "debriefQuestions")]).find((x) => x.key === "report.question.cards")!;
-    expect(en(q)).toContain("Sage");
-    expect(nl(q)).toContain("Wijze");
+    expect(en(q)).toContain("Elder");
+    expect(nl(q)).toContain("Oudste");
   });
 
   it("asks about a large difference between reflex and self-image", () => {
@@ -437,8 +437,8 @@ describe("what this could mean", () => {
   it("the cards get an interpretation per chosen card", () => {
     const b = blocks(section(report(), "participant", "archetypes"), "meaning")[0];
     expect(b.paragraphs.map((x) => x.key)).toEqual([
-      "report.meaning.card.sage.prefer", "report.meaning.card.explorer.prefer",
-      "report.meaning.card.caregiver.reject", "report.meaning.card.jester.reject", "report.meaning.card.shadow",
+      "report.meaning.card.elder.prefer", "report.meaning.card.guide.prefer",
+      "report.meaning.card.host.reject", "report.meaning.card.poet.reject", "report.meaning.card.shadow",
     ]);
   });
 

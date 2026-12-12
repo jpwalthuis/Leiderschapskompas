@@ -88,4 +88,8 @@
 | 2026-12-12 | Signature Orange is used once: the mark on a notice that needs attention | Kit rule: orange is punctuation, at most two instances in view |
 | 2026-12-12 | Chart series are Deep Emerald and Deep Navy (dark: Jade and Sky) | The only kit pairs that separate for colour-blind readers and reach 3:1. They miss the validator's lightness and chroma bands, so charts keep a legend, direct labels and a table |
 | 2026-12-12 | Dark mode uses the kit's navy surfaces with white text and jade accents | Kit rule: surfaces decide text colour |
+| 2026-12-12 | The card exercise is redesigned for Saudi Arabia: eight roles from the heritage of the Arabian Peninsula (falconer, caravan leader, desert guide, pearl diver, host, elder, master builder, poet) replace the eight archetype cards. K1 becomes version 3 | Owner's decision. The earlier names (Rebel, Ruler, Jester) could read badly locally |
+| 2026-12-12 | The cards are roles, not virtues, and none is religious | The exercise asks for two rejections: a virtue or a religious value cannot be rejected comfortably, and a religious card would turn a choice into a statement of belief, which is sensitive data under the PDPL (rule 13). A test enforces this |
+| 2026-12-12 | Pools: four agentic roles, two communal, two integrated (was five, one, two) | A communal balance now fits more than one card |
+| 2026-12-12 | Card images are line drawings of objects, without people, as placeholders; the owner's photos of the archetype cards are removed | No images exist yet for the heritage roles. To be commissioned and reviewed by Saudi readers, together with the Arabic card names |
 

@@ -180,3 +180,20 @@ describe("rule 9: a changed text is a new version and the earlier text is kept",
     for (const h of history) expect(current.includes(JSON.stringify(h.previous)), h.id).toBe(false);
   });
 });
+
+describe("card exercise: heritage roles for Saudi Arabia", () => {
+  const cards = (register as unknown as ItemRegister).items.find((i) => i.format === "card_sort")!.cards!;
+
+  it("has eight cards, with agentic, communal and integrated roles", () => {
+    expect(cards).toHaveLength(8);
+    const count = (pool: string) => cards.filter((c) => c.pool === pool).length;
+    expect([count("agentic"), count("communal"), count("integrated")]).toEqual([4, 2, 2]);
+  });
+
+  it("rule 13: no card is religious, so a choice cannot be read as a statement of belief", () => {
+    const text = JSON.stringify(cards).toLowerCase();
+    for (const word of ["islam", "muslim", "relig", "faith", "prayer", "mosque", "imam", "sheikh", "quran", "prophet", "geloof", "gebed", "moskee"]) {
+      expect(text, word).not.toContain(word);
+    }
+  });
+});

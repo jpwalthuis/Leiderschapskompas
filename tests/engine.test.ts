@@ -334,7 +334,7 @@ describe("vignettes: most and least", () => {
 describe("card exercise (phase 5, reflection)", () => {
   const k = () => item("K1");
   const order = () => optionOrder(k(), 42);
-  const sort = { prefer: ["sage", "creator"], reject: ["ruler", "jester"] };
+  const sort = { prefer: ["elder", "builder"], reject: ["caravan_leader", "poet"] };
 
   it("is the last phase before the end, with its own intro", () => {
     const st = buildSteps(reg, 42);
@@ -354,19 +354,19 @@ describe("card exercise (phase 5, reflection)", () => {
   });
 
   it("records two preferences and two rejections; the value is the first preference", () => {
-    const a = makeAnswer(session(), k(), { value: "sage", sort, response_time_ms: 20000, order: order(), now: NOW });
-    expect(a).toMatchObject({ response_format: "sort", value: "sage", sort, timed_out: false, time_limit_ms: null });
+    const a = makeAnswer(session(), k(), { value: "elder", sort, response_time_ms: 20000, order: order(), now: NOW });
+    expect(a).toMatchObject({ response_format: "sort", value: "elder", sort, timed_out: false, time_limit_ms: null });
     expect(checkAnswer(a)).toEqual([]);
   });
 
   it.each([
     ["without a sort", undefined],
-    ["with one preference", { prefer: ["sage"], reject: ["ruler", "jester"] }],
-    ["with a card twice", { prefer: ["sage", "creator"], reject: ["sage", "jester"] }],
-    ["with an unknown card", { prefer: ["sage", "creator"], reject: ["ruler", "magician"] }],
-    ["when the value is not the first preference", { prefer: ["creator", "sage"], reject: ["ruler", "jester"] }],
+    ["with one preference", { prefer: ["elder"], reject: ["caravan_leader", "poet"] }],
+    ["with a card twice", { prefer: ["elder", "builder"], reject: ["elder", "poet"] }],
+    ["with an unknown card", { prefer: ["elder", "builder"], reject: ["caravan_leader", "magician"] }],
+    ["when the value is not the first preference", { prefer: ["builder", "elder"], reject: ["caravan_leader", "poet"] }],
   ])("refuses an answer %s", (_n, s) => {
-    expect(() => makeAnswer(session(), k(), { value: "sage", sort: s, response_time_ms: 20000, order: order(), now: NOW })).toThrow();
+    expect(() => makeAnswer(session(), k(), { value: "elder", sort: s, response_time_ms: 20000, order: order(), now: NOW })).toThrow();
   });
 
   it("cannot have a time-out", () => {
@@ -374,8 +374,8 @@ describe("card exercise (phase 5, reflection)", () => {
   });
 
   it("checkAnswer reports an incomplete sort", () => {
-    const a = makeAnswer(session(), k(), { value: "sage", sort, response_time_ms: 20000, order: order(), now: NOW });
-    expect(checkAnswer({ ...a, sort: { prefer: ["sage"], reject: [] } })).toContain("sort incomplete");
+    const a = makeAnswer(session(), k(), { value: "elder", sort, response_time_ms: 20000, order: order(), now: NOW });
+    expect(checkAnswer({ ...a, sort: { prefer: ["elder"], reject: [] } })).toContain("sort incomplete");
   });
 
   it("other question formats have no sort", () => {
