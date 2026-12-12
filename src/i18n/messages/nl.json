@@ -234,7 +234,9 @@
       "balance": {
         "frustrated": "gefrustreerd",
         "satisfied": "vervuld"
-      }
+      },
+      "saving": "PDF wordt gemaakt…",
+      "saveFailed": "De pdf kon niet worden opgeslagen. Probeer het opnieuw, of open de test in een browser op een computer."
     },
     "label": {
       "agency": "Daadkracht",

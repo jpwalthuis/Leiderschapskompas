@@ -17,7 +17,7 @@ def stars(seed, n=26, ymax=230, avoid=None):
     return "".join(out)
 
 def frame(body, seed, sky=True, ymax=230, avoid=None):
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500" role="img">
 <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{NN}"/><stop offset=".55" stop-color="{NV}"/><stop offset="1" stop-color="{NH}"/></linearGradient></defs>
 <rect width="400" height="500" fill="url(#g)"/>
 {stars(seed, ymax=ymax, avoid=avoid) if sky else ""}

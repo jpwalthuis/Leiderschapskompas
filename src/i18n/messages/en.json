@@ -234,7 +234,9 @@
       "balance": {
         "frustrated": "frustrated",
         "satisfied": "satisfied"
-      }
+      },
+      "saving": "Preparing the PDF…",
+      "saveFailed": "The PDF could not be saved. Try again, or open the test in a browser on a computer."
     },
     "label": {
       "agency": "Agency",

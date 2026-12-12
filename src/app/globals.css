@@ -57,8 +57,9 @@
   color-scheme: light;
 }
 
+/* A page can ask for the light colours with data-theme="light": the PDF of the report is always light. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #06172b;          /* Night Navy */
     --surface: #0b2038;     /* Deep Navy */
     --ink: #ffffff;         /* 16.3:1 on navy */
