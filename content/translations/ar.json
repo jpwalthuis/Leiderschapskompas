@@ -5,7 +5,7 @@
     "target_language": "ar",
     "exported_at": "2026-12-12",
     "scoring_version": "2.1.0",
-    "entries": 751,
+    "entries": 752,
     "words_in_english": 9010
   },
   "how_to_fill_in": [
@@ -141,7 +141,7 @@
         "{seconds}"
       ],
       "note": "First screen of the test.",
-      "ar": "الاستجابة السريعة: ست كلمات، لكل منها صورتان. والاختيار خلال {seconds} ثانية."
+      "ar": "الاستجابة السريعة: ست كلمات، لكل منها صورتان. والاختيار خلال {seconds} [seconds: few=ثوانٍ | other=ثانية]."
     },
     {
       "id": "ui:session.welcome.phase2",
@@ -242,7 +242,7 @@
         "{seconds}"
       ],
       "note": "Introduction before each of the five phases.",
-      "ar": "ستظهر لك كلمة وصورتان تجريديتان. والمطلوب خلال {seconds} ثانية النقر على الصورة الأنسب للكلمة. لا توجد إجابة صحيحة أو خاطئة، والتأخر في الاختيار يُعدّ إجابة أيضًا."
+      "ar": "ستظهر لك كلمة وصورتان تجريديتان. والمطلوب خلال {seconds} [seconds: few=ثوانٍ | other=ثانية] النقر على الصورة الأنسب للكلمة. لا توجد إجابة صحيحة أو خاطئة، والتأخر في الاختيار يُعدّ إجابة أيضًا."
     },
     {
       "id": "ui:session.intro.1.extra",
@@ -533,7 +533,7 @@
         "{options}"
       ],
       "note": "Phase 3: a conflict situation under time pressure.",
-      "ar": "{seconds} ثانية · {options} خيارات"
+      "ar": "{seconds} [seconds: few=ثوانٍ | other=ثانية] · {options} [options: few=خيارات | other=خيارًا]"
     },
     {
       "id": "ui:session.vignette.metaNoTime",
@@ -543,7 +543,7 @@
         "{options}"
       ],
       "note": "Phase 3: a conflict situation under time pressure.",
-      "ar": "{options} خيارات"
+      "ar": "{options} [options: few=خيارات | other=خيارًا]"
     },
     {
       "id": "ui:session.vignette.mostQuestion",
@@ -846,11 +846,22 @@
       "ar": "100% · يقين تام"
     },
     {
-      "id": "ui:report.and",
+      "id": "ui:report.listEnd",
       "group": "interface",
-      "en": "and",
-      "note": "Participant report.",
-      "ar": "و"
+      "en": "{list} and {last}",
+      "placeholders": [
+        "{list}",
+        "{last}"
+      ],
+      "note": "Participant report. Ends a list: {list} is \"A, B\" and {last} is \"C\". Added by the developer from translator note 4.2: و attaches to the next word.",
+      "ar": "{list} و{last}"
+    },
+    {
+      "id": "ui:report.listComma",
+      "group": "interface",
+      "en": ", ",
+      "note": "Participant report. Separator between the items of a list. Added by the developer.",
+      "ar": "، "
     },
     {
       "id": "ui:report.yes",

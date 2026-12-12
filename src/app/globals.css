@@ -464,7 +464,8 @@ button:focus-visible, .button:focus-visible { outline: 3px solid var(--accent); 
 /*
  * These keep left and right the same in every language: the two images of the reflex choice ("left image",
  * arrow keys), the energy axis and the needs balance (the report says "to the left" and "to the right"),
- * and the values circle (opposite values sit opposite each other).
+ * the pressure course (pressure rises "from left to right"), and the values circle (opposite values sit opposite
+ * each other).
  */
-.pair, .axis-line, .axis-poles, .balance-row, .value-circle, .chart svg { direction: ltr; }
+.pair, .axis-line, .axis-poles, .balance-row, .value-circle, .pressure-course, .chart svg { direction: ltr; }
 [dir="rtl"] .value-cell, [dir="rtl"] .axis-poles > *, [dir="rtl"] .balance-name { unicode-bidi: plaintext; }

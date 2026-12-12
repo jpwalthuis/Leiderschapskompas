@@ -59,7 +59,7 @@ export function translateText(x: Text, language: Language): string {
     Object.entries(x.values ?? {}).map(([k, w]) => {
       if (!Array.isArray(w)) return [k, one(w)];
       const parts = w.map(one);
-      return [k, parts.length <= 1 ? parts.join("") : `${parts.slice(0, -1).join(", ")} ${translate("report.and", {}, language)} ${parts.at(-1)}`];
+      return [k, parts.length <= 1 ? parts.join("") : translate("report.listEnd", { list: parts.slice(0, -1).join(translate("report.listComma", {}, language)), last: parts.at(-1)! }, language)];
     }),
   );
   return translate(x.key, values, language);

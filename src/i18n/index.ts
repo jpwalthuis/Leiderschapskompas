@@ -22,13 +22,25 @@ export function isLanguage(value: unknown): value is Language {
   return typeof value === "string" && (LANGUAGES as string[]).includes(value);
 }
 
-/** Translate a key, filling {placeholders} from `values`. Throws on a missing key, so gaps surface in tests. */
+/**
+ * Translate a key, filling {placeholders} from `values`. Throws on a missing key, so gaps surface in tests.
+ *
+ * A text can also pick a word by the size of a number, for languages where the noun changes with the count:
+ * `[seconds: few=ثوانٍ | other=ثانية]` gives the `few` word when `seconds` is 3 to 10 in Arabic. The categories are
+ * those of the language (zero, one, two, few, many, other); `other` is the fallback and must be present.
+ */
 export function t(key: string, values: Record<string, string | number> = {}, language: Language = DEFAULT_LANGUAGE): string {
   const text = key
     .split(".")
     .reduce<unknown>((node, part) => (node && typeof node === "object" ? (node as Record<string, unknown>)[part] : undefined), MESSAGES[language]);
   if (typeof text !== "string") throw new Error(`Missing translation: ${language}:${key}`);
-  return text.replace(/\{(\w+)\}/g, (_, name: string) => String(values[name] ?? `{${name}}`));
+  const rules = new Intl.PluralRules(language);
+  return text
+    .replace(/\[(\w+):([^\]]+)\]/g, (_, name: string, forms: string) => {
+      const options = Object.fromEntries(forms.split("|").map((f) => f.split("=").map((x) => x.trim()) as [string, string]));
+      return options[rules.select(Number(values[name]))] ?? options.other ?? "";
+    })
+    .replace(/\{(\w+)\}/g, (_, name: string) => String(values[name] ?? `{${name}}`));
 }
 
 /**

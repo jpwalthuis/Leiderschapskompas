@@ -580,3 +580,16 @@ describe("judgment module in the reports", () => {
     expect(row("empowering")).toMatchObject({ method: "moderate", use: "measurement" });
   });
 });
+
+describe("lists in the reader's language", () => {
+  const t = texts([section(report(), "participant", "archetypes")]).find((x) => x.key === "report.archetypes.balance.agentic")!;
+
+  it("English and Dutch: commas and a separate last word", () => {
+    expect(en(t)).toContain("Falconer, Caravan leader, Desert guide and Pearl diver");
+    expect(nl(t)).toContain("Valkenier, Karavaanleider, Woestijngids en Parelduiker");
+  });
+
+  it("Arabic: the Arabic comma, and و joined to the last item without a space", () => {
+    expect(translateText(t, "ar")).toContain("الصقّار، قائد القافلة، دليل الصحراء وغوّاص اللؤلؤ");
+  });
+});

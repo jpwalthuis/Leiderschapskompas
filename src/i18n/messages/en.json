@@ -154,7 +154,8 @@
     }
   },
   "report": {
-    "and": "and",
+    "listEnd": "{list} and {last}",
+    "listComma": ", ",
     "yes": "yes",
     "no": "no",
     "interpretation": "Interpretation, not measurement",

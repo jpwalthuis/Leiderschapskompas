@@ -30,8 +30,9 @@ function take(id, english) {
   const entry = byId.get(id);
   if (!entry) return problems.push(`${id}: missing (the item may have a newer version than the file)`), "";
   byId.delete(id);
-  const text = typeof entry[language] === "string" ? entry[language].trim() : "";
-  if (!text) problems.push(`${id}: empty`);
+  // Kept exactly as written: a list separator ends in a space.
+  const text = typeof entry[language] === "string" ? entry[language] : "";
+  if (!text.trim()) problems.push(`${id}: empty`);
   if (entry.en !== english) problems.push(`${id}: the English text differs from the app`);
   if (placeholders(text) !== placeholders(english)) problems.push(`${id}: placeholders differ`);
   if (numbers(text) !== numbers(english)) problems.push(`${id}: numbers differ`);

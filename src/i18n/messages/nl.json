@@ -154,7 +154,8 @@
     }
   },
   "report": {
-    "and": "en",
+    "listEnd": "{list} en {last}",
+    "listComma": ", ",
     "yes": "ja",
     "no": "nee",
     "interpretation": "Duiding, geen meting",

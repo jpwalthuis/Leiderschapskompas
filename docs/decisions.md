@@ -100,4 +100,8 @@
 | 2026-12-12 | Arabic uses IBM Plex Sans Arabic, self-hosted, as on the xlrAID website; layout mirrors through logical CSS properties | One brand; no font host outside the product |
 | 2026-12-12 | The reflex image pair, the energy axis, the needs balance and the values circle keep left and right in Arabic | The report text says "to the left" and "to the right", and the image choice uses the left and right arrow keys |
 | 2026-12-12 | The reading-time limit of a scenario is computed from the Arabic word count with the same words-per-minute as English | Not verified for Arabic: Arabic words carry more per word. To be checked in the pilot |
+| 2026-12-12 | The translator's notes are kept in `content/translations/ar-notes.md`; three developer flags from them are applied | Term sheet, the 98 entries with a masculine generic form, and open points for the native reviewer and the owner |
+| 2026-12-12 | A text can choose a word by the size of a number (`[seconds: few=… \| other=…]`), using the plural categories of the language | Arabic nouns change with the count: "5 seconds" and "24 seconds" take different forms. Applied to seconds and options |
+| 2026-12-12 | Lists in the report are joined per language (`report.listEnd`, `report.listComma`) | Arabic uses its own comma and attaches و to the last item without a space |
+| 2026-12-12 | The pressure course also keeps left to right in Arabic | Its note says pressure rises "from left to right" |
 

@@ -117,3 +117,15 @@ describe("Arabic", () => {
     expect(t("app.owner", {}, "ar")).toBe("xlrAID");
   });
 });
+
+describe("words that change with the count", () => {
+  it("Arabic: 3 to 10 seconds take the plural, 11 and more the singular", () => {
+    expect(t("session.welcome.phase1", { seconds: 5 }, "ar")).toContain("5 ثوانٍ");
+    expect(t("session.vignette.meta", { seconds: 24, options: 4 }, "ar")).toBe("24 ثانية · 4 خيارات");
+    expect(t("session.vignette.meta", { seconds: 8, options: 12 }, "ar")).toBe("8 ثوانٍ · 12 خيارًا");
+  });
+
+  it("leaves no selector behind in any text", () => {
+    for (const language of LANGUAGES) expect(t("session.vignette.meta", { seconds: 20, options: 3 }, language)).not.toMatch(/[[\]|]/);
+  });
+});
