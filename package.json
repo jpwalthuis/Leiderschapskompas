@@ -15,7 +15,8 @@
     "check": "npm run lint && npm run typecheck && npm run test",
     "e2e": "playwright test",
     "demo": "node scripts/demo/build.mjs",
-    "cards": "node scripts/cards/print.mjs"
+    "cards": "node scripts/cards/print.mjs",
+    "translation:export": "node scripts/i18n/export.mjs"
   },
   "dependencies": {
     "next": "16.3.8",
