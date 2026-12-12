@@ -1,25 +1,28 @@
 # Leiderschapskompas
 
-Persoonlijkheidstest voor coaches: persoonlijkheid, leiderschap en drijfveren, gemeten met onderbouwde kaders en een experimentele reflexmeting.
+Personality test for coaches: personality, leadership and drivers, measured with evidence-based frameworks and an experimental reflex measurement.
 
-- `CLAUDE.md`: harde regels en werkwijze voor ontwikkeling.
-- `docs/bouwplan.md`: fasen en volgorde.
-- `docs/datamodel.md`: tabellen, rollen en privacy.
-- `docs/beslissingen.md`: genomen besluiten.
-- `content/itemregister.json`: alle vragen met verantwoording.
-- `prototype/leiderschapskompas.html`: klikbaar prototype, open in een browser.
+- `CLAUDE.md`: hard rules and working practice for development.
+- `docs/build-plan.md`: phases and order.
+- `docs/data-model.md`: tables, roles and privacy.
+- `docs/decisions.md`: decisions taken.
+- `docs/glossary.md`: the Dutch terms used earlier and their English names in the code.
+- `content/item-register.json`: all questions with their rationale, in English and Dutch.
+- `prototype/leiderschapskompas.html`: clickable prototype (Dutch), open in a browser.
 
-Status: prototype. De vragen zijn nog niet psychometrisch getoetst.
+The interface is in English, and in Dutch when the browser prefers Dutch.
 
-## Lokaal draaien
+Status: prototype. The questions have not yet been psychometrically tested.
+
+## Running locally
 
 ```bash
 npm ci
-npm run dev      # ontwikkelserver op http://localhost:3000
-npm run check    # lint, typen en tests
-npm run e2e      # volledige afname in een browser (na npm run build)
-npm run demo     # dist/demo.html: de afname als één los bestand, om te laten proberen
-npm run build    # productiebuild
+npm run dev      # development server on http://localhost:3000
+npm run check    # lint, types and tests
+npm run e2e      # full session in a browser (after npm run build)
+npm run demo     # dist/demo.html: the session as a single standalone file, for others to try
+npm run build    # production build
 ```
 
-CI draait dezelfde controles op elke pull request.
+CI runs the same checks on every pull request.

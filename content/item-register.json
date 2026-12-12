@@ -1,0 +1,2703 @@
+{
+  "schema_version": 3,
+  "status": "prototype, not validated",
+  "languages": [
+    "en",
+    "nl"
+  ],
+  "sources": {
+    "bakan": {
+      "citation": "Bakan, D. (1966). The Duality of Human Existence.",
+      "note": "Introduces agency and communion as two fundamental modalities."
+    },
+    "abele": {
+      "citation": "Abele, A. E. & Wojciszke, B. (2007; 2014). Dual Perspective Model; review of the 'Big Two'.",
+      "note": "Agency and communion as fundamental content dimensions, widely replicated."
+    },
+    "helgeson": {
+      "citation": "Helgeson, V. S. (1994). Unmitigated agency and unmitigated communion: an analysis of the negative components of masculinity and femininity.",
+      "note": "Links agency/communion to the traditional masculine/feminine distinction."
+    },
+    "bfi2": {
+      "citation": "Soto, C. J. & John, O. P. (2017). The Next Big Five Inventory (BFI-2). JPSP.",
+      "note": "Extraversion as a validated Big Five dimension."
+    },
+    "mcgowan": {
+      "citation": "McGowan, D. What Is Wrong with Jung?",
+      "note": "Critical of Jung's archetypes, but treats introversion/extraversion as the empirically testable part of Jung's work."
+    },
+    "sdt": {
+      "citation": "Deci, E. L. & Ryan, R. M. (2000); Ryan & Deci (2017). Self-Determination Theory.",
+      "note": "Autonomy, competence and relatedness as basic psychological needs."
+    },
+    "bpnsfs": {
+      "citation": "Chen, B. et al. (2015). BPNSFS; Olafsen, Halvari & Frølund (2021) work version; Norwegian validation (2022).",
+      "note": "Need satisfaction and need frustration are strongly and oppositely related to vitality."
+    },
+    "schwartz": {
+      "citation": "Schwartz, S. H. (2012). An Overview of the Schwartz Theory of Basic Values.",
+      "note": "Validity of the values theory supported with data from 82 countries."
+    },
+    "pvq": {
+      "citation": "Schwartz, S. H. et al. (2001). Portrait Values Questionnaire. J. Cross-Cult. Psych. 32, 519-542.",
+      "note": "Values measured through concrete, less abstract descriptions."
+    },
+    "dutch": {
+      "citation": "De Dreu, Evers, Beersma, Kluwer & Nauta (2001). J. Organizational Behavior 22(6), 645-668.",
+      "note": "Five conflict strategies; good to excellent psychometrics; self, opponent and observer reports converge for problem solving, forcing and yielding, not for avoiding."
+    },
+    "tk": {
+      "citation": "Thomas, K. W. & Kilmann, R. H. (1974); Kilmann & Thomas (1977).",
+      "note": "Five conflict modes based on concern for one's own and the other's interests. The model is free to use; the TKI items and name are protected."
+    },
+    "vignet": {
+      "citation": "Int. J. Conflict Management (2018). Validity of self-reported conflict handling preferences.",
+      "note": "The DUTCH predicted 4 of 5 styles in vignette choices; only forcing predicted behaviour in a role play."
+    },
+    "tirt": {
+      "citation": "Brown, A. & Maydeu-Olivares, A. (2011) EPM 71(3); (2013) Psychological Methods 18(1).",
+      "note": "Thurstonian IRT resolves the problems of ipsative scores in forced-choice formats."
+    },
+    "projectief": {
+      "citation": "Lilienfeld, S. O., Wood, J. M. & Garb, H. N. (2000). The scientific status of projective techniques.",
+      "note": "Limited validity and incremental value of projective techniques."
+    },
+    "iat": {
+      "citation": "Carpenter, T. P., Goedderz, A. & Lai, C. K. (2023). PSPB 49(9).",
+      "note": "A single implicit association session is too noisy for a trait estimate; aggregating across sessions helps."
+    },
+    "pearson": {
+      "citation": "Pearson, C. S. & Marr, H. K. Pearson-Marr Archetype Indicator (PMAI), CAPT.",
+      "note": "Twelve archetypes. The instrument is protected; only the concept is used here, as interpretation."
+    },
+    "blueprint": {
+      "citation": "Assessment Architectuur (internal document), p. 2: mapping of archetypes onto agentic / communal / integrated.",
+      "note": "Own hypothesis, not empirically tested."
+    },
+    "rei": {
+      "citation": "Pacini, R. & Epstein, S. (1999). Rational-Experiential Inventory (REI). Journal of Personality and Social Psychology 76(6).",
+      "note": "Rational and experiential (intuitive) thinking style as two independent preferences."
+    },
+    "witteman": {
+      "citation": "Witteman, C., Van den Bercken, J., Claes, L. & Godoy, A. (2009). Assessing rational and intuitive thinking styles. European Journal of Psychological Assessment 25(1), 39-47.",
+      "note": "Dutch sample (N = 774): rational and intuitive style are independent and reliably measurable."
+    },
+    "mccrae89": {
+      "citation": "McCrae, R. R. & Costa, P. T. (1989). Reinterpreting the Myers-Briggs Type Indicator from the perspective of the five-factor model. Journal of Personality 57(1), 17-40.",
+      "note": "Jung's types are not separate types but dimensions; sensing versus intuitive perception coincides with openness (Big Five)."
+    },
+    "brysbaert": {
+      "citation": "Brysbaert, M. (2019). How many words do we read per minute? A review and meta-analysis of reading rate. Journal of Memory and Language 109.",
+      "note": "Average silent reading rate across all studies: 238 words per minute."
+    },
+    "louviere": {
+      "citation": "Louviere, J. J., Flynn, T. N. & Marley, A. A. J. (2015). Best-Worst Scaling: Theory, Methods and Applications. Cambridge University Press.",
+      "note": "Choosing the most and least fitting option yields more information per question than a single choice."
+    },
+    "cao": {
+      "citation": "Cao, M. & Drasgow, F. (2019). Does forcing reduce faking? A meta-analytic review of forced-choice personality measures in high-stakes situations. Journal of Applied Psychology 104(11), 1347-1368.",
+      "note": "Forced choice between equally desirable options makes socially desirable responding harder."
+    },
+    "jung": {
+      "citation": "Jung, C. G. (1959). The Archetypes and the Collective Unconscious. Collected Works, Vol. 9.1.",
+      "note": "Archetypes as universal images and patterns. The empirical basis is contested; therefore used only as interpretation and conversation material."
+    },
+    "pretz": {
+      "citation": "Pretz, J. E., Brookings, J. B., Carlson, L. A., Humbert, T. K., Roy, M., Jones, M. & Memmert, D. (2014). Development and validation of a new measure of intuition: The Types of Intuition Scale. Journal of Behavioral Decision Making. doi:10.1002/bdm.1820",
+      "note": "Intuition is multifaceted: holistic (the big picture, abstract connections), inferential (automated experience) and affective (based on feelings). Basis for intuition as a scale of its own, separate from feeling."
+    }
+  },
+  "items": [
+    {
+      "id": "R1",
+      "version": 3,
+      "phase": 1,
+      "format": "image_choice",
+      "construct": "Agentic versus communal association",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "projectief",
+        "iat"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "The construct is strongly supported. The measurement method (rapid image choice) is not: projective and implicit methods have limited reliability. It is therefore reported only as a reflex indication alongside the self-report on the same construct, never as a stand-alone result. Version 2: time limit raised from 2 to 3 seconds after feedback from the owner (too fast). Version 3: 5 seconds, the owner's choice (2026-10-26).",
+      "word": {
+        "nl": "Weerstand",
+        "en": "Resistance"
+      },
+      "image_agentic": "wall",
+      "image_communal": "knot",
+      "time_limit_s": 5
+    },
+    {
+      "id": "R2",
+      "version": 3,
+      "phase": 1,
+      "format": "image_choice",
+      "construct": "Agentic versus communal association",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "projectief",
+        "iat"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "The construct is strongly supported. The measurement method (rapid image choice) is not: projective and implicit methods have limited reliability. It is therefore reported only as a reflex indication alongside the self-report on the same construct, never as a stand-alone result. Version 2: time limit raised from 2 to 3 seconds after feedback from the owner (too fast). Version 3: 5 seconds, the owner's choice (2026-10-26).",
+      "word": {
+        "nl": "Succes",
+        "en": "Success"
+      },
+      "image_agentic": "flag",
+      "image_communal": "gears",
+      "time_limit_s": 5
+    },
+    {
+      "id": "R3",
+      "version": 3,
+      "phase": 1,
+      "format": "image_choice",
+      "construct": "Agentic versus communal association",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "projectief",
+        "iat"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "The construct is strongly supported. The measurement method (rapid image choice) is not: projective and implicit methods have limited reliability. It is therefore reported only as a reflex indication alongside the self-report on the same construct, never as a stand-alone result. Version 2: time limit raised from 2 to 3 seconds after feedback from the owner (too fast). Version 3: 5 seconds, the owner's choice (2026-10-26).",
+      "word": {
+        "nl": "Leiderschap",
+        "en": "Leadership"
+      },
+      "image_agentic": "arrow",
+      "image_communal": "ring",
+      "time_limit_s": 5
+    },
+    {
+      "id": "R4",
+      "version": 3,
+      "phase": 1,
+      "format": "image_choice",
+      "construct": "Agentic versus communal association",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "projectief",
+        "iat"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "The construct is strongly supported. The measurement method (rapid image choice) is not: projective and implicit methods have limited reliability. It is therefore reported only as a reflex indication alongside the self-report on the same construct, never as a stand-alone result. Version 2: time limit raised from 2 to 3 seconds after feedback from the owner (too fast). Version 3: 5 seconds, the owner's choice (2026-10-26).",
+      "word": {
+        "nl": "Groei",
+        "en": "Growth"
+      },
+      "image_agentic": "stairs",
+      "image_communal": "roots",
+      "time_limit_s": 5
+    },
+    {
+      "id": "R5",
+      "version": 3,
+      "phase": 1,
+      "format": "image_choice",
+      "construct": "Agentic versus communal association",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "projectief",
+        "iat"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "The construct is strongly supported. The measurement method (rapid image choice) is not: projective and implicit methods have limited reliability. It is therefore reported only as a reflex indication alongside the self-report on the same construct, never as a stand-alone result. Version 2: time limit raised from 2 to 3 seconds after feedback from the owner (too fast). Version 3: 5 seconds, the owner's choice (2026-10-26).",
+      "word": {
+        "nl": "Falen",
+        "en": "Failure"
+      },
+      "image_agentic": "miss",
+      "image_communal": "broken",
+      "time_limit_s": 5
+    },
+    {
+      "id": "R6",
+      "version": 3,
+      "phase": 1,
+      "format": "image_choice",
+      "construct": "Agentic versus communal association",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "projectief",
+        "iat"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "The construct is strongly supported. The measurement method (rapid image choice) is not: projective and implicit methods have limited reliability. It is therefore reported only as a reflex indication alongside the self-report on the same construct, never as a stand-alone result. Version 2: time limit raised from 2 to 3 seconds after feedback from the owner (too fast). Version 3: 5 seconds, the owner's choice (2026-10-26).",
+      "word": {
+        "nl": "Energie",
+        "en": "Energy"
+      },
+      "image_agentic": "spike",
+      "image_communal": "overlap",
+      "time_limit_s": 5
+    },
+    {
+      "id": "Z1",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Agency",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "helgeson"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Ik neem graag de leiding als er een doel bereikt moet worden.",
+        "en": "I like to take the lead when a goal needs to be achieved."
+      },
+      "subscale": "agency",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "Z2",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Agency",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "helgeson"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Ik zet door, ook als anderen twijfelen.",
+        "en": "I push on, even when others have doubts."
+      },
+      "subscale": "agency",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "Z3",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Agency",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "helgeson"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Ik beoordeel mijn werk vooral op het resultaat.",
+        "en": "I judge my work mainly by the result."
+      },
+      "subscale": "agency",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "Z4",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Communion",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "helgeson"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Ik merk snel hoe het met anderen in het team gaat.",
+        "en": "I quickly notice how others in the team are doing."
+      },
+      "subscale": "communion",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "Z5",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Communion",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "helgeson"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Ik investeer tijd in relaties, ook als dat niets direct oplevert.",
+        "en": "I invest time in relationships, even when it brings no direct return."
+      },
+      "subscale": "communion",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "Z6",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Communion",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "helgeson"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Self-report on a strongly supported construct. The item wording is our own and must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Ik vind het belangrijk dat iedereen zich gehoord voelt.",
+        "en": "I think it is important that everyone feels heard."
+      },
+      "subscale": "communion",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "E1",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Extraversion (sociability)",
+      "framework": "Big Five: extraversion (Jung's introversion/extraversion)",
+      "sources": [
+        "bfi2",
+        "mcgowan"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Measured as Big Five extraversion. Jung's account as the 'direction of life energy' is theory; the measurable core is extraversion.",
+      "text": {
+        "nl": "Ik krijg energie van gesprekken met veel mensen.",
+        "en": "I get energy from conversations with lots of people."
+      },
+      "subscale": "extraversion",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "E2",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Extraversion (energy level, reversed)",
+      "framework": "Big Five: extraversion (Jung's introversion/extraversion)",
+      "sources": [
+        "bfi2",
+        "mcgowan"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Measured as Big Five extraversion. Jung's account as the 'direction of life energy' is theory; the measurable core is extraversion.",
+      "text": {
+        "nl": "Na een dag vol overleg heb ik tijd alleen nodig om op te laden.",
+        "en": "After a day full of meetings, I need time alone to recharge."
+      },
+      "subscale": "extraversion",
+      "reversed": true,
+      "scale": "1-5"
+    },
+    {
+      "id": "E3",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Extraversion (assertiveness)",
+      "framework": "Big Five: extraversion (Jung's introversion/extraversion)",
+      "sources": [
+        "bfi2",
+        "mcgowan"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Measured as Big Five extraversion. Jung's account as the 'direction of life energy' is theory; the measurable core is extraversion.",
+      "text": {
+        "nl": "In een groep neem ik makkelijk het woord.",
+        "en": "In a group, I find it easy to speak up."
+      },
+      "subscale": "extraversion",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "E4",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Extraversion (reversed)",
+      "framework": "Big Five: extraversion (Jung's introversion/extraversion)",
+      "sources": [
+        "bfi2",
+        "mcgowan"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Measured as Big Five extraversion. Jung's account as the 'direction of life energy' is theory; the measurable core is extraversion.",
+      "text": {
+        "nl": "Ik werk het liefst in stilte aan mijn eigen taken.",
+        "en": "I prefer to work quietly on my own tasks."
+      },
+      "subscale": "extraversion",
+      "reversed": true,
+      "scale": "1-5"
+    },
+    {
+      "id": "B1",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Autonomy: satisfaction (energy source)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
+      "text": {
+        "nl": "In mijn werk kan ik zelf kiezen hoe ik dingen aanpak.",
+        "en": "In my work, I can choose for myself how I approach things."
+      },
+      "subscale": "satA",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B2",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Competence: satisfaction (energy source)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
+      "text": {
+        "nl": "Ik voel me bekwaam in wat ik doe.",
+        "en": "I feel skilled in the things I do."
+      },
+      "subscale": "satC",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B3",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Relatedness: satisfaction (energy source)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
+      "text": {
+        "nl": "Ik voel me verbonden met de mensen met wie ik werk.",
+        "en": "I feel a bond with the people I work with."
+      },
+      "subscale": "satR",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B4",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Autonomy: frustration (energy drain)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
+      "text": {
+        "nl": "Ik voel me in mijn werk vaak gedwongen tot dingen die ik niet zelf kies.",
+        "en": "At work, I often feel compelled to do things that are not my own choice."
+      },
+      "subscale": "frA",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B5",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Competence: frustration (energy drain)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
+      "text": {
+        "nl": "Ik twijfel vaak of ik mijn werk goed genoeg doe.",
+        "en": "I often question whether I am doing my job well enough."
+      },
+      "subscale": "frC",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B6",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Relatedness: frustration (energy drain)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Gaining and losing energy are measured as need satisfaction and need frustration, which are demonstrably related to vitality. Prototype: one item per subscale; production: at least four.",
+      "text": {
+        "nl": "Ik voel me in mijn werkomgeving op afstand gehouden.",
+        "en": "In my work environment, I feel kept at a distance."
+      },
+      "subscale": "frR",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C1",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Forcing",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Bij een meningsverschil houd ik vast aan mijn standpunt tot de ander overstag gaat.",
+        "en": "In a disagreement, I hold on to my position until the other person comes round."
+      },
+      "subscale": "forc",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C2",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Problem solving",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Bij een meningsverschil onderzoek ik met de ander wat ieder echt nodig heeft, tot we iets vinden waar we allebei achter staan.",
+        "en": "In a disagreement, I work out with the other person what each of us truly needs, until we reach something we can both support."
+      },
+      "subscale": "prob",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C3",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Compromising",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Bij een meningsverschil stel ik voor dat we allebei iets inleveren.",
+        "en": "In a disagreement, I suggest that each of us concedes something."
+      },
+      "subscale": "comp",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C4",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Yielding",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Bij een meningsverschil pas ik me aan wat de ander wil, ook als ik het er niet mee eens ben.",
+        "en": "In a disagreement, I adjust to what the other person wants, even if I disagree."
+      },
+      "subscale": "yield",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C5",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Avoiding",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Strategy from the dual concern model, measured at rest. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Bij een meningsverschil laat ik het onderwerp liever rusten dan dat ik het gesprek aanga.",
+        "en": "In a disagreement, I would rather let the subject rest than have the conversation."
+      },
+      "subscale": "avoid",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "Z7",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Agency",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "helgeson"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Ik stel mezelf ambitieuze doelen.",
+        "en": "I set myself ambitious goals."
+      },
+      "subscale": "agency",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "Z8",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Agency",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "helgeson"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Als iets niet opschiet, neem ik zelf het initiatief.",
+        "en": "If something is not making progress, I take the initiative myself."
+      },
+      "subscale": "agency",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "Z9",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Agency",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "helgeson"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Belangrijke beslissingen laat ik liever aan anderen over.",
+        "en": "I would rather leave important decisions to others."
+      },
+      "subscale": "agency",
+      "reversed": true,
+      "scale": "1-5"
+    },
+    {
+      "id": "Z10",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Communion",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "helgeson"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Ik maak tijd voor een collega die ergens mee zit, ook als het druk is.",
+        "en": "I make time for a colleague who has something on their mind, even when things are busy."
+      },
+      "subscale": "communion",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "Z11",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Communion",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "helgeson"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Ik voel aan wanneer de sfeer in een team verandert.",
+        "en": "I sense when the atmosphere in a team changes."
+      },
+      "subscale": "communion",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "Z12",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Communion",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "bakan",
+        "abele",
+        "helgeson"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Hoe collega's zich voelen, speelt voor mij weinig rol in mijn werk.",
+        "en": "How colleagues feel plays little part in my work."
+      },
+      "subscale": "communion",
+      "reversed": true,
+      "scale": "1-5"
+    },
+    {
+      "id": "E5",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Extraversion",
+      "framework": "Big Five: extraversion (Jung's introversion/extraversion)",
+      "sources": [
+        "bfi2",
+        "mcgowan"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "Ik sta graag in het middelpunt van de aandacht.",
+        "en": "I enjoy being in the spotlight."
+      },
+      "subscale": "extraversion",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "E6",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Extraversion",
+      "framework": "Big Five: extraversion (Jung's introversion/extraversion)",
+      "sources": [
+        "bfi2",
+        "mcgowan"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2 for more depth: at least three statements per scale. Our own wording; must be psychometrically tested in the pilot.",
+      "text": {
+        "nl": "In een groep ben ik meestal degene die luistert.",
+        "en": "In a group, I am usually the one who listens."
+      },
+      "subscale": "extraversion",
+      "reversed": true,
+      "scale": "1-5"
+    },
+    {
+      "id": "B7",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Autonomy: satisfaction (energy source)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
+      "text": {
+        "nl": "Ik kan in mijn werk mezelf zijn.",
+        "en": "My work lets me be who I am."
+      },
+      "subscale": "satA",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B8",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Autonomy: satisfaction (energy source)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
+      "text": {
+        "nl": "Wat ik in mijn werk doe, past bij wat ik zelf belangrijk vind.",
+        "en": "What I do in my work fits with what I personally find important."
+      },
+      "subscale": "satA",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B9",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Competence: satisfaction (energy source)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
+      "text": {
+        "nl": "Ik krijg de dingen die ik me in mijn werk voorneem voor elkaar.",
+        "en": "I manage to get done the things I set out to do in my work."
+      },
+      "subscale": "satC",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B10",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Competence: satisfaction (energy source)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
+      "text": {
+        "nl": "In mijn werk kan ik laten zien waar ik goed in ben.",
+        "en": "In my work, I can show what I am good at."
+      },
+      "subscale": "satC",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B11",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Relatedness: satisfaction (energy source)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
+      "text": {
+        "nl": "Op mijn werk zijn mensen bij wie ik me echt op mijn gemak voel.",
+        "en": "At work, there are people I feel truly at ease with."
+      },
+      "subscale": "satR",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B12",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Relatedness: satisfaction (energy source)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
+      "text": {
+        "nl": "De mensen met wie ik werk, geven om mij.",
+        "en": "I matter to the people I work with."
+      },
+      "subscale": "satR",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B13",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Autonomy: frustration (energy drain)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
+      "text": {
+        "nl": "Een groot deel van mijn werkdag bestaat uit verplichtingen waar ik niet zelf voor heb gekozen.",
+        "en": "A large part of my working day consists of obligations I did not choose myself."
+      },
+      "subscale": "frA",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B14",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Autonomy: frustration (energy drain)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
+      "text": {
+        "nl": "Ik heb het gevoel dat anderen bepalen hoe ik mijn werk moet doen.",
+        "en": "I feel that others decide how I should do my work."
+      },
+      "subscale": "frA",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B15",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Competence: frustration (energy drain)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
+      "text": {
+        "nl": "Na een werkdag heb ik vaak het gevoel dat ik tekort ben geschoten.",
+        "en": "After a working day, I often feel that I have fallen short."
+      },
+      "subscale": "frC",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B16",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Competence: frustration (energy drain)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
+      "text": {
+        "nl": "Ik ben bang dat ik de eisen van mijn werk niet aankan.",
+        "en": "I am afraid I cannot cope with the demands of my work."
+      },
+      "subscale": "frC",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B17",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Relatedness: frustration (energy drain)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
+      "text": {
+        "nl": "Op mijn werk hoor ik er niet echt bij.",
+        "en": "At work, I do not really belong."
+      },
+      "subscale": "frR",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "B18",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Relatedness: frustration (energy drain)",
+      "framework": "Self-determination theory: basic psychological needs",
+      "sources": [
+        "sdt",
+        "bpnsfs"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per need (satisfaction and frustration separately). Our own wording, not a translation of existing items; to be tested in the pilot.",
+      "text": {
+        "nl": "Ik heb de indruk dat collega's mij op afstand houden.",
+        "en": "My impression is that colleagues keep me at a distance."
+      },
+      "subscale": "frR",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C6",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Forcing",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Ik geef in een discussie pas toe als de ander met betere argumenten komt.",
+        "en": "In a discussion, I only give way when the other person comes up with better arguments."
+      },
+      "subscale": "forc",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C7",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Forcing",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Als ik zeker weet dat ik gelijk heb, zet ik door, ook tegen de zin van de ander in.",
+        "en": "If I am sure I am right, I push ahead, even against the other person's wishes."
+      },
+      "subscale": "forc",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C8",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Problem solving",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Bij een meningsverschil leg ik alle belangen op tafel om samen tot de beste oplossing te komen.",
+        "en": "In a disagreement, I put all interests on the table so that together we arrive at the best solution."
+      },
+      "subscale": "prob",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C9",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Problem solving",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Ik zoek naar een oplossing waar beide partijen echt beter van worden, ook als dat langer duurt.",
+        "en": "I look for a solution that genuinely benefits both parties, even if it takes longer."
+      },
+      "subscale": "prob",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C10",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Compromising",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Ik ben bereid water bij de wijn te doen als de ander dat ook doet.",
+        "en": "I am willing to make concessions if the other person does the same."
+      },
+      "subscale": "comp",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C11",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Compromising",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Bij onenigheid stel ik snel een middenweg voor.",
+        "en": "When we disagree, I am quick to suggest meeting halfway."
+      },
+      "subscale": "comp",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C12",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Yielding",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Ik geef liever toe dan dat de verhouding met de ander eronder lijdt.",
+        "en": "I would rather give in than let my relationship with the other person suffer."
+      },
+      "subscale": "yield",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C13",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Yielding",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Als de ander iets heel graag wil, ga ik daar meestal in mee.",
+        "en": "If the other person really wants something, I usually go along with it."
+      },
+      "subscale": "yield",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C14",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Avoiding",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Lastige gesprekken stel ik vaak uit.",
+        "en": "I often put off difficult conversations."
+      },
+      "subscale": "avoid",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "C15",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Avoiding",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Added in item bank v2: three statements per strategy. Our own wording; no TKI or DUTCH items adopted.",
+      "text": {
+        "nl": "Als er spanning ontstaat, houd ik me liever op de achtergrond.",
+        "en": "When tension arises, I would rather stay in the background."
+      },
+      "subscale": "avoid",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "T1",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Rational thinking style (rational)",
+      "framework": "Dual process: rational and experiential (intuitive) thinking style",
+      "sources": [
+        "rei",
+        "witteman"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
+      "text": {
+        "nl": "Ik neem belangrijke beslissingen pas als ik alle feiten op een rij heb.",
+        "en": "I only make important decisions once I have all the facts lined up."
+      },
+      "subscale": "rational",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "T2",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Rational thinking style (rational)",
+      "framework": "Dual process: rational and experiential (intuitive) thinking style",
+      "sources": [
+        "rei",
+        "witteman"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
+      "text": {
+        "nl": "Ik denk graag lang en grondig na over ingewikkelde vraagstukken.",
+        "en": "I enjoy taking my time to work through complex questions in depth."
+      },
+      "subscale": "rational",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "T3",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Rational thinking style (rational)",
+      "framework": "Dual process: rational and experiential (intuitive) thinking style",
+      "sources": [
+        "rei",
+        "witteman"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
+      "text": {
+        "nl": "Bij een keuze vertrouw ik meer op analyse dan op mijn gevoel.",
+        "en": "When making a choice, I trust analysis more than my feelings."
+      },
+      "subscale": "rational",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "T4",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Rational thinking style (rational)",
+      "framework": "Dual process: rational and experiential (intuitive) thinking style",
+      "sources": [
+        "rei",
+        "witteman"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
+      "text": {
+        "nl": "Ik heb weinig geduld voor uitgebreide analyses.",
+        "en": "I have little patience for lengthy analyses."
+      },
+      "subscale": "rational",
+      "reversed": true,
+      "scale": "1-5"
+    },
+    {
+      "id": "T5",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Experiential thinking style (feeling and intuition)",
+      "framework": "Dual process: rational and experiential (intuitive) thinking style",
+      "sources": [
+        "rei",
+        "witteman"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
+      "text": {
+        "nl": "Bij beslissingen ga ik vaak op mijn eerste ingeving af.",
+        "en": "When I make decisions, I often act on the first thought that comes to mind."
+      },
+      "subscale": "experiential",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "T6",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Experiential thinking style (feeling and intuition)",
+      "framework": "Dual process: rational and experiential (intuitive) thinking style",
+      "sources": [
+        "rei",
+        "witteman"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
+      "text": {
+        "nl": "Ik voel vaak aan wat de juiste keuze is, ook als ik niet kan uitleggen waarom.",
+        "en": "I often have a sense of the right choice, even when I cannot say why."
+      },
+      "subscale": "experiential",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "T7",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Experiential thinking style (feeling and intuition)",
+      "framework": "Dual process: rational and experiential (intuitive) thinking style",
+      "sources": [
+        "rei",
+        "witteman"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
+      "text": {
+        "nl": "Na een eerste gesprek heb ik meestal al een goed beeld van iemand.",
+        "en": "After a first conversation, I usually already have a good idea of what someone is like."
+      },
+      "subscale": "experiential",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "T8",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Experiential thinking style (feeling and intuition)",
+      "framework": "Dual process: rational and experiential (intuitive) thinking style",
+      "sources": [
+        "rei",
+        "witteman"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "New in item bank v2, at the owner's request: rational, feeling and intuition. Rational and experiential are two independent scales, not opposite poles. Our own wording; to be tested in the pilot.",
+      "text": {
+        "nl": "Een beslissing die alleen op gevoel berust, vertrouw ik niet.",
+        "en": "I do not trust a decision that rests on feeling alone."
+      },
+      "subscale": "experiential",
+      "reversed": true,
+      "scale": "1-5"
+    },
+    {
+      "id": "O1",
+      "version": 2,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Intuition: holistic perception",
+      "framework": "Types of intuition (holistic) and Big Five openness; Jung's intuition",
+      "sources": [
+        "pretz",
+        "bfi2",
+        "mccrae89"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Item bank v3, at the owner's request: rational, feeling, intuition and realism as four separate scales. Intuition = holistic perception: seeing the big picture, connections and possibilities. Our own wording; to be tested in the pilot, including its relationship with realism.",
+      "text": {
+        "nl": "Ik denk graag na over wat er in de toekomst mogelijk zou kunnen zijn.",
+        "en": "I like to think about what could become possible in the future."
+      },
+      "subscale": "intuition",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "O2",
+      "version": 2,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Intuition: holistic perception",
+      "framework": "Types of intuition (holistic) and Big Five openness; Jung's intuition",
+      "sources": [
+        "pretz",
+        "bfi2",
+        "mccrae89"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Item bank v3, at the owner's request: rational, feeling, intuition and realism as four separate scales. Intuition = holistic perception: seeing the big picture, connections and possibilities. Our own wording; to be tested in the pilot, including its relationship with realism.",
+      "text": {
+        "nl": "Ik zie snel verbanden die anderen nog niet zien.",
+        "en": "I quickly spot connections that others have not yet seen."
+      },
+      "subscale": "intuition",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "O3",
+      "version": 2,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Realism: concrete and factual perception",
+      "framework": "Jung's sensation (factual perception); Big Five openness, low end",
+      "sources": [
+        "jung",
+        "mccrae89",
+        "bfi2"
+      ],
+      "evidence": {
+        "construct": "moderate",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Item bank v3, at the owner's request: realism as a scale of its own alongside intuition. Realism = concrete and factual perception (Jung's sensation). In the Big Five this is the opposite pole of openness; as a separate preference it is less well supported, hence construct moderate. The pilot tests whether intuition and realism hold up as two scales.",
+      "text": {
+        "nl": "Ik let vooral op wat concreet, zichtbaar en meetbaar is.",
+        "en": "I mainly pay attention to what is concrete, visible and measurable."
+      },
+      "subscale": "realism",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "O4",
+      "version": 2,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Realism: concrete and factual perception",
+      "framework": "Jung's sensation (factual perception); Big Five openness, low end",
+      "sources": [
+        "jung",
+        "mccrae89",
+        "bfi2"
+      ],
+      "evidence": {
+        "construct": "moderate",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Item bank v3, at the owner's request: realism as a scale of its own alongside intuition. Realism = concrete and factual perception (Jung's sensation). In the Big Five this is the opposite pole of openness; as a separate preference it is less well supported, hence construct moderate. The pilot tests whether intuition and realism hold up as two scales.",
+      "text": {
+        "nl": "Ik werk het liefst met methoden die zich al bewezen hebben.",
+        "en": "I prefer to work with methods that have already proven themselves."
+      },
+      "subscale": "realism",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "O5",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Intuition: holistic perception",
+      "framework": "Types of intuition (holistic) and Big Five openness; Jung's intuition",
+      "sources": [
+        "pretz",
+        "bfi2",
+        "mccrae89"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Item bank v3, at the owner's request: rational, feeling, intuition and realism as four separate scales. Intuition = holistic perception: seeing the big picture, connections and possibilities. Our own wording; to be tested in the pilot, including its relationship with realism.",
+      "text": {
+        "nl": "Ik zie eerst het grote geheel; de details komen later.",
+        "en": "I see the overall picture first; the details come later."
+      },
+      "subscale": "intuition",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "O6",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Realism: concrete and factual perception",
+      "framework": "Jung's sensation (factual perception); Big Five openness, low end",
+      "sources": [
+        "jung",
+        "mccrae89",
+        "bfi2"
+      ],
+      "evidence": {
+        "construct": "moderate",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Item bank v3, at the owner's request: realism as a scale of its own alongside intuition. Realism = concrete and factual perception (Jung's sensation). In the Big Five this is the opposite pole of openness; as a separate preference it is less well supported, hence construct moderate. The pilot tests whether intuition and realism hold up as two scales.",
+      "text": {
+        "nl": "Details die anderen over het hoofd zien, vallen mij meteen op.",
+        "en": "I immediately notice details that others overlook."
+      },
+      "subscale": "realism",
+      "reversed": false,
+      "scale": "1-5"
+    },
+    {
+      "id": "O7",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Intuition: holistic perception",
+      "framework": "Types of intuition (holistic) and Big Five openness; Jung's intuition",
+      "sources": [
+        "pretz",
+        "bfi2",
+        "mccrae89"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Item bank v3, at the owner's request: rational, feeling, intuition and realism as four separate scales. Intuition = holistic perception: seeing the big picture, connections and possibilities. Our own wording; to be tested in the pilot, including its relationship with realism.",
+      "text": {
+        "nl": "Abstracte ideeën zeggen me weinig als ik er niets concreets mee kan.",
+        "en": "Abstract ideas mean little to me if I cannot do anything concrete with them."
+      },
+      "subscale": "intuition",
+      "reversed": true,
+      "scale": "1-5"
+    },
+    {
+      "id": "O8",
+      "version": 1,
+      "phase": 2,
+      "format": "likert",
+      "construct": "Realism: concrete and factual perception",
+      "framework": "Jung's sensation (factual perception); Big Five openness, low end",
+      "sources": [
+        "jung",
+        "mccrae89",
+        "bfi2"
+      ],
+      "evidence": {
+        "construct": "moderate",
+        "method": "strong",
+        "item": "new"
+      },
+      "rationale": "Item bank v3, at the owner's request: realism as a scale of its own alongside intuition. Realism = concrete and factual perception (Jung's sensation). In the Big Five this is the opposite pole of openness; as a separate preference it is less well supported, hence construct moderate. The pilot tests whether intuition and realism hold up as two scales.",
+      "text": {
+        "nl": "Praktische details laat ik het liefst aan anderen over.",
+        "en": "I prefer to leave practical details to others."
+      },
+      "subscale": "realism",
+      "reversed": true,
+      "scale": "1-5"
+    },
+    {
+      "id": "W1",
+      "version": 2,
+      "phase": 2,
+      "format": "dilemma",
+      "construct": "Self-enhancement versus Self-transcendence",
+      "framework": "Schwartz theory of basic values: four higher-order values",
+      "sources": [
+        "schwartz",
+        "pvq",
+        "tirt",
+        "brysbaert"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Forced choice between higher-order values. Production: score with Thurstonian IRT. This prototype counts choices (ipsative), so only the rank order within the person is meaningful. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
+      "question": {
+        "nl": "Wat weegt voor jou zwaarder in je werk?",
+        "en": "What matters more to you in your work?"
+      },
+      "option_a": {
+        "text": {
+          "nl": "dat ik invloed heb en zichtbaar resultaat neerzet",
+          "en": "having influence and delivering visible results"
+        },
+        "value": "SE"
+      },
+      "option_b": {
+        "text": {
+          "nl": "dat mijn werk anderen en de samenleving echt verder helpt",
+          "en": "my work truly helping others and society move forward"
+        },
+        "value": "ST"
+      },
+      "timing": {
+        "reading_factor": 1.5,
+        "decision_s": 3
+      }
+    },
+    {
+      "id": "W2",
+      "version": 2,
+      "phase": 2,
+      "format": "dilemma",
+      "construct": "Openness to change versus Conservation",
+      "framework": "Schwartz theory of basic values: four higher-order values",
+      "sources": [
+        "schwartz",
+        "pvq",
+        "tirt",
+        "brysbaert"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Forced choice between higher-order values. Production: score with Thurstonian IRT. This prototype counts choices (ipsative), so only the rank order within the person is meaningful. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
+      "question": {
+        "nl": "Wat weegt voor jou zwaarder in je werk?",
+        "en": "What matters more to you in your work?"
+      },
+      "option_a": {
+        "text": {
+          "nl": "dat ik vrij ben om nieuwe wegen te verkennen",
+          "en": "being free to explore new paths"
+        },
+        "value": "OC"
+      },
+      "option_b": {
+        "text": {
+          "nl": "dat er zekerheid, structuur en betrouwbaarheid is",
+          "en": "having security, structure and reliability"
+        },
+        "value": "CO"
+      },
+      "timing": {
+        "reading_factor": 1.5,
+        "decision_s": 3
+      }
+    },
+    {
+      "id": "W3",
+      "version": 2,
+      "phase": 2,
+      "format": "dilemma",
+      "construct": "Openness to change versus Self-transcendence",
+      "framework": "Schwartz theory of basic values: four higher-order values",
+      "sources": [
+        "schwartz",
+        "pvq",
+        "tirt",
+        "brysbaert"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Forced choice between higher-order values. Production: score with Thurstonian IRT. This prototype counts choices (ipsative), so only the rank order within the person is meaningful. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
+      "question": {
+        "nl": "Wat weegt voor jou zwaarder in je werk?",
+        "en": "What matters more to you in your work?"
+      },
+      "option_a": {
+        "text": {
+          "nl": "dat ik vrij ben om nieuwe wegen te verkennen",
+          "en": "being free to explore new paths"
+        },
+        "value": "OC"
+      },
+      "option_b": {
+        "text": {
+          "nl": "dat mijn werk anderen en de samenleving echt verder helpt",
+          "en": "my work truly helping others and society move forward"
+        },
+        "value": "ST"
+      },
+      "timing": {
+        "reading_factor": 1.5,
+        "decision_s": 3
+      }
+    },
+    {
+      "id": "W4",
+      "version": 2,
+      "phase": 2,
+      "format": "dilemma",
+      "construct": "Conservation versus Self-enhancement",
+      "framework": "Schwartz theory of basic values: four higher-order values",
+      "sources": [
+        "schwartz",
+        "pvq",
+        "tirt",
+        "brysbaert"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Forced choice between higher-order values. Production: score with Thurstonian IRT. This prototype counts choices (ipsative), so only the rank order within the person is meaningful. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
+      "question": {
+        "nl": "Wat weegt voor jou zwaarder in je werk?",
+        "en": "What matters more to you in your work?"
+      },
+      "option_a": {
+        "text": {
+          "nl": "dat er zekerheid, structuur en betrouwbaarheid is",
+          "en": "having security, structure and reliability"
+        },
+        "value": "CO"
+      },
+      "option_b": {
+        "text": {
+          "nl": "dat ik invloed heb en zichtbaar resultaat neerzet",
+          "en": "having influence and delivering visible results"
+        },
+        "value": "SE"
+      },
+      "timing": {
+        "reading_factor": 1.5,
+        "decision_s": 3
+      }
+    },
+    {
+      "id": "W5",
+      "version": 2,
+      "phase": 2,
+      "format": "dilemma",
+      "construct": "Self-transcendence versus Conservation",
+      "framework": "Schwartz theory of basic values: four higher-order values",
+      "sources": [
+        "schwartz",
+        "pvq",
+        "tirt",
+        "brysbaert"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Forced choice between higher-order values. Production: score with Thurstonian IRT. This prototype counts choices (ipsative), so only the rank order within the person is meaningful. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
+      "question": {
+        "nl": "Wat weegt voor jou zwaarder in je werk?",
+        "en": "What matters more to you in your work?"
+      },
+      "option_a": {
+        "text": {
+          "nl": "dat mijn werk anderen en de samenleving echt verder helpt",
+          "en": "my work truly helping others and society move forward"
+        },
+        "value": "ST"
+      },
+      "option_b": {
+        "text": {
+          "nl": "dat er zekerheid, structuur en betrouwbaarheid is",
+          "en": "having security, structure and reliability"
+        },
+        "value": "CO"
+      },
+      "timing": {
+        "reading_factor": 1.5,
+        "decision_s": 3
+      }
+    },
+    {
+      "id": "W6",
+      "version": 2,
+      "phase": 2,
+      "format": "dilemma",
+      "construct": "Self-enhancement versus Openness to change",
+      "framework": "Schwartz theory of basic values: four higher-order values",
+      "sources": [
+        "schwartz",
+        "pvq",
+        "tirt",
+        "brysbaert"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Forced choice between higher-order values. Production: score with Thurstonian IRT. This prototype counts choices (ipsative), so only the rank order within the person is meaningful. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
+      "question": {
+        "nl": "Wat weegt voor jou zwaarder in je werk?",
+        "en": "What matters more to you in your work?"
+      },
+      "option_a": {
+        "text": {
+          "nl": "dat ik invloed heb en zichtbaar resultaat neerzet",
+          "en": "having influence and delivering visible results"
+        },
+        "value": "SE"
+      },
+      "option_b": {
+        "text": {
+          "nl": "dat ik vrij ben om nieuwe wegen te verkennen",
+          "en": "being free to explore new paths"
+        },
+        "value": "OC"
+      },
+      "timing": {
+        "reading_factor": 1.5,
+        "decision_s": 3
+      }
+    },
+    {
+      "id": "W7",
+      "version": 2,
+      "phase": 2,
+      "format": "dilemma",
+      "construct": "Agentic versus communal concern",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "abele",
+        "tirt",
+        "brysbaert"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Taken from the blueprint (phase 2). Measures which dimension weighs more heavily when things go wrong. Third measurement method on the same construct, for triangulation. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
+      "question": {
+        "nl": "Wat vind jij erger?",
+        "en": "Which do you find worse?"
+      },
+      "option_a": {
+        "text": {
+          "nl": "Een project dat mislukt doordat er geen regie en structuur was.",
+          "en": "A project that fails because there was no direction and structure."
+        },
+        "pool": "agentic"
+      },
+      "option_b": {
+        "text": {
+          "nl": "Een project dat mislukt doordat het team ruzie kreeg.",
+          "en": "A project that fails because the team fell out."
+        },
+        "pool": "communal"
+      },
+      "timing": {
+        "reading_factor": 1.5,
+        "decision_s": 3
+      }
+    },
+    {
+      "id": "W8",
+      "version": 2,
+      "phase": 2,
+      "format": "dilemma",
+      "construct": "Agentic versus communal concern",
+      "framework": "Big Two: agency and communion",
+      "sources": [
+        "abele",
+        "tirt",
+        "brysbaert"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "See W7. Version 2: time limit derived from reading time (238 words per minute) times 1.5 plus 3 seconds, so that the question can always be read.",
+      "question": {
+        "nl": "Wat vind jij erger?",
+        "en": "Which do you find worse?"
+      },
+      "option_a": {
+        "text": {
+          "nl": "Dat je een doel niet haalt dat je jezelf had gesteld.",
+          "en": "Missing a goal that you had set yourself."
+        },
+        "pool": "agentic"
+      },
+      "option_b": {
+        "text": {
+          "nl": "Dat iemand in je team zich door jou niet gesteund voelde.",
+          "en": "Someone in your team feeling unsupported by you."
+        },
+        "pool": "communal"
+      },
+      "timing": {
+        "reading_factor": 1.5,
+        "decision_s": 3
+      }
+    },
+    {
+      "id": "D1",
+      "version": 2,
+      "phase": 3,
+      "format": "vignette",
+      "construct": "Conflict strategy under rising pressure",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk",
+        "vignet",
+        "brysbaert",
+        "louviere"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Vignette choices have moderate predictive value for actual behaviour. The removal of options and the shorter time (from the blueprint) are our own design and are tested as a hypothesis: does the strategy shift under pressure? Version 2: time derived from reading time times 1.6 plus 3 seconds (the pressure rises, but the text stays readable). First the most likely response under time pressure, then, without a time limit, the least likely.",
+      "text": {
+        "nl": "Een collega presenteert in het managementoverleg jouw idee als het zijne.",
+        "en": "In the management meeting, a colleague presents your idea as his own."
+      },
+      "pressure_level": 1,
+      "options": {
+        "forc": {
+          "nl": "Ik corrigeer het direct in de vergadering: het idee komt van mij.",
+          "en": "I correct it right away in the meeting: the idea is mine."
+        },
+        "prob": {
+          "nl": "Ik spreek hem na afloop aan om samen uit te zoeken hoe dit ging en hoe we het rechtzetten.",
+          "en": "Afterwards I approach him to work out together how this happened and how we put it right."
+        },
+        "comp": {
+          "nl": "Ik stel voor dat we het idee voortaan samen presenteren.",
+          "en": "I suggest that from now on we present the idea together."
+        },
+        "yield": {
+          "nl": "Ik laat het zo; het gaat om het resultaat.",
+          "en": "I let it go; what matters is the result."
+        },
+        "avoid": {
+          "nl": "Ik zeg er niets over en houd voortaan meer afstand.",
+          "en": "I say nothing about it and keep more distance from now on."
+        }
+      },
+      "timing": {
+        "reading_factor": 1.6,
+        "decision_s": 3
+      },
+      "response": "most_least"
+    },
+    {
+      "id": "D2",
+      "version": 2,
+      "phase": 3,
+      "format": "vignette",
+      "construct": "Conflict strategy under rising pressure",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk",
+        "vignet",
+        "brysbaert",
+        "louviere"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Vignette choices have moderate predictive value for actual behaviour. The removal of options and the shorter time (from the blueprint) are our own design and are tested as a hypothesis: does the strategy shift under pressure? Version 2: time derived from reading time times 1.45 plus 3 seconds (the pressure rises, but the text stays readable). First the most likely response under time pressure, then, without a time limit, the least likely.",
+      "text": {
+        "nl": "Twee teamleden zijn het fundamenteel oneens over de prioriteit. De klant wacht op jullie antwoord.",
+        "en": "Two team members fundamentally disagree about the priority. The client is waiting for your answer."
+      },
+      "pressure_level": 2,
+      "options": {
+        "forc": {
+          "nl": "Ik hak de knoop zelf door en communiceer het besluit.",
+          "en": "I make the call myself and communicate the decision."
+        },
+        "prob": {
+          "nl": "Ik zet ze kort bij elkaar om de belangen achter beide standpunten boven tafel te krijgen.",
+          "en": "I briefly bring them together to bring out the interests behind both positions."
+        },
+        "comp": {
+          "nl": "We doen van beide voorstellen een deel.",
+          "en": "We do part of each proposal."
+        },
+        "yield": {
+          "nl": "Ik volg degene die het hardst aandringt, dan is het klaar.",
+          "en": "I go with whoever pushes hardest; then it is settled."
+        },
+        "avoid": {
+          "nl": "Ik vraag de klant om uitstel en laat het even rusten.",
+          "en": "I ask the client for more time and let it rest for now."
+        }
+      },
+      "timing": {
+        "reading_factor": 1.45,
+        "decision_s": 3
+      },
+      "response": "most_least"
+    },
+    {
+      "id": "D3",
+      "version": 2,
+      "phase": 3,
+      "format": "vignette",
+      "construct": "Conflict strategy under rising pressure",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk",
+        "vignet",
+        "brysbaert",
+        "louviere"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Vignette choices have moderate predictive value for actual behaviour. The removal of options and the shorter time (from the blueprint) are our own design and are tested as a hypothesis: does the strategy shift under pressure? Version 2: time derived from reading time times 1.3 plus 3 seconds (the pressure rises, but the text stays readable). First the most likely response under time pressure, then, without a time limit, the least likely.",
+      "text": {
+        "nl": "Je leidinggevende wil een besluit doordrukken waarvan jij denkt dat het je team schaadt. Het overleg eindigt over vijf minuten.",
+        "en": "Your manager wants to push through a decision you think will harm your team. The meeting ends in five minutes."
+      },
+      "pressure_level": 3,
+      "options": {
+        "forc": {
+          "nl": "Ik zeg nu duidelijk dat ik dit besluit niet steun en waarom.",
+          "en": "I say clearly now that I do not support this decision, and why."
+        },
+        "prob": {
+          "nl": "Ik vraag om tien minuten extra om het samen anders op te lossen.",
+          "en": "I ask for ten extra minutes to solve it differently together."
+        },
+        "yield": {
+          "nl": "Ik ga akkoord; het is uiteindelijk haar besluit.",
+          "en": "I agree; in the end it is her decision."
+        },
+        "avoid": {
+          "nl": "Ik houd me stil en zie later wel wat ik ermee doe.",
+          "en": "I keep quiet and will see later what I do about it."
+        }
+      },
+      "timing": {
+        "reading_factor": 1.3,
+        "decision_s": 3
+      },
+      "response": "most_least"
+    },
+    {
+      "id": "D4",
+      "version": 2,
+      "phase": 3,
+      "format": "vignette",
+      "construct": "Conflict strategy under rising pressure",
+      "framework": "Dual concern model: five conflict strategies",
+      "sources": [
+        "dutch",
+        "tk",
+        "vignet",
+        "brysbaert",
+        "louviere"
+      ],
+      "evidence": {
+        "construct": "strong",
+        "method": "moderate",
+        "item": "new"
+      },
+      "rationale": "Vignette choices have moderate predictive value for actual behaviour. The removal of options and the shorter time (from the blueprint) are our own design and are tested as a hypothesis: does the strategy shift under pressure? Version 2: time derived from reading time times 1.15 plus 3 seconds (the pressure rises, but the text stays readable). First the most likely response under time pressure, then, without a time limit, the least likely.",
+      "text": {
+        "nl": "Midden in een crisisoverleg verwijt een stakeholder jou publiekelijk een fout die niet van jou is. Er moet nu gereageerd worden.",
+        "en": "In the middle of a crisis meeting, a stakeholder publicly blames you for a mistake that is not yours. A response is needed now."
+      },
+      "pressure_level": 4,
+      "options": {
+        "forc": {
+          "nl": "Ik weerleg het direct en zet de feiten op tafel.",
+          "en": "I refute it immediately and put the facts on the table."
+        },
+        "yield": {
+          "nl": "Ik neem het op me om de rust te bewaren.",
+          "en": "I take the blame to keep the peace."
+        },
+        "avoid": {
+          "nl": "Ik ga er niet op in en stuur het gesprek terug naar de crisis.",
+          "en": "I do not respond to it and steer the conversation back to the crisis."
+        }
+      },
+      "timing": {
+        "reading_factor": 1.15,
+        "decision_s": 3
+      },
+      "response": "most_least"
+    },
+    {
+      "id": "K1",
+      "version": 2,
+      "phase": 4,
+      "format": "card_sort",
+      "construct": "Archetypal preference and rejection (interpretation, not measurement)",
+      "framework": "Jungian archetypes as conversation material; preference and rejection as a best-worst choice",
+      "sources": [
+        "jung",
+        "pearson",
+        "louviere",
+        "projectief"
+      ],
+      "evidence": {
+        "construct": "experimental",
+        "method": "experimental",
+        "item": "new"
+      },
+      "rationale": "Reflection exercise at the owner's request: from eight cards, the participant chooses a first and second preference and a first and second rejection. The cards are our own design. The construct is not supported well enough to measure (rules 2 and 3): the choices are never scored or compared, only shown to the coach as conversation material, alongside the measured agency/communion balance. Version 2 (2026-10-26): photos supplied by the owner instead of abstract emblems; the Connector card has been replaced by Rebel, because the eighth photo fits it better.",
+      "question": {
+        "nl": "Welke kaart spreekt je het meest aan?",
+        "en": "Which card appeals to you most?"
+      },
+      "cards": [
+        {
+          "id": "warrior",
+          "name": {
+            "nl": "Strijder",
+            "en": "Warrior"
+          },
+          "image": "photo-warrior",
+          "inner": {
+            "nl": "Discipline",
+            "en": "Discipline"
+          },
+          "outer": {
+            "nl": "Daadkracht",
+            "en": "Decisiveness"
+          },
+          "pool": "agentic",
+          "description": {
+            "nl": "Een klimmer trekt zich tegen de zon in omhoog langs een steile rotswand.",
+            "en": "A climber pulls himself up a steep rock face, facing into the sun."
+          }
+        },
+        {
+          "id": "ruler",
+          "name": {
+            "nl": "Heerser",
+            "en": "Ruler"
+          },
+          "image": "photo-ruler",
+          "inner": {
+            "nl": "Overzicht",
+            "en": "Overview"
+          },
+          "outer": {
+            "nl": "Regie",
+            "en": "Direction"
+          },
+          "pool": "agentic",
+          "description": {
+            "nl": "Een figuur in een rode mantel staat op een balkon en overziet een stad bij zonsondergang.",
+            "en": "A figure in a red cloak stands on a balcony, looking out over a city at sunset."
+          }
+        },
+        {
+          "id": "explorer",
+          "name": {
+            "nl": "Ontdekker",
+            "en": "Explorer"
+          },
+          "image": "photo-explorer",
+          "inner": {
+            "nl": "Onafhankelijkheid",
+            "en": "Independence"
+          },
+          "outer": {
+            "nl": "Avontuur",
+            "en": "Adventure"
+          },
+          "pool": "agentic",
+          "description": {
+            "nl": "Een wandelaar met rugzak staat op een bergtop boven de wolken.",
+            "en": "A hiker with a backpack stands on a mountain top above the clouds."
+          }
+        },
+        {
+          "id": "creator",
+          "name": {
+            "nl": "Schepper",
+            "en": "Creator"
+          },
+          "image": "photo-creator",
+          "inner": {
+            "nl": "Verbeelding",
+            "en": "Imagination"
+          },
+          "outer": {
+            "nl": "Vernieuwing",
+            "en": "Innovation"
+          },
+          "pool": "agentic",
+          "description": {
+            "nl": "Handen vormen klei op een draaiende pottenbakkersschijf.",
+            "en": "Hands shape clay on a spinning potter's wheel."
+          }
+        },
+        {
+          "id": "caregiver",
+          "name": {
+            "nl": "Zorggever",
+            "en": "Caregiver"
+          },
+          "image": "photo-caregiver",
+          "inner": {
+            "nl": "Aandacht",
+            "en": "Attentiveness"
+          },
+          "outer": {
+            "nl": "Steun",
+            "en": "Support"
+          },
+          "pool": "communal",
+          "description": {
+            "nl": "Een hand pakt een andere hand vast en helpt iemand omhoog.",
+            "en": "One hand takes hold of another and helps someone up."
+          }
+        },
+        {
+          "id": "rebel",
+          "name": {
+            "nl": "Rebel",
+            "en": "Rebel"
+          },
+          "image": "photo-rebel",
+          "inner": {
+            "nl": "Eigenzinnigheid",
+            "en": "Nonconformity"
+          },
+          "outer": {
+            "nl": "Regels vernieuwen",
+            "en": "Rewriting the rules"
+          },
+          "pool": "agentic",
+          "description": {
+            "nl": "Een figuur in een capuchontrui zit alleen op een muur vol graffiti boven de stad.",
+            "en": "A figure in a hoodie sits alone on a graffiti-covered wall above the city."
+          }
+        },
+        {
+          "id": "sage",
+          "name": {
+            "nl": "Wijze",
+            "en": "Sage"
+          },
+          "image": "photo-sage",
+          "inner": {
+            "nl": "Reflectie",
+            "en": "Reflection"
+          },
+          "outer": {
+            "nl": "Kennis delen",
+            "en": "Sharing knowledge"
+          },
+          "pool": "integrated",
+          "description": {
+            "nl": "Een figuur in een pij zit op een rots en leest in een boek, met uitzicht over het water.",
+            "en": "A figure in a monk's habit sits on a rock reading a book, looking out over the water."
+          }
+        },
+        {
+          "id": "jester",
+          "name": {
+            "nl": "Nar",
+            "en": "Jester"
+          },
+          "image": "photo-jester",
+          "inner": {
+            "nl": "Relativeren",
+            "en": "Perspective"
+          },
+          "outer": {
+            "nl": "Humor",
+            "en": "Humour"
+          },
+          "pool": "integrated",
+          "description": {
+            "nl": "Iemand springt met gespreide armen uitgelaten op in een zonnig veld.",
+            "en": "Someone leaps joyfully into the air with arms spread wide in a sunny field."
+          }
+        }
+      ],
+      "steps": [
+        "prefer",
+        "prefer",
+        "reject",
+        "reject"
+      ]
+    }
+  ]
+}

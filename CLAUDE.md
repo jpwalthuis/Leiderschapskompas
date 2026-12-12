@@ -1,48 +1,50 @@
 # Leiderschapskompas
 
-Digitale test die persoonlijkheid, leiderschap en drijfveren in beeld brengt, met een rapport voor de deelnemer, een uitgebreid rapport en dashboard voor de coach, en een geanonimiseerde benchmark. Eigenaar van de test is Ekana (ekana.nl); de app volgt de huisstijl van Ekana. Coaches zetten de test in onder een licentie van Ekana. Er is geen directe toegang voor opdrachtgevers of werkgevers. De test is alleen voor deelnemers in de EU, met Nederland als hoofdmarkt.
+Digital test that maps personality, leadership and drivers, with a report for the participant, an extended report and dashboard for the coach, and an anonymised benchmark. The owner of the test is Ekana (ekana.nl); the app follows Ekana's house style. Coaches use the test under a licence from Ekana. There is no direct access for commissioning organisations or employers. The test is only for participants in the EU, with the Netherlands as the main market.
 
-Lees voor je begint:
-- `docs/bouwplan.md`: fasen, volgorde en definitie van klaar per fase.
-- `docs/datamodel.md`: tabellen, rollen en privacyregels.
-- `content/itemregister.json`: alle vragen met construct, kader, bronnen en bewijsniveau. Dit is de bron van waarheid voor de inhoud.
-- `prototype/leiderschapskompas.html`: klikbaar prototype (testflow, rapporten, coachdashboard). Gedrag en teksten zijn leidend; de code is wegwerpcode en wordt niet hergebruikt.
+Read before you start:
+- `docs/build-plan.md`: phases, order and definition of done per phase.
+- `docs/data-model.md`: tables, roles and privacy rules.
+- `docs/glossary.md`: Dutch terms used earlier and their English names in the code.
+- `content/item-register.json`: all questions with construct, framework, sources and evidence level. This is the source of truth for the content.
+- `prototype/leiderschapskompas.html`: clickable prototype (test flow, reports, coach dashboard). Its behaviour and texts are authoritative; the code is throwaway code and is not reused.
 
-## Harde regels
+## Hard rules
 
-Deze regels gelden voor elke wijziging. Een wijziging die er een breekt, wordt niet gemerged.
+These rules apply to every change. A change that breaks one of them is not merged.
 
-### Inhoud en meting
-1. Elke vraag staat in het itemregister met construct, theoretisch kader, minimaal één bron en een bewijsoordeel op drie niveaus: construct, methode, item (`sterk`, `matig`, `experimenteel`, `nieuw`). Een test in CI faalt als een item een van deze velden mist.
-2. Een onderdeel waarvan het construct niet `sterk` of `matig` is, wordt nooit als meting gescoord. Het mag hooguit als gemarkeerde duiding in een rapport.
-3. Archetypen worden niet gemeten. Ze verschijnen alleen als duidingslaag, en zijn in de UI zo gelabeld. Twee vormen zijn toegestaan: afgeleid van de gemeten balans agency/communion, en de kaartenoefening (eigen keuze van de deelnemer: eerste en tweede voorkeur, eerste en tweede afwijzing) als gespreksstof voor de coach. Kaartkeuzes worden nooit gescoord, nooit omgerekend naar een schaal en nooit tussen personen of groepen vergeleken.
-4. Masculien/feminien wordt gemeten als agency/communion en altijd zo uitgelegd: los van geslacht.
-5. De reflexmeting (fase 1, snelle beeldkeuze) is `experimenteel`. Toon haar alleen naast het zelfbeeld op hetzelfde construct, nooit als losse uitslag. Is een afname zonder tijdslimieten gedaan (instelling van de coach, voor wie meer tijd nodig heeft), dan vervallen de reflex- en drukscores en toont het rapport ze als niet beschikbaar.
-6. Geen normscores of percentielen tot er normdata uit de pilot zijn. Tot dan is 0-100 de positie op de antwoordschaal, en dat staat bij elke score.
-7. Gedwongen-keuzeblokken worden in productie gescoord met Thurstonian IRT. Tot die scoring er is, zijn die scores ipsatief en mag het rapport alleen de rangorde binnen de persoon tonen.
-8. Geen items, namen of merken van bestaande instrumenten: geen TKI, Thomas-Kilmann, PMAI, MBTI of DUTCH-items. De modellen mogen we gebruiken, met eigen formuleringen.
-9. Items zijn geversioneerd. Een gewijzigde tekst is een nieuwe itemversie, nooit een overschrijving.
+### Content and measurement
+1. Every question is in the item register with construct, theoretical framework, at least one source and an evidence rating on three levels: construct, method, item (`strong`, `moderate`, `experimental`, `new`). A CI test fails if an item lacks any of these fields.
+2. A component whose construct is not `strong` or `moderate` is never scored as a measurement. At most it may appear as a flagged interpretation in a report.
+3. Archetypes are not measured. They appear only as an interpretation layer, and are labelled as such in the UI. Two forms are allowed: derived from the measured agency/communion balance, and the card exercise (the participant's own choice: first and second preference, first and second rejection) as material for the coach's conversation. Card choices are never scored, never converted to a scale and never compared between people or groups.
+4. Masculine/feminine is measured as agency/communion and always explained as such: independent of gender.
+5. The reflex measurement (phase 1, fast image choice) is `experimental`. Show it only next to the self-image on the same construct, never as a separate result. If a session was taken without time limits (a coach setting, for people who need more time), the reflex and pressure scores lapse and the report shows them as not available.
+6. No norm scores or percentiles until there are norm data from the pilot. Until then, 0-100 is the position on the answer scale, and this is stated with every score.
+7. Forced-choice blocks are scored with Thurstonian IRT in production. Until that scoring exists, those scores are ipsative and the report may only show the rank order within the person.
+8. No items, names or brands of existing instruments: no TKI, Thomas-Kilmann, PMAI, MBTI or DUTCH items. We may use the models, in our own wording.
+9. Items are versioned. A changed text is a new item version, never an overwrite.
 
-### Data en privacy
-10. Bewaar per antwoord altijd: item-ID, itemversie, ruwe waarde, reactietijd in ms, getoonde positie, en de scoringsversie. Scores moeten na elke scoringswijziging opnieuw te berekenen zijn. Alleen stellingen mogen herzien worden; een herziening is een nieuwe poging naast de eerdere, die bewaard blijven. De laatste poging telt.
-11. Identiteit (naam, e-mail) staat in een aparte, versleutelde opslag en is alleen gekoppeld via een pseudoniem-ID. Analyse- en benchmarkcode krijgt nooit toegang tot die opslag.
-12. Achtergrondkenmerken komen uit vaste lijsten (ISCO-08, NACE Rev. 2.1, ISCED, ISO 3166-2) met de versie van de lijst. Geen vrije tekst. Ze horen bij de afname, niet bij de persoon.
-13. Geen bijzondere persoonsgegevens (artikel 9 AVG): geen etniciteit, religie, gezondheid. Gender is optioneel en heeft de optie "zeg ik liever niet".
-14. Twee aparte toestemmingen: rapport delen met de coach, en opname in de benchmark. Zonder benchmarktoestemming telt een afname daar niet mee. Intrekken moet altijd kunnen.
-15. Groepscijfers alleen bij n ≥ 10, server-side afgedwongen, ook bij gecombineerde filters. De UI verbergt het niet alleen, de API levert het niet.
-16. Een groepsvergelijking op gemiddelden alleen als de meetinvariantie voor die groepsvariabele is aangetoond (status in de tabel `invariantiestudie`). Anders alleen aantallen.
-17. Geen echte deelnemerdata in deze repository, in tests of in ontwikkelomgevingen. Gebruik synthetische data (zie de generator in het prototype).
+### Data and privacy
+10. For every answer, always store: item ID, item version, raw value, response time in ms, shown order, and the scoring version. Scores must be recalculable after every scoring change. Only statements may be revised; a revision is a new attempt alongside the earlier ones, which are kept. The latest attempt counts.
+11. Identity (name, email) is held in a separate, encrypted store and is linked only via a pseudonym ID. Analysis and benchmark code never gets access to that store.
+12. Background characteristics come from fixed lists (ISCO-08, NACE Rev. 2.1, ISCED, ISO 3166-2) with the version of the list. No free text. They belong to the session, not to the person.
+13. No special categories of personal data (Article 9 GDPR): no ethnicity, religion, health. Gender is optional and has the option "prefer not to say".
+14. Two separate consents: sharing the report with the coach, and inclusion in the benchmark. Without benchmark consent, a session does not count there. Withdrawal must always be possible.
+15. Group figures only at n ≥ 10, enforced server-side, including for combined filters. The UI does not merely hide it; the API does not deliver it.
+16. A group comparison on means only if measurement invariance for that group variable has been demonstrated (status in the `invariance_study` table). Otherwise counts only.
+17. No real participant data in this repository, in tests or in development environments. Use synthetic data (see the generator in the prototype).
 
-### Techniek
-18. Mobiel eerst. De app moet goed werken op een telefoon en op een opengevouwen vouwtelefoon. Kleuren komen uit de tokens in `src/app/globals.css` (huisstijl Ekana) en halen WCAG-contrast: 4,5:1 voor tekst, 3:1 voor bediening en grafische elementen. Het merkoranje zelf is te licht voor tekst en is alleen decoratief.
-19. UI in het Nederlands, met teksten uit vertaalbestanden zodat Engels later toe te voegen is.
-20. Scoring is een pure, geteste module zonder database- of UI-afhankelijkheden.
-21. Elke fase in het bouwplan eindigt met werkende tests. Schrijf voor scoring en privacyregels eerst de test.
+### Technology
+18. Mobile first. The app must work well on a phone and on an unfolded foldable phone. Colours come from the tokens in `src/app/globals.css` (Ekana house style) and meet WCAG contrast: 4.5:1 for text, 3:1 for controls and graphical elements. The brand orange itself is too light for text and is decorative only.
+19. The UI is available in English and Dutch. English is the default; Dutch is shown when the browser's preferred language is Dutch. All UI text lives in translation files (`src/i18n/messages/en.json` and `src/i18n/messages/nl.json`), and every key must exist in both. Participant-facing item texts are stored per language in the item register.
+20. Scoring is a pure, tested module with no database or UI dependencies.
+21. Every phase in the build plan ends with working tests. For scoring and privacy rules, write the test first.
 
-## Werkwijze
-- Werk per fase uit het bouwplan, in een eigen branch, en sluit af met een pull request.
-- Bij twijfel over een inhoudelijke of juridische keuze: niet zelf invullen, maar als open vraag in de PR-beschrijving zetten.
-- Leg nieuwe ontwerpbeslissingen vast in `docs/beslissingen.md` (datum, besluit, reden).
+## Working practice
+- Work phase by phase from the build plan, in a separate branch, and finish with a pull request.
+- When in doubt about a content or legal choice: do not decide it yourself, but put it as an open question in the PR description.
+- Record new design decisions in `docs/decisions.md` (date, decision, reason).
+- Code, identifiers, comments, commit messages and documentation are in English. Dutch appears only as translated content (`nl.json` and the `nl` texts in the item register).
 
 ## Next.js
 @AGENTS.md
